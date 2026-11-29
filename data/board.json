@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:08:24.245Z",
+  "generatedAt": "2026-11-29T14:38:10.509Z",
   "futures": [
     {
       "sym": "6E",
@@ -100,7 +100,13 @@
       },
       "divergence": null,
       "total": -0.010612967081516711,
-      "evWarns": [],
+      "evWarns": [
+        {
+          "c": "JPY",
+          "title": "BOJ Gov Ueda Speaks",
+          "date": "2026-11-29T20:05:00-05:00"
+        }
+      ],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -153,7 +159,13 @@
       },
       "divergence": null,
       "total": -0.6661391304347825,
-      "evWarns": [],
+      "evWarns": [
+        {
+          "c": "AUD",
+          "title": "RBA Gov Bullock Speaks",
+          "date": "2026-12-01T03:15:00-05:00"
+        }
+      ],
       "signal": {
         "key": "weak",
         "label": "Tendenz Short",
@@ -213,7 +225,13 @@
       },
       "divergence": null,
       "total": -0.7287301166918042,
-      "evWarns": [],
+      "evWarns": [
+        {
+          "c": "CAD",
+          "title": "GDP m/m",
+          "date": "2026-11-30T08:30:00-05:00"
+        }
+      ],
       "signal": {
         "key": "weak",
         "label": "Tendenz Short",
@@ -229,14 +247,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 532.1725028356482,
+      "polAge": 532.6098438541667,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 502.1725028356482,
+      "cpiAge": 502.6098438541667,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 714.1725028356482,
+      "uneAge": 714.6098438541667,
       "px": null
     },
     "EUR": {
@@ -246,7 +264,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 532.1725028356482,
+      "polAge": 532.6098438541667,
       "px": -1.6064927691125996
     },
     "JPY": {
@@ -256,14 +274,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 532.1725028356482,
+      "polAge": 532.6098438541667,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 532.1725028356482,
+      "cpiAge": 532.6098438541667,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 593.1725028356482,
+      "uneAge": 593.6098438541667,
       "px": -1.000253228665482
     },
     "AUD": {
@@ -273,11 +291,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 563.1725028356482,
+      "polAge": 563.6098438541667,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 652.1725028356482,
+      "uneAge": 652.6098438541667,
       "px": -5.46451930515508
     },
     "CAD": {
@@ -287,14 +305,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 532.1725028356482,
+      "polAge": 532.6098438541667,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 532.1725028356482,
+      "cpiAge": 532.6098438541667,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 624.1725028356482,
+      "uneAge": 624.6098438541667,
       "px": -1.4095536413469167
     }
   },
@@ -364,124 +382,172 @@
   },
   "events": [
     {
-      "title": "French Flash Manufacturing PMI",
+      "title": "BOJ Gov Ueda Speaks",
+      "c": "JPY",
+      "date": "2026-11-29T20:05:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "German Prelim CPI m/m",
       "c": "EUR",
-      "date": "2026-11-23T03:15:00-05:00",
+      "date": "2026-11-30T02:29:00-05:00",
       "impact": "Medium",
-      "fc": "49.8",
-      "prev": "49.3"
+      "fc": "-0.3%",
+      "prev": "-0.2%"
     },
     {
-      "title": "French Flash Services PMI",
-      "c": "EUR",
-      "date": "2026-11-23T03:15:00-05:00",
-      "impact": "Medium",
-      "fc": "47.4",
-      "prev": "48.4"
-    },
-    {
-      "title": "German Flash Manufacturing PMI",
-      "c": "EUR",
-      "date": "2026-11-23T03:30:00-05:00",
-      "impact": "Medium",
-      "fc": "54.1",
-      "prev": "54.2"
-    },
-    {
-      "title": "German Flash Services PMI",
-      "c": "EUR",
-      "date": "2026-11-23T03:30:00-05:00",
-      "impact": "Medium",
-      "fc": "52.4",
-      "prev": "51.7"
-    },
-    {
-      "title": "Flash Manufacturing PMI",
-      "c": "USD",
-      "date": "2026-11-23T09:45:00-05:00",
-      "impact": "Medium",
-      "fc": "54.5",
-      "prev": "56.0"
-    },
-    {
-      "title": "Flash Services PMI",
-      "c": "USD",
-      "date": "2026-11-23T09:45:00-05:00",
-      "impact": "Medium",
-      "fc": "55.6",
-      "prev": "57.9"
-    },
-    {
-      "title": "CB Consumer Confidence",
-      "c": "USD",
-      "date": "2026-11-24T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "92.4",
-      "prev": "91.7"
-    },
-    {
-      "title": "BOC Gov Macklem Speaks",
+      "title": "GDP m/m",
       "c": "CAD",
-      "date": "2026-11-24T12:25:00-05:00",
+      "date": "2026-11-30T08:30:00-05:00",
+      "impact": "High",
+      "fc": "-0.1%",
+      "prev": "0.0%"
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "c": "EUR",
+      "date": "2026-11-30T09:30:00-05:00",
       "impact": "Medium",
       "fc": "",
       "prev": ""
     },
     {
-      "title": "CPI m/m",
-      "c": "AUD",
-      "date": "2026-11-24T19:30:00-05:00",
-      "impact": "High",
-      "fc": "0.4%",
-      "prev": "0.8%"
+      "title": "ECB President Lagarde Speaks",
+      "c": "EUR",
+      "date": "2026-11-30T11:30:00-05:00",
+      "impact": "Medium",
+      "fc": "",
+      "prev": ""
     },
     {
-      "title": "CPI y/y",
+      "title": "RBA Gov Bullock Speaks",
       "c": "AUD",
-      "date": "2026-11-24T19:30:00-05:00",
+      "date": "2026-12-01T03:15:00-05:00",
       "impact": "High",
-      "fc": "4.7%",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "Core CPI Flash Estimate y/y",
+      "c": "EUR",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "fc": "2.6%",
+      "prev": "2.5%"
+    },
+    {
+      "title": "CPI Flash Estimate y/y",
+      "c": "EUR",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "fc": "3.8%",
+      "prev": "4.0%"
+    },
+    {
+      "title": "ISM Manufacturing PMI",
+      "c": "USD",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "fc": "55.2",
+      "prev": "55.5"
+    },
+    {
+      "title": "JOLTS Job Openings",
+      "c": "USD",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "fc": "7.49M",
+      "prev": "7.52M"
+    },
+    {
+      "title": "GDP q/q",
+      "c": "AUD",
+      "date": "2026-12-01T19:30:00-05:00",
+      "impact": "High",
+      "fc": "0.5%",
+      "prev": "0.4%"
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "c": "EUR",
+      "date": "2026-12-02T03:40:00-05:00",
+      "impact": "Medium",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "c": "EUR",
+      "date": "2026-12-03T04:00:00-05:00",
+      "impact": "Medium",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "ISM Services PMI",
+      "c": "USD",
+      "date": "2026-12-03T10:00:00-05:00",
+      "impact": "Medium",
+      "fc": "54.6",
+      "prev": "54.5"
+    },
+    {
+      "title": "Employment Change",
+      "c": "CAD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "fc": "20.3K",
+      "prev": "-4.7K"
+    },
+    {
+      "title": "Unemployment Rate",
+      "c": "CAD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "fc": "6.7%",
+      "prev": "6.7%"
+    },
+    {
+      "title": "Average Hourly Earnings m/m",
+      "c": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "fc": "0.3%",
+      "prev": "0.4%"
+    },
+    {
+      "title": "Non-Farm Employment Change",
+      "c": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "fc": "92K",
+      "prev": "165K"
+    },
+    {
+      "title": "Unemployment Rate",
+      "c": "USD",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "fc": "4.1%",
+      "prev": "4.1%"
+    },
+    {
+      "title": "Prelim UoM Consumer Sentiment",
+      "c": "USD",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
+      "fc": "53.1",
+      "prev": "51.0"
+    },
+    {
+      "title": "Prelim UoM Inflation Expectations",
+      "c": "USD",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
+      "fc": "",
       "prev": "4.3%"
-    },
-    {
-      "title": "Trimmed Mean CPI m/m",
-      "c": "AUD",
-      "date": "2026-11-24T19:30:00-05:00",
-      "impact": "High",
-      "fc": "0.3%",
-      "prev": "0.3%"
-    },
-    {
-      "title": "Core PCE Price Index m/m",
-      "c": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "High",
-      "fc": "0.3%",
-      "prev": "0.3%"
-    },
-    {
-      "title": "Prelim GDP q/q",
-      "c": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "High",
-      "fc": "3.5%",
-      "prev": "3.4%"
-    },
-    {
-      "title": "Prelim GDP Price Index q/q",
-      "c": "USD",
-      "date": "2026-11-25T08:30:00-05:00",
-      "impact": "Medium",
-      "fc": "2.3%",
-      "prev": "2.3%"
-    },
-    {
-      "title": "Tokyo Core CPI y/y",
-      "c": "JPY",
-      "date": "2026-11-26T18:30:00-05:00",
-      "impact": "Medium",
-      "fc": "3.0%",
-      "prev": "2.6%"
     }
   ],
   "recent": [
@@ -539,34 +605,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 90,
+      "ms": 78,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-11-29T04:08:21.873Z"
+      "at": "2026-11-29T14:38:05.557Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 276,
-      "at": "2026-11-29T04:08:22.062Z"
+      "ms": 163,
+      "at": "2026-11-29T14:38:05.647Z"
     },
     "recent": {
       "ok": true,
-      "ms": 350,
-      "at": "2026-11-29T04:08:22.137Z"
+      "ms": 173,
+      "at": "2026-11-29T14:38:05.659Z"
     },
     "fx": {
       "ok": true,
-      "ms": 539,
-      "at": "2026-11-29T04:08:22.322Z"
-    },
-    "macro": {
-      "ok": true,
-      "ms": 1417,
-      "at": "2026-11-29T04:08:23.166Z"
+      "ms": 404,
+      "at": "2026-11-29T14:38:05.883Z"
     },
     "cot": {
       "ok": true,
-      "ms": 2463,
-      "at": "2026-11-29T04:08:24.245Z"
+      "ms": 1197,
+      "at": "2026-11-29T14:38:06.675Z"
+    },
+    "macro": {
+      "ok": true,
+      "ms": 5092,
+      "at": "2026-11-29T14:38:10.509Z"
     }
   }
 }
