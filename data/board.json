@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:01:06.320Z",
+  "generatedAt": "2026-11-29T04:08:24.245Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.174467958581419,
-          "note": "-1,76 % vs USD",
+          "s": -1.0709951794083996,
+          "note": "-1,61 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.4489023255385887,
+      "fund": -1.389775023154006,
       "cotExtreme": true,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": 0.2
       },
       "divergence": null,
-      "total": -0.9746316278770121,
+      "total": -0.9332425162078042,
       "evWarns": [],
       "signal": {
         "key": "weak",
@@ -57,8 +57,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.7265661301905091,
-          "note": "-1,09 % vs USD",
+          "s": -0.6668354857769879,
+          "note": "-1,00 % vs USD",
           "stale": false
         },
         {
@@ -90,7 +90,7 @@
           "stale": true
         }
       ],
-      "fund": -0.2895865141314843,
+      "fund": -0.2620185244021668,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -99,7 +99,7 @@
         "sSmall": 1.2
       },
       "divergence": null,
-      "total": -0.029910559892038974,
+      "total": -0.010612967081516711,
       "evWarns": [],
       "signal": {
         "key": "none",
@@ -118,7 +118,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-5,45 % vs USD",
+          "note": "-5,46 % vs USD",
           "stale": false
         },
         {
@@ -170,8 +170,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.0554089709762533,
-          "note": "-1,58 % vs USD",
+          "s": -0.9397024275646111,
+          "note": "-1,41 % vs USD",
           "stale": false
         },
         {
@@ -203,7 +203,7 @@
           "stale": true
         }
       ],
-      "fund": -1.2898746153101486,
+      "fund": -1.2364715952740062,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -212,7 +212,7 @@
         "sSmall": 1.32
       },
       "divergence": null,
-      "total": -0.7661122307171039,
+      "total": -0.7287301166918042,
       "evWarns": [],
       "signal": {
         "key": "weak",
@@ -229,14 +229,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 531.9591009259259,
+      "polAge": 532.1725028356482,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 501.95910092592595,
+      "cpiAge": 502.1725028356482,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 713.9591009259259,
+      "uneAge": 714.1725028356482,
       "px": null
     },
     "EUR": {
@@ -246,8 +246,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 531.9591009259259,
-      "px": -1.7617019378721288
+      "polAge": 532.1725028356482,
+      "px": -1.6064927691125996
     },
     "JPY": {
       "name": "Yen",
@@ -256,15 +256,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 531.9591009259259,
+      "polAge": 532.1725028356482,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 531.9591009259259,
+      "cpiAge": 532.1725028356482,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 592.9591009259259,
-      "px": -1.0898491952857636
+      "uneAge": 593.1725028356482,
+      "px": -1.000253228665482
     },
     "AUD": {
       "name": "Aussie",
@@ -273,12 +273,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 562.9591009259259,
+      "polAge": 563.1725028356482,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 651.9591009259259,
-      "px": -5.449687082483656
+      "uneAge": 652.1725028356482,
+      "px": -5.46451930515508
     },
     "CAD": {
       "name": "CAD",
@@ -287,15 +287,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 531.9591009259259,
+      "polAge": 532.1725028356482,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 531.9591009259259,
+      "cpiAge": 532.1725028356482,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 623.9591009259259,
-      "px": -1.58311345646438
+      "uneAge": 624.1725028356482,
+      "px": -1.4095536413469167
     }
   },
   "cot": {
@@ -354,13 +354,13 @@
   },
   "retail": null,
   "fx": {
-    "from": "2026-10-27",
+    "from": "2026-10-28",
     "date": "2026-11-27",
-    "days": 24,
-    "EUR": -1.7617019378721288,
-    "JPY": -1.0898491952857636,
-    "AUD": -5.449687082483656,
-    "CAD": -1.58311345646438
+    "days": 23,
+    "EUR": -1.6064927691125996,
+    "JPY": -1.000253228665482,
+    "AUD": -5.46451930515508,
+    "CAD": -1.4095536413469167
   },
   "events": [
     {
@@ -484,38 +484,89 @@
       "prev": "2.6%"
     }
   ],
-  "recent": [],
+  "recent": [
+    {
+      "ccy": "EUR",
+      "title": "Spain Snap General Election",
+      "date": "Sun, 29 Nov 2026 00:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan Retail Sales MoM",
+      "date": "Sun, 29 Nov 2026 23:50 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan Retail Sales YoY",
+      "date": "Sun, 29 Nov 2026 23:50 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan Industrial Production MoM",
+      "date": "Sun, 29 Nov 2026 23:50 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan Industrial Production YoY",
+      "date": "Sun, 29 Nov 2026 23:50 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    }
+  ],
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 98,
+      "ms": 90,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-11-28T23:01:04.474Z"
+      "at": "2026-11-29T04:08:21.873Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 136,
-      "at": "2026-11-28T23:01:04.516Z"
+      "ms": 276,
+      "at": "2026-11-29T04:08:22.062Z"
     },
     "recent": {
       "ok": true,
-      "ms": 260,
-      "at": "2026-11-28T23:01:04.641Z"
+      "ms": 350,
+      "at": "2026-11-29T04:08:22.137Z"
     },
     "fx": {
       "ok": true,
-      "ms": 482,
-      "at": "2026-11-28T23:01:04.857Z"
+      "ms": 539,
+      "at": "2026-11-29T04:08:22.322Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1205,
-      "at": "2026-11-28T23:01:05.537Z"
+      "ms": 1417,
+      "at": "2026-11-29T04:08:23.166Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1945,
-      "at": "2026-11-28T23:01:06.320Z"
+      "ms": 2463,
+      "at": "2026-11-29T04:08:24.245Z"
     }
   }
 }
