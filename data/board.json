@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:35:32.209Z",
+  "generatedAt": "2026-12-03T13:57:04.608Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,12 +11,26 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.619948831961023,
-          "note": "-2,43 % vs USD",
+          "s": -1.9409593821105482,
+          "note": "-2,91 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": -2,
+          "note": "-2,25 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -1.5833333333333333,
+          "note": "2,0 % vs 4,4 %",
+          "stale": true
         }
       ],
-      "fund": -1.619948831961023,
+      "fund": -1.886897424698091,
       "cotExtreme": true,
       "cotSqueeze": false,
       "cotParts": {
@@ -25,12 +39,28 @@
         "sSmall": 0.56
       },
       "divergence": null,
-      "total": -1.072764182372716,
-      "evWarns": [],
+      "total": -1.2596281972886636,
+      "evWarns": [
+        {
+          "c": "USD",
+          "title": "Average Hourly Earnings m/m",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Non-Farm Employment Change",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Unemployment Rate",
+          "date": "2026-12-04T08:30:00-05:00"
+        }
+      ],
       "signal": {
-        "key": "weak",
-        "label": "Tendenz Short",
-        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
+        "key": "short",
+        "label": "SHORT",
+        "hint": "Nur Short-Setups: Breakdown-Retest, Value Area High, Absorption am Widerstand."
       }
     },
     {
@@ -43,12 +73,40 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.1107578166401695,
-          "note": "-1,67 % vs USD",
+          "s": -1.7424483306836287,
+          "note": "-2,61 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": 2,
+          "note": "0,45 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -2,
+          "note": "0,5 % vs 4,4 %",
+          "stale": true
+        },
+        {
+          "name": "Inflationsdruck",
+          "w": 0.075,
+          "s": 0.5298480649558401,
+          "note": "CPI 3,2 vs 2,7 %",
+          "stale": true
+        },
+        {
+          "name": "Arbeitsmarkt-Trend",
+          "w": 0.05,
+          "s": -1.200000000000001,
+          "note": "Δ6M 0,30 vs 0,00 pp",
+          "stale": true
         }
       ],
-      "fund": -1.1107578166401695,
+      "fund": -0.7584552220513856,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -57,8 +115,24 @@
         "sSmall": 1.2
       },
       "divergence": null,
-      "total": -0.5903304716481186,
-      "evWarns": [],
+      "total": -0.3437186554359698,
+      "evWarns": [
+        {
+          "c": "USD",
+          "title": "Average Hourly Earnings m/m",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Non-Farm Employment Change",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Unemployment Rate",
+          "date": "2026-12-04T08:30:00-05:00"
+        }
+      ],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -76,11 +150,32 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-5,64 % vs USD",
+          "note": "-6,03 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": 1.0000000000000009,
+          "note": "-0,50 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -0.3499999999999999,
+          "note": "3,9 % vs 4,4 %",
+          "stale": true
+        },
+        {
+          "name": "Arbeitsmarkt-Trend",
+          "w": 0.05,
+          "s": -1,
+          "note": "Δ6M 0,25 vs 0,00 pp",
+          "stale": true
         }
       ],
-      "fund": -2,
+      "fund": -0.9739130434782607,
       "cotExtreme": true,
       "cotSqueeze": false,
       "cotParts": {
@@ -89,23 +184,33 @@
         "sSmall": 0.12
       },
       "divergence": null,
-      "total": -1.3628,
+      "total": -0.6445391304347824,
       "evWarns": [
-        {
-          "c": "AUD",
-          "title": "RBA Gov Bullock Speaks",
-          "date": "2026-12-01T03:15:00-05:00"
-        },
         {
           "c": "AUD",
           "title": "GDP q/q",
           "date": "2026-12-01T19:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Average Hourly Earnings m/m",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Non-Farm Employment Change",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Unemployment Rate",
+          "date": "2026-12-04T08:30:00-05:00"
         }
       ],
       "signal": {
-        "key": "short",
-        "label": "SHORT",
-        "hint": "Nur Short-Setups: Breakdown-Retest, Value Area High, Absorption am Widerstand."
+        "key": "weak",
+        "label": "Tendenz Short",
+        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
       }
     },
     {
@@ -121,9 +226,37 @@
           "s": -1.3744720452430284,
           "note": "-2,06 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": -2,
+          "note": "-2,00 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -1.0833333333333333,
+          "note": "2,8 % vs 4,4 %",
+          "stale": true
+        },
+        {
+          "name": "Inflationsdruck",
+          "w": 0.075,
+          "s": -0.84616633767183,
+          "note": "CPI 1,9 vs 2,7 %",
+          "stale": true
+        },
+        {
+          "name": "Arbeitsmarkt-Trend",
+          "w": 0.05,
+          "s": -2,
+          "note": "Δ6M 1,08 vs 0,00 pp",
+          "stale": true
         }
       ],
-      "fund": -1.3744720452430284,
+      "fund": -1.437134495740968,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -132,12 +265,32 @@
         "sSmall": 1.52
       },
       "divergence": null,
-      "total": -0.8037304316701198,
+      "total": -0.8475941470186775,
       "evWarns": [
         {
           "c": "CAD",
-          "title": "GDP m/m",
-          "date": "2026-11-30T08:30:00-05:00"
+          "title": "Employment Change",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "CAD",
+          "title": "Unemployment Rate",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Average Hourly Earnings m/m",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Non-Farm Employment Change",
+          "date": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Unemployment Rate",
+          "date": "2026-12-04T08:30:00-05:00"
         }
       ],
       "signal": {
@@ -152,30 +305,75 @@
       "name": "US-Dollar",
       "bis": "US",
       "imf": "US",
+      "level": 4.375,
+      "mom": -1,
+      "polPeriod": "2025-06",
+      "polAge": 536.5813033333334,
+      "cpi": 2.70490239715136,
+      "cpiPeriod": "2025-07",
+      "cpiAge": 506.5813033333333,
+      "unemp": 4.1,
+      "unempTrend": 0,
+      "unePeriod": "2024-12",
+      "uneAge": 718.5813033333334,
       "px": null
     },
     "EUR": {
       "name": "Euro",
       "bis": "XM",
       "imf": "U2",
-      "px": -2.4299232479415345
+      "level": 2,
+      "mom": -2.25,
+      "polPeriod": "2025-06",
+      "polAge": 536.5813033333334,
+      "px": -2.9114390731658224
     },
     "JPY": {
       "name": "Yen",
       "bis": "JP",
       "imf": "JP",
-      "px": -1.6661367249602543
+      "level": 0.5,
+      "mom": 0.45,
+      "polPeriod": "2025-06",
+      "polAge": 536.5813033333334,
+      "cpi": 3.2347504621072,
+      "cpiPeriod": "2025-06",
+      "cpiAge": 536.5813033333334,
+      "unemp": 2.7,
+      "unempTrend": 0.30000000000000027,
+      "unePeriod": "2025-04",
+      "uneAge": 597.5813033333334,
+      "px": -2.613672496025443
     },
     "AUD": {
       "name": "Aussie",
       "bis": "AU",
       "imf": "AU",
-      "px": -5.640629390278162
+      "level": 3.85,
+      "mom": -0.49999999999999956,
+      "polPeriod": "2025-05",
+      "polAge": 567.5813033333334,
+      "unemp": 4.395,
+      "unempTrend": 0.25,
+      "unePeriod": "2025-02",
+      "uneAge": 656.5813033333334,
+      "px": -6.026973869064345
     },
     "CAD": {
       "name": "CAD",
       "bis": "CA",
       "imf": "CA",
+      "level": 2.75,
+      "mom": -2,
+      "polPeriod": "2025-06",
+      "polAge": 536.5813033333334,
+      "cpi": 1.85873605947953,
+      "cpiPeriod": "2025-06",
+      "cpiAge": 536.5813033333334,
+      "unemp": 7.094,
+      "unempTrend": 1.0760000000000005,
+      "unePeriod": "2025-03",
+      "uneAge": 628.5813033333334,
       "px": -2.0617080678645427
     }
   },
@@ -236,11 +434,11 @@
   "retail": null,
   "fx": {
     "from": "2026-10-30",
-    "date": "2026-12-01",
-    "days": 23,
-    "EUR": -2.4299232479415345,
-    "JPY": -1.6661367249602543,
-    "AUD": -5.640629390278162,
+    "date": "2026-12-02",
+    "days": 24,
+    "EUR": -2.9114390731658224,
+    "JPY": -2.613672496025443,
+    "AUD": -6.026973869064345,
     "CAD": -2.0617080678645427
   },
   "events": [
@@ -424,99 +622,49 @@
   "recent": [
     {
       "ccy": "AUD",
-      "title": "Australia GDP Growth Rate YoY",
-      "date": "Wed, 2 Dec 2026 00:30 GMT",
+      "title": "Australia Exports MoM",
+      "date": "Thu, 3 Dec 2026 00:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "AUD",
+      "title": "Australia Imports MoM",
+      "date": "Thu, 3 Dec 2026 00:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "AUD",
+      "title": "Australia Balance of Trade",
+      "date": "Thu, 3 Dec 2026 00:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan 10-Year JGB Auction",
+      "date": "Thu, 3 Dec 2026 03:35 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area ECB General Council Meeting",
+      "date": "Thu, 3 Dec 2026 08:00 GMT",
       "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia GDP Chain Price Index QoQ",
-      "date": "Wed, 2 Dec 2026 00:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia GDP Final Consumption QoQ",
-      "date": "Wed, 2 Dec 2026 00:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia GDP Capital Expenditure QoQ",
-      "date": "Wed, 2 Dec 2026 00:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia GDP Growth Rate QoQ",
-      "date": "Wed, 2 Dec 2026 00:30 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan BoJ JGB Purchase",
-      "date": "Wed, 2 Dec 2026 03:35 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Consumer Confidence",
-      "date": "Wed, 2 Dec 2026 05:00 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France Budget Balance",
-      "date": "Wed, 2 Dec 2026 07:45 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Spain Unemployment Change",
-      "date": "Wed, 2 Dec 2026 08:00 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Spain Tourist Arrivals YoY",
-      "date": "Wed, 2 Dec 2026 08:00 GMT",
-      "impact": "low",
       "prev": "",
       "cons": "",
       "act": "",
@@ -525,7 +673,7 @@
     {
       "ccy": "EUR",
       "title": "Euro Area ECB President Lagarde Speech",
-      "date": "Wed, 2 Dec 2026 08:40 GMT",
+      "date": "Thu, 3 Dec 2026 09:00 GMT",
       "impact": "medium",
       "prev": "",
       "cons": "",
@@ -534,28 +682,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Italy Unemployment Rate",
-      "date": "Wed, 2 Dec 2026 09:00 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area Unemployment Rate",
-      "date": "Wed, 2 Dec 2026 10:00 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Tuominen Speech",
-      "date": "Wed, 2 Dec 2026 10:20 GMT",
+      "title": "Euro Area PPI MoM",
+      "date": "Thu, 3 Dec 2026 10:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -564,38 +692,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Spain New Car Sales YoY",
-      "date": "Wed, 2 Dec 2026 11:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "European Union 3-Month Bill Auction",
-      "date": "Wed, 2 Dec 2026 11:10 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "European Union 6-Month Bill Auction",
-      "date": "Wed, 2 Dec 2026 11:10 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "European Union 12-Month Bill Auction",
-      "date": "Wed, 2 Dec 2026 11:10 GMT",
+      "title": "Euro Area PPI YoY",
+      "date": "Thu, 3 Dec 2026 10:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -604,188 +702,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States MBA 30-Year Mortgage Rate",
-      "date": "Wed, 2 Dec 2026 12:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Market Index",
-      "date": "Wed, 2 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Purchase Index",
-      "date": "Wed, 2 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Refinance Index",
-      "date": "Wed, 2 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Applications",
-      "date": "Wed, 2 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States ADP Employment Change",
-      "date": "Wed, 2 Dec 2026 13:15 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Lane Speech",
-      "date": "Wed, 2 Dec 2026 15:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Gasoline Production Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Distillate Stocks Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Crude Oil Stocks Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Distillate Fuel Production Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Heating Oil Stocks Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Gasoline Stocks Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Crude Oil Imports Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Refinery Crude Runs Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Cushing Crude Oil Stocks Change",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Donnery Speech",
-      "date": "Wed, 2 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 17-Week Bill Auction",
-      "date": "Wed, 2 Dec 2026 16:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Schnabel Speech",
-      "date": "Wed, 2 Dec 2026 16:30 GMT",
+      "title": "United States Challenger Job Cuts",
+      "date": "Thu, 3 Dec 2026 10:30 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -794,38 +712,8 @@
     },
     {
       "ccy": "CAD",
-      "title": "Canada 5-Year Bond Auction",
-      "date": "Wed, 2 Dec 2026 17:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France New Car Registrations YoY",
-      "date": "Wed, 2 Dec 2026 17:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Italy New Car Registrations YoY",
-      "date": "Wed, 2 Dec 2026 17:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Vujcic Speech",
-      "date": "Wed, 2 Dec 2026 17:30 GMT",
+      "title": "Canada Labor Productivity QoQ",
+      "date": "Thu, 3 Dec 2026 13:30 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -834,8 +722,38 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Total Vehicle Sales",
-      "date": "Wed, 2 Dec 2026 19:00 GMT",
+      "title": "United States Continuing Jobless Claims",
+      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Initial Jobless Claims",
+      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Jobless Claims 4-week Average",
+      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States NY Fed Bill Purchases 4 to 12 months",
+      "date": "Thu, 3 Dec 2026 14:20 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -843,9 +761,9 @@
       "surprise": null
     },
     {
-      "ccy": "JPY",
-      "title": "Japan Foreign Bond Investment",
-      "date": "Wed, 2 Dec 2026 23:50 GMT",
+      "ccy": "USD",
+      "title": "United States ISM Services Prices",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -853,9 +771,149 @@
       "surprise": null
     },
     {
-      "ccy": "JPY",
-      "title": "Japan Stock Investment by Foreigners",
-      "date": "Wed, 2 Dec 2026 23:50 GMT",
+      "ccy": "USD",
+      "title": "United States ISM Services Business Activity",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States ISM Services PMI",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States ISM Services Employment",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States ISM Services New Orders",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Factory Orders ex Transportation",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Factory Orders MoM",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Durable Goods Orders ex Defense MoM",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Durable Goods Orders Ex Transp MoM",
+      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Natural Gas Stocks Change",
+      "date": "Thu, 3 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 8-Week Bill Auction",
+      "date": "Thu, 3 Dec 2026 16:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 4-Week Bill Auction",
+      "date": "Thu, 3 Dec 2026 16:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 30-Year Mortgage Rate",
+      "date": "Thu, 3 Dec 2026 17:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 15-Year Mortgage Rate",
+      "date": "Thu, 3 Dec 2026 17:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Fed Balance Sheet",
+      "date": "Thu, 3 Dec 2026 21:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Reserve Balances with Fed Banks",
+      "date": "Thu, 3 Dec 2026 21:30 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -866,34 +924,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 132,
+      "ms": 124,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-02T09:34:32.340Z"
+      "at": "2026-12-03T13:56:59.478Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 333,
-      "at": "2026-12-02T09:34:32.548Z"
+      "ms": 374,
+      "at": "2026-12-03T13:56:59.739Z"
     },
     "recent": {
       "ok": true,
-      "ms": 571,
-      "at": "2026-12-02T09:34:32.787Z"
+      "ms": 451,
+      "at": "2026-12-03T13:56:59.817Z"
     },
     "fx": {
       "ok": true,
-      "ms": 668,
-      "at": "2026-12-02T09:34:32.875Z"
+      "ms": 989,
+      "at": "2026-12-03T13:57:00.342Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1834,
-      "at": "2026-12-02T09:34:34.040Z"
+      "ms": 1377,
+      "at": "2026-12-03T13:57:00.730Z"
     },
     "macro": {
       "ok": true,
-      "ms": 60134,
-      "at": "2026-12-02T09:35:32.209Z"
+      "ms": 5289,
+      "at": "2026-12-03T13:57:04.608Z"
     }
   }
 }
