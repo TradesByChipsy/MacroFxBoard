@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:57:04.608Z",
+  "generatedAt": "2026-12-04T09:19:36.014Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.9409593821105482,
-          "note": "-2,91 % vs USD",
+          "s": -2,
+          "note": "-3,59 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.886897424698091,
+      "fund": -1.9206349206349205,
       "cotExtreme": true,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": 0.56
       },
       "divergence": null,
-      "total": -1.2596281972886636,
+      "total": -1.2832444444444444,
       "evWarns": [
         {
           "c": "USD",
@@ -73,8 +73,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.7424483306836287,
-          "note": "-2,61 % vs USD",
+          "s": -1.0344099641122964,
+          "note": "-1,55 % vs USD",
           "stale": false
         },
         {
@@ -106,7 +106,7 @@
           "stale": true
         }
       ],
-      "fund": -0.7584552220513856,
+      "fund": -0.4316682836338476,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -115,7 +115,7 @@
         "sSmall": 1.2
       },
       "divergence": null,
-      "total": -0.3437186554359698,
+      "total": -0.1149677985436933,
       "evWarns": [
         {
           "c": "USD",
@@ -150,7 +150,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-6,03 % vs USD",
+          "note": "-5,91 % vs USD",
           "stale": false
         },
         {
@@ -187,11 +187,6 @@
       "total": -0.6445391304347824,
       "evWarns": [
         {
-          "c": "AUD",
-          "title": "GDP q/q",
-          "date": "2026-12-01T19:30:00-05:00"
-        },
-        {
           "c": "USD",
           "title": "Average Hourly Earnings m/m",
           "date": "2026-12-04T08:30:00-05:00"
@@ -223,8 +218,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.3744720452430284,
-          "note": "-2,06 % vs USD",
+          "s": -1.3644387195267318,
+          "note": "-2,05 % vs USD",
           "stale": false
         },
         {
@@ -256,7 +251,7 @@
           "stale": true
         }
       ],
-      "fund": -1.437134495740968,
+      "fund": -1.4325037300257542,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -265,7 +260,7 @@
         "sSmall": 1.52
       },
       "divergence": null,
-      "total": -0.8475941470186775,
+      "total": -0.8443526110180278,
       "evWarns": [
         {
           "c": "CAD",
@@ -308,14 +303,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 536.5813033333334,
+      "polAge": 537.3886112731482,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 506.5813033333333,
+      "cpiAge": 507.3886112731482,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 718.5813033333334,
+      "uneAge": 719.3886112731482,
       "px": null
     },
     "EUR": {
@@ -325,8 +320,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 536.5813033333334,
-      "px": -2.9114390731658224
+      "polAge": 537.3886112731482,
+      "px": -3.5936203144978585
     },
     "JPY": {
       "name": "Yen",
@@ -335,15 +330,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 536.5813033333334,
+      "polAge": 537.3886112731482,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 536.5813033333334,
+      "cpiAge": 537.3886112731482,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 597.5813033333334,
-      "px": -2.613672496025443
+      "uneAge": 598.3886112731482,
+      "px": -1.5516149461684448
     },
     "AUD": {
       "name": "Aussie",
@@ -352,12 +347,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 567.5813033333334,
+      "polAge": 568.3886112731482,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 656.5813033333334,
-      "px": -6.026973869064345
+      "uneAge": 657.3886112731482,
+      "px": -5.914920456934625
     },
     "CAD": {
       "name": "CAD",
@@ -366,15 +361,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 536.5813033333334,
+      "polAge": 537.3886112731482,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 536.5813033333334,
+      "cpiAge": 537.3886112731482,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 628.5813033333334,
-      "px": -2.0617080678645427
+      "uneAge": 629.3886112731482,
+      "px": -2.046658079290098
     }
   },
   "cot": {
@@ -433,13 +428,13 @@
   },
   "retail": null,
   "fx": {
-    "from": "2026-10-30",
-    "date": "2026-12-02",
+    "from": "2026-11-02",
+    "date": "2026-12-03",
     "days": 24,
-    "EUR": -2.9114390731658224,
-    "JPY": -2.613672496025443,
-    "AUD": -6.026973869064345,
-    "CAD": -2.0617080678645427
+    "EUR": -3.5936203144978585,
+    "JPY": -1.5516149461684448,
+    "AUD": -5.914920456934625,
+    "CAD": -2.046658079290098
   },
   "events": [
     {
@@ -621,9 +616,9 @@
   ],
   "recent": [
     {
-      "ccy": "AUD",
-      "title": "Australia Exports MoM",
-      "date": "Thu, 3 Dec 2026 00:30 GMT",
+      "ccy": "JPY",
+      "title": "Japan 3-Month Bill Auction",
+      "date": "Fri, 4 Dec 2026 03:35 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -631,9 +626,19 @@
       "surprise": null
     },
     {
-      "ccy": "AUD",
-      "title": "Australia Imports MoM",
-      "date": "Thu, 3 Dec 2026 00:30 GMT",
+      "ccy": "EUR",
+      "title": "France Industrial Production MoM",
+      "date": "Fri, 4 Dec 2026 07:45 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Industrial Production YoY",
+      "date": "Fri, 4 Dec 2026 08:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -641,9 +646,19 @@
       "surprise": null
     },
     {
-      "ccy": "AUD",
-      "title": "Australia Balance of Trade",
-      "date": "Thu, 3 Dec 2026 00:30 GMT",
+      "ccy": "EUR",
+      "title": "Euro Area ECB Vujcic Speech",
+      "date": "Fri, 4 Dec 2026 08:20 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area Retail Sales MoM",
+      "date": "Fri, 4 Dec 2026 10:00 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -651,9 +666,39 @@
       "surprise": null
     },
     {
-      "ccy": "JPY",
-      "title": "Japan 10-Year JGB Auction",
-      "date": "Thu, 3 Dec 2026 03:35 GMT",
+      "ccy": "EUR",
+      "title": "Euro Area Retail Sales YoY",
+      "date": "Fri, 4 Dec 2026 10:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Retail Sales MoM",
+      "date": "Fri, 4 Dec 2026 10:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Retail Sales YoY",
+      "date": "Fri, 4 Dec 2026 10:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Germany New Car Registrations YoY",
+      "date": "Fri, 4 Dec 2026 11:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -662,48 +707,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Euro Area ECB General Council Meeting",
-      "date": "Thu, 3 Dec 2026 08:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB President Lagarde Speech",
-      "date": "Thu, 3 Dec 2026 09:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area PPI MoM",
-      "date": "Thu, 3 Dec 2026 10:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area PPI YoY",
-      "date": "Thu, 3 Dec 2026 10:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Challenger Job Cuts",
-      "date": "Thu, 3 Dec 2026 10:30 GMT",
+      "title": "Euro Area ECB Lane Speech",
+      "date": "Fri, 4 Dec 2026 13:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -712,8 +717,58 @@
     },
     {
       "ccy": "CAD",
-      "title": "Canada Labor Productivity QoQ",
-      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "title": "Canada Full Time Employment Chg",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "CAD",
+      "title": "Canada Employment Change",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "CAD",
+      "title": "Canada Part Time Employment Chg",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "CAD",
+      "title": "Canada Unemployment Rate",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "CAD",
+      "title": "Canada Participation Rate",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "CAD",
+      "title": "Canada Average Hourly Wages YoY",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -722,8 +777,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Continuing Jobless Claims",
-      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "title": "United States U-6 Unemployment Rate",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -732,8 +787,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Initial Jobless Claims",
-      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "title": "United States Nonfarm Payrolls Private",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -742,8 +797,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Jobless Claims 4-week Average",
-      "date": "Thu, 3 Dec 2026 13:30 GMT",
+      "title": "United States Unemployment Rate",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -752,78 +807,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States NY Fed Bill Purchases 4 to 12 months",
-      "date": "Thu, 3 Dec 2026 14:20 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States ISM Services Prices",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States ISM Services Business Activity",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States ISM Services PMI",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States ISM Services Employment",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States ISM Services New Orders",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Factory Orders ex Transportation",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Factory Orders MoM",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "title": "United States Participation Rate",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
       "impact": "medium",
       "prev": "",
       "cons": "",
@@ -832,8 +817,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Durable Goods Orders ex Defense MoM",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "title": "United States Non Farm Payrolls",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -842,8 +827,58 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Durable Goods Orders Ex Transp MoM",
-      "date": "Thu, 3 Dec 2026 15:00 GMT",
+      "title": "United States Government Payrolls",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Manufacturing Payrolls",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Average Hourly Earnings YoY",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Average Hourly Earnings MoM",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Average Weekly Hours",
+      "date": "Fri, 4 Dec 2026 13:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "CAD",
+      "title": "Canada Ivey PMI s.a",
+      "date": "Fri, 4 Dec 2026 15:00 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -852,8 +887,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States EIA Natural Gas Stocks Change",
-      "date": "Thu, 3 Dec 2026 15:30 GMT",
+      "title": "United States Michigan 5 Year Inflation Expectations",
+      "date": "Fri, 4 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -862,8 +897,18 @@
     },
     {
       "ccy": "USD",
-      "title": "United States 8-Week Bill Auction",
-      "date": "Thu, 3 Dec 2026 16:30 GMT",
+      "title": "United States Michigan Consumer Sentiment",
+      "date": "Fri, 4 Dec 2026 15:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Michigan Current Conditions",
+      "date": "Fri, 4 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -872,8 +917,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States 4-Week Bill Auction",
-      "date": "Thu, 3 Dec 2026 16:30 GMT",
+      "title": "United States Michigan Inflation Expectations",
+      "date": "Fri, 4 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -882,8 +927,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States 30-Year Mortgage Rate",
-      "date": "Thu, 3 Dec 2026 17:00 GMT",
+      "title": "United States Michigan Consumer Expectations",
+      "date": "Fri, 4 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -892,8 +937,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States 15-Year Mortgage Rate",
-      "date": "Thu, 3 Dec 2026 17:00 GMT",
+      "title": "United States Baker Hughes Total Rigs Count",
+      "date": "Fri, 4 Dec 2026 18:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -902,18 +947,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Fed Balance Sheet",
-      "date": "Thu, 3 Dec 2026 21:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Reserve Balances with Fed Banks",
-      "date": "Thu, 3 Dec 2026 21:30 GMT",
+      "title": "United States Baker Hughes Oil Rig Count",
+      "date": "Fri, 4 Dec 2026 18:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -924,34 +959,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 124,
+      "ms": 97,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-03T13:56:59.478Z"
+      "at": "2026-12-04T09:19:34.616Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 374,
-      "at": "2026-12-03T13:56:59.739Z"
+      "ms": 248,
+      "at": "2026-12-04T09:19:34.772Z"
     },
     "recent": {
       "ok": true,
-      "ms": 451,
-      "at": "2026-12-03T13:56:59.817Z"
+      "ms": 510,
+      "at": "2026-12-04T09:19:35.035Z"
     },
     "fx": {
       "ok": true,
-      "ms": 989,
-      "at": "2026-12-03T13:57:00.342Z"
+      "ms": 626,
+      "at": "2026-12-04T09:19:35.144Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1377,
-      "at": "2026-12-03T13:57:00.730Z"
+      "ms": 1374,
+      "at": "2026-12-04T09:19:35.891Z"
     },
     "macro": {
       "ok": true,
-      "ms": 5289,
-      "at": "2026-12-03T13:57:04.608Z"
+      "ms": 1560,
+      "at": "2026-12-04T09:19:36.014Z"
     }
   }
 }
