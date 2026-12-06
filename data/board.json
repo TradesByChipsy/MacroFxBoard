@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:28:26.445Z",
+  "generatedAt": "2026-12-06T14:45:45.015Z",
   "futures": [
     {
       "sym": "6E",
@@ -42,19 +42,9 @@
       "total": -1.3948444444444443,
       "evWarns": [
         {
-          "c": "USD",
-          "title": "Average Hourly Earnings m/m",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Non-Farm Employment Change",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Unemployment Rate",
-          "date": "2026-12-04T08:30:00-05:00"
+          "c": "EUR",
+          "title": "ECB President-Designate Hernandez de Cos Speaks",
+          "date": "2026-12-07T08:30:00-05:00"
         }
       ],
       "signal": {
@@ -116,23 +106,7 @@
       },
       "divergence": null,
       "total": -0.1414650727460347,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "Average Hourly Earnings m/m",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Non-Farm Employment Change",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Unemployment Rate",
-          "date": "2026-12-04T08:30:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -187,19 +161,19 @@
       "total": -0.6325391304347824,
       "evWarns": [
         {
-          "c": "USD",
-          "title": "Average Hourly Earnings m/m",
-          "date": "2026-12-04T08:30:00-05:00"
+          "c": "AUD",
+          "title": "Cash Rate",
+          "date": "2026-12-07T22:30:00-05:00"
         },
         {
-          "c": "USD",
-          "title": "Non-Farm Employment Change",
-          "date": "2026-12-04T08:30:00-05:00"
+          "c": "AUD",
+          "title": "RBA Rate Statement",
+          "date": "2026-12-07T22:30:00-05:00"
         },
         {
-          "c": "USD",
-          "title": "Unemployment Rate",
-          "date": "2026-12-04T08:30:00-05:00"
+          "c": "AUD",
+          "title": "RBA Press Conference",
+          "date": "2026-12-07T23:30:00-05:00"
         }
       ],
       "signal": {
@@ -261,33 +235,7 @@
       },
       "divergence": null,
       "total": -0.9665769441154274,
-      "evWarns": [
-        {
-          "c": "CAD",
-          "title": "Employment Change",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "CAD",
-          "title": "Unemployment Rate",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Average Hourly Earnings m/m",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Non-Farm Employment Change",
-          "date": "2026-12-04T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Unemployment Rate",
-          "date": "2026-12-04T08:30:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "weak",
         "label": "Tendenz Short",
@@ -303,14 +251,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 539.1864171875,
+      "polAge": 539.6151043402778,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 509.1864171875,
+      "cpiAge": 509.61510434027775,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 721.1864171875,
+      "uneAge": 721.6151043402778,
       "px": null
     },
     "EUR": {
@@ -320,7 +268,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 539.1864171875,
+      "polAge": 539.6151043402778,
       "px": -4.314123147991666
     },
     "JPY": {
@@ -330,14 +278,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 539.1864171875,
+      "polAge": 539.6151043402778,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 539.1864171875,
+      "cpiAge": 539.6151043402778,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 600.1864171875,
+      "uneAge": 600.6151043402778,
       "px": -1.7693522906793158
     },
     "AUD": {
@@ -347,11 +295,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 570.1864171875,
+      "polAge": 570.6151043402778,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 659.1864171875,
+      "uneAge": 659.6151043402778,
       "px": -6.804629954401964
     },
     "CAD": {
@@ -361,14 +309,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 539.1864171875,
+      "polAge": 539.6151043402778,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 539.1864171875,
+      "cpiAge": 539.6151043402778,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 631.1864171875,
+      "uneAge": 631.6151043402778,
       "px": -2.396842482956596
     }
   },
@@ -438,180 +386,140 @@
   },
   "events": [
     {
-      "title": "Spanish Parliamentary Election",
+      "title": "ECB President-Designate Hernandez de Cos Speaks",
       "c": "EUR",
-      "date": "2026-11-29T06:15:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "BOJ Gov Ueda Speaks",
-      "c": "JPY",
-      "date": "2026-11-29T20:05:00-05:00",
+      "date": "2026-12-07T08:30:00-05:00",
       "impact": "High",
       "fc": "",
       "prev": ""
     },
     {
-      "title": "German Prelim CPI m/m",
-      "c": "EUR",
-      "date": "2026-11-30T02:29:00-05:00",
-      "impact": "Medium",
-      "fc": "-0.3%",
-      "prev": "-0.2%"
+      "title": "Cash Rate",
+      "c": "AUD",
+      "date": "2026-12-07T22:30:00-05:00",
+      "impact": "High",
+      "fc": "4.85%",
+      "prev": "4.85%"
     },
     {
-      "title": "GDP m/m",
+      "title": "RBA Rate Statement",
+      "c": "AUD",
+      "date": "2026-12-07T22:30:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "RBA Press Conference",
+      "c": "AUD",
+      "date": "2026-12-07T23:30:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "c": "EUR",
+      "date": "2026-12-09T04:10:00-05:00",
+      "impact": "Medium",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "BOC Rate Statement",
       "c": "CAD",
-      "date": "2026-11-30T08:30:00-05:00",
+      "date": "2026-12-09T09:45:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "Overnight Rate",
+      "c": "CAD",
+      "date": "2026-12-09T09:45:00-05:00",
+      "impact": "High",
+      "fc": "2.75%",
+      "prev": "2.50%"
+    },
+    {
+      "title": "BOC Press Conference",
+      "c": "CAD",
+      "date": "2026-12-09T10:30:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "Federal Funds Rate",
+      "c": "USD",
+      "date": "2026-12-09T14:00:00-05:00",
+      "impact": "High",
+      "fc": "4.25%",
+      "prev": "4.00%"
+    },
+    {
+      "title": "FOMC Economic Projections",
+      "c": "USD",
+      "date": "2026-12-09T14:00:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "FOMC Statement",
+      "c": "USD",
+      "date": "2026-12-09T14:00:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "FOMC Press Conference",
+      "c": "USD",
+      "date": "2026-12-09T14:30:00-05:00",
+      "impact": "High",
+      "fc": "",
+      "prev": ""
+    },
+    {
+      "title": "Core CPI m/m",
+      "c": "USD",
+      "date": "2026-12-10T08:30:00-05:00",
+      "impact": "High",
+      "fc": "0.2%",
+      "prev": "0.3%"
+    },
+    {
+      "title": "Core CPI y/y",
+      "c": "USD",
+      "date": "2026-12-10T08:30:00-05:00",
+      "impact": "High",
+      "fc": "2.9%",
+      "prev": "2.6%"
+    },
+    {
+      "title": "CPI m/m",
+      "c": "USD",
+      "date": "2026-12-10T08:30:00-05:00",
       "impact": "High",
       "fc": "-0.1%",
-      "prev": "0.0%"
-    },
-    {
-      "title": "ECB President Lagarde Speaks",
-      "c": "EUR",
-      "date": "2026-11-30T09:30:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "ECB President Lagarde Speaks",
-      "c": "EUR",
-      "date": "2026-11-30T11:30:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "RBA Gov Bullock Speaks",
-      "c": "AUD",
-      "date": "2026-12-01T03:15:00-05:00",
-      "impact": "High",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "Core CPI Flash Estimate y/y",
-      "c": "EUR",
-      "date": "2026-12-01T05:00:00-05:00",
-      "impact": "Medium",
-      "fc": "2.6%",
-      "prev": "2.5%"
-    },
-    {
-      "title": "CPI Flash Estimate y/y",
-      "c": "EUR",
-      "date": "2026-12-01T05:00:00-05:00",
-      "impact": "Medium",
-      "fc": "3.8%",
-      "prev": "4.0%"
-    },
-    {
-      "title": "ISM Manufacturing PMI",
-      "c": "USD",
-      "date": "2026-12-01T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "55.0",
-      "prev": "55.5"
-    },
-    {
-      "title": "JOLTS Job Openings",
-      "c": "USD",
-      "date": "2026-12-01T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "7.44M",
-      "prev": "7.52M"
-    },
-    {
-      "title": "GDP q/q",
-      "c": "AUD",
-      "date": "2026-12-01T19:30:00-05:00",
-      "impact": "High",
-      "fc": "0.5%",
       "prev": "0.4%"
     },
     {
-      "title": "ECB President Lagarde Speaks",
-      "c": "EUR",
-      "date": "2026-12-02T03:40:00-05:00",
+      "title": "CPI y/y",
+      "c": "USD",
+      "date": "2026-12-10T08:30:00-05:00",
+      "impact": "High",
+      "fc": "3.7%",
+      "prev": "3.7%"
+    },
+    {
+      "title": "FOMC Member Waller Speaks",
+      "c": "USD",
+      "date": "2026-12-11T14:00:00-05:00",
       "impact": "Medium",
       "fc": "",
       "prev": ""
-    },
-    {
-      "title": "ECB President Lagarde Speaks",
-      "c": "EUR",
-      "date": "2026-12-03T04:00:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "ISM Services PMI",
-      "c": "USD",
-      "date": "2026-12-03T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "54.6",
-      "prev": "54.5"
-    },
-    {
-      "title": "Employment Change",
-      "c": "CAD",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "fc": "19.2K",
-      "prev": "-4.7K"
-    },
-    {
-      "title": "Unemployment Rate",
-      "c": "CAD",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "fc": "6.7%",
-      "prev": "6.7%"
-    },
-    {
-      "title": "Average Hourly Earnings m/m",
-      "c": "USD",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "fc": "0.3%",
-      "prev": "0.4%"
-    },
-    {
-      "title": "Non-Farm Employment Change",
-      "c": "USD",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "fc": "92K",
-      "prev": "165K"
-    },
-    {
-      "title": "Unemployment Rate",
-      "c": "USD",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "fc": "4.1%",
-      "prev": "4.1%"
-    },
-    {
-      "title": "Prelim UoM Consumer Sentiment",
-      "c": "USD",
-      "date": "2026-12-04T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "53.4",
-      "prev": "51.0"
-    },
-    {
-      "title": "Prelim UoM Inflation Expectations",
-      "c": "USD",
-      "date": "2026-12-04T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": "4.3%"
     }
   ],
   "recent": [
@@ -629,34 +537,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 96,
+      "ms": 91,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-06T04:28:21.589Z"
+      "at": "2026-12-06T14:45:39.405Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 154,
-      "at": "2026-12-06T04:28:21.651Z"
+      "ms": 260,
+      "at": "2026-12-06T14:45:39.584Z"
     },
     "recent": {
       "ok": true,
-      "ms": 202,
-      "at": "2026-12-06T04:28:21.699Z"
+      "ms": 345,
+      "at": "2026-12-06T14:45:39.670Z"
     },
     "fx": {
       "ok": true,
-      "ms": 382,
-      "at": "2026-12-06T04:28:21.874Z"
+      "ms": 598,
+      "at": "2026-12-06T14:45:39.911Z"
     },
     "cot": {
       "ok": true,
-      "ms": 2052,
-      "at": "2026-12-06T04:28:23.543Z"
+      "ms": 1493,
+      "at": "2026-12-06T14:45:40.805Z"
     },
     "macro": {
       "ok": true,
-      "ms": 4995,
-      "at": "2026-12-06T04:28:26.445Z"
+      "ms": 5861,
+      "at": "2026-12-06T14:45:45.015Z"
     }
   }
 }
