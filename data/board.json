@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:49:23.569Z",
+  "generatedAt": "2026-12-07T17:40:37.873Z",
   "futures": [
     {
       "sym": "6E",
@@ -12,7 +12,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-3,92 % vs USD",
+          "note": "-3,30 % vs USD",
           "stale": false
         },
         {
@@ -63,8 +63,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.0896545921157852,
-          "note": "-1,63 % vs USD",
+          "s": -0.8288106357019634,
+          "note": "-1,24 % vs USD",
           "stale": false
         },
         {
@@ -96,7 +96,7 @@
           "stale": true
         }
       ],
-      "fund": -0.45716580425084247,
+      "fund": -0.3367762859060016,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -105,7 +105,7 @@
         "sSmall": 2
       },
       "divergence": null,
-      "total": -0.1124160629755897,
+      "total": -0.028143400134201108,
       "evWarns": [],
       "signal": {
         "key": "none",
@@ -124,7 +124,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-6,58 % vs USD",
+          "note": "-6,20 % vs USD",
           "stale": false
         },
         {
@@ -192,8 +192,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.4463697551195733,
-          "note": "-2,17 % vs USD",
+          "s": -1.1981478829538408,
+          "note": "-1,80 % vs USD",
           "stale": false
         },
         {
@@ -225,7 +225,7 @@
           "stale": true
         }
       ],
-      "fund": -1.4703180541455272,
+      "fund": -1.3557541131459583,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -234,8 +234,24 @@
         "sSmall": 1.32
       },
       "divergence": null,
-      "total": -0.9176226379018689,
-      "evWarns": [],
+      "total": -0.8374278792021707,
+      "evWarns": [
+        {
+          "c": "CAD",
+          "title": "BOC Rate Statement",
+          "date": "2026-12-09T09:45:00-05:00"
+        },
+        {
+          "c": "CAD",
+          "title": "Overnight Rate",
+          "date": "2026-12-09T09:45:00-05:00"
+        },
+        {
+          "c": "CAD",
+          "title": "BOC Press Conference",
+          "date": "2026-12-09T10:30:00-05:00"
+        }
+      ],
       "signal": {
         "key": "weak",
         "label": "Tendenz Short",
@@ -251,14 +267,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 540.2009672337963,
+      "polAge": 540.7365494560186,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 510.2009672337963,
+      "cpiAge": 510.7365494560185,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 722.2009672337963,
+      "uneAge": 722.7365494560186,
       "px": null
     },
     "EUR": {
@@ -268,8 +284,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 540.2009672337963,
-      "px": -3.9160446714181507
+      "polAge": 540.7365494560186,
+      "px": -3.3043380661092137
     },
     "JPY": {
       "name": "Yen",
@@ -278,15 +294,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 540.2009672337963,
+      "polAge": 540.7365494560186,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 540.2009672337963,
+      "cpiAge": 540.7365494560186,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 601.2009672337963,
-      "px": -1.6344818881736778
+      "uneAge": 601.7365494560186,
+      "px": -1.2432159535529452
     },
     "AUD": {
       "name": "Aussie",
@@ -295,12 +311,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 571.2009672337963,
+      "polAge": 571.7365494560186,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 660.2009672337963,
-      "px": -6.580329016450803
+      "uneAge": 660.7365494560186,
+      "px": -6.195309765488255
     },
     "CAD": {
       "name": "CAD",
@@ -309,15 +325,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 540.2009672337963,
+      "polAge": 540.7365494560186,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 540.2009672337963,
+      "cpiAge": 540.7365494560186,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 632.2009672337963,
-      "px": -2.16955463267936
+      "uneAge": 632.7365494560186,
+      "px": -1.7972218244307614
     }
   },
   "cot": {
@@ -377,12 +393,12 @@
   "retail": null,
   "fx": {
     "from": "2026-11-05",
-    "date": "2026-12-04",
-    "days": 22,
-    "EUR": -3.9160446714181507,
-    "JPY": -1.6344818881736778,
-    "AUD": -6.580329016450803,
-    "CAD": -2.16955463267936
+    "date": "2026-12-07",
+    "days": 23,
+    "EUR": -3.3043380661092137,
+    "JPY": -1.2432159535529452,
+    "AUD": -6.195309765488255,
+    "CAD": -1.7972218244307614
   },
   "events": [
     {
@@ -686,7 +702,7 @@
     {
       "ccy": "EUR",
       "title": "European Union EU-Bonds Auction",
-      "date": "Mon, 7 Dec 2026 11:10 GMT",
+      "date": "Mon, 7 Dec 2026 10:40 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -696,7 +712,7 @@
     {
       "ccy": "EUR",
       "title": "European Union 2041 EU-Bonds Auction",
-      "date": "Mon, 7 Dec 2026 11:10 GMT",
+      "date": "Mon, 7 Dec 2026 10:40 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -706,7 +722,7 @@
     {
       "ccy": "EUR",
       "title": "European Union 2032 EU-Bonds Auction",
-      "date": "Mon, 7 Dec 2026 11:10 GMT",
+      "date": "Mon, 7 Dec 2026 10:40 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -967,34 +983,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 156,
+      "ms": 41,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-07T04:49:22.222Z"
+      "at": "2026-12-07T17:40:32.484Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 371,
-      "at": "2026-12-07T04:49:22.442Z"
+      "ms": 303,
+      "at": "2026-12-07T17:40:32.750Z"
     },
     "recent": {
       "ok": true,
-      "ms": 562,
-      "at": "2026-12-07T04:49:22.634Z"
+      "ms": 359,
+      "at": "2026-12-07T17:40:32.807Z"
     },
     "fx": {
       "ok": true,
-      "ms": 613,
-      "at": "2026-12-07T04:49:22.678Z"
+      "ms": 542,
+      "at": "2026-12-07T17:40:32.984Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1457,
-      "at": "2026-12-07T04:49:23.468Z"
+      "ms": 1463,
+      "at": "2026-12-07T17:40:33.862Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1505,
-      "at": "2026-12-07T04:49:23.569Z"
+      "ms": 5431,
+      "at": "2026-12-07T17:40:37.872Z"
     }
   }
 }
