@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T04:51:34.053Z",
+  "generatedAt": "2026-12-11T22:31:24.403Z",
   "futures": [
     {
       "sym": "6E",
       "base": "EUR",
       "label": "Euro FX",
-      "cot": -0.16799999999999998,
+      "cot": 0.003999999999999948,
       "cotCode": "099741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-3,11 % vs USD",
+          "note": "-3,45 % vs USD",
           "stale": false
         },
         {
@@ -34,33 +34,13 @@
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -1.24,
-        "sComm": 1.32,
-        "sSmall": 0.28
+        "sSpec": -1.12,
+        "sComm": 1.24,
+        "sSmall": 0.96
       },
       "divergence": null,
-      "total": -1.3948444444444443,
+      "total": -1.3432444444444442,
       "evWarns": [
-        {
-          "c": "USD",
-          "title": "Federal Funds Rate",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Economic Projections",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Statement",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Press Conference",
-          "date": "2026-12-09T14:30:00-05:00"
-        },
         {
           "c": "USD",
           "title": "Core CPI m/m",
@@ -92,7 +72,7 @@
       "sym": "6J",
       "base": "JPY",
       "label": "Japanese Yen",
-      "cot": 0.6920000000000001,
+      "cot": 0.41600000000000004,
       "cotCode": "097741",
       "parts": [
         {
@@ -135,33 +115,13 @@
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": 1.04,
-        "sComm": -0.76,
-        "sSmall": 2
+        "sSpec": 0.48,
+        "sComm": -0.32,
+        "sSmall": 1.36
       },
       "divergence": null,
-      "total": -0.2035520310941813,
+      "total": -0.2863520310941813,
       "evWarns": [
-        {
-          "c": "USD",
-          "title": "Federal Funds Rate",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Economic Projections",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Statement",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Press Conference",
-          "date": "2026-12-09T14:30:00-05:00"
-        },
         {
           "c": "USD",
           "title": "Core CPI m/m",
@@ -193,14 +153,14 @@
       "sym": "6A",
       "base": "AUD",
       "label": "Australian Dollar",
-      "cot": 0.16400000000000003,
+      "cot": -0.016000000000000028,
       "cotCode": "232741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-4,70 % vs USD",
+          "note": "-5,52 % vs USD",
           "stale": false
         },
         {
@@ -226,36 +186,16 @@
         }
       ],
       "fund": -0.9739130434782607,
-      "cotExtreme": true,
+      "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -0.88,
-        "sComm": 1.8,
-        "sSmall": 0.32
+        "sSpec": -0.68,
+        "sComm": 0.84,
+        "sSmall": 0.36
       },
       "divergence": null,
-      "total": -0.6325391304347824,
+      "total": -0.6865391304347824,
       "evWarns": [
-        {
-          "c": "USD",
-          "title": "Federal Funds Rate",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Economic Projections",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Statement",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Press Conference",
-          "date": "2026-12-09T14:30:00-05:00"
-        },
         {
           "c": "USD",
           "title": "Core CPI m/m",
@@ -287,14 +227,14 @@
       "sym": "6C",
       "base": "CAD",
       "label": "Canadian Dollar",
-      "cot": 0.372,
+      "cot": 0.14,
       "cotCode": "090741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.9643338296816257,
-          "note": "-1,45 % vs USD",
+          "s": -1.1581460209411678,
+          "note": "-1,74 % vs USD",
           "stale": false
         },
         {
@@ -326,52 +266,17 @@
           "stale": true
         }
       ],
-      "fund": -1.2478399347126283,
+      "fund": -1.3372917152939554,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": 0.24,
-        "sComm": -0.04,
-        "sSmall": 1.32
+        "sSpec": -0.44,
+        "sComm": 0.56,
+        "sSmall": 0.96
       },
       "divergence": null,
-      "total": -0.7618879542988397,
+      "total": -0.8941042007057687,
       "evWarns": [
-        {
-          "c": "CAD",
-          "title": "BOC Rate Statement",
-          "date": "2026-12-09T09:45:00-05:00"
-        },
-        {
-          "c": "CAD",
-          "title": "Overnight Rate",
-          "date": "2026-12-09T09:45:00-05:00"
-        },
-        {
-          "c": "CAD",
-          "title": "BOC Press Conference",
-          "date": "2026-12-09T10:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Federal Funds Rate",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Economic Projections",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Statement",
-          "date": "2026-12-09T14:00:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "FOMC Press Conference",
-          "date": "2026-12-09T14:30:00-05:00"
-        },
         {
           "c": "USD",
           "title": "Core CPI m/m",
@@ -408,14 +313,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 544.2024774652778,
+      "polAge": 544.9384768865741,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 514.2024774652778,
+      "cpiAge": 514.9384768865741,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 726.2024774652778,
+      "uneAge": 726.9384768865741,
       "px": null
     },
     "EUR": {
@@ -425,8 +330,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 544.2024774652778,
-      "px": -3.1127577175348753
+      "polAge": 544.9384768865741,
+      "px": -3.446307447784913
     },
     "JPY": {
       "name": "Yen",
@@ -435,14 +340,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 544.2024774652778,
+      "polAge": 544.9384768865741,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 544.2024774652778,
+      "cpiAge": 544.9384768865741,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 605.2024774652778,
+      "uneAge": 605.9384768865741,
       "px": -2.0576131687242816
     },
     "AUD": {
@@ -452,12 +357,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 575.2024774652778,
+      "polAge": 575.9384768865741,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 664.2024774652778,
-      "px": -4.701826956221988
+      "uneAge": 664.9384768865741,
+      "px": -5.522233712512925
     },
     "CAD": {
       "name": "CAD",
@@ -466,80 +371,80 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 544.2024774652778,
+      "polAge": 544.9384768865741,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 544.2024774652778,
+      "cpiAge": 544.9384768865741,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 636.2024774652778,
-      "px": -1.4465007445224387
+      "uneAge": 636.9384768865741,
+      "px": -1.737219031411752
     }
   },
   "cot": {
     "232741": {
-      "index": 6,
-      "net": -167381,
-      "netPct": -33.996275015182256,
-      "chg6w": -40089,
-      "commIdx": 95,
-      "commNet": 166413,
-      "smallIdx": 42,
-      "smallNet": 968,
-      "openInterest": 492351,
-      "weeks": 156,
-      "date": "2026-12-01"
+      "index": 33,
+      "net": -95822,
+      "netPct": -18.576311141870658,
+      "chg6w": 32493,
+      "commIdx": 71,
+      "commNet": 95038,
+      "smallIdx": 41,
+      "smallNet": 784,
+      "openInterest": 515829,
+      "weeks": 157,
+      "date": "2026-12-08"
     },
     "099741": {
-      "index": 19,
-      "net": -95094,
-      "netPct": -10.40264381659999,
-      "chg6w": 39430,
-      "commIdx": 83,
-      "commNet": 62808,
-      "smallIdx": 43,
-      "smallNet": 32286,
-      "openInterest": 914133,
-      "weeks": 156,
-      "date": "2026-12-01"
+      "index": 22,
+      "net": -82516,
+      "netPct": -9.048660290334396,
+      "chg6w": 61378,
+      "commIdx": 81,
+      "commNet": 57908,
+      "smallIdx": 26,
+      "smallNet": 24608,
+      "openInterest": 911914,
+      "weeks": 157,
+      "date": "2026-12-08"
     },
     "097741": {
-      "index": 76,
-      "net": 90615,
-      "netPct": 19.762970846809985,
-      "chg6w": 20737,
-      "commIdx": 31,
-      "commNet": -78376,
-      "smallIdx": 0,
-      "smallNet": -12239,
-      "openInterest": 458509,
-      "weeks": 156,
-      "date": "2026-12-01"
+      "index": 62,
+      "net": 40557,
+      "netPct": 8.825968023085009,
+      "chg6w": -61034,
+      "commIdx": 42,
+      "commNet": -34226,
+      "smallIdx": 16,
+      "smallNet": -6331,
+      "openInterest": 459519,
+      "weeks": 157,
+      "date": "2026-12-08"
     },
     "090741": {
-      "index": 56,
-      "net": -65095,
-      "netPct": -18.400165077139643,
-      "chg6w": 9614,
-      "commIdx": 49,
-      "commNet": 76434,
-      "smallIdx": 17,
-      "smallNet": -11339,
-      "openInterest": 353774,
-      "weeks": 156,
-      "date": "2026-12-01"
+      "index": 39,
+      "net": -105031,
+      "netPct": -29.130045290784587,
+      "chg6w": -38607,
+      "commIdx": 64,
+      "commNet": 113805,
+      "smallIdx": 26,
+      "smallNet": -8774,
+      "openInterest": 360559,
+      "weeks": 157,
+      "date": "2026-12-08"
     }
   },
   "retail": null,
   "fx": {
     "from": "2026-11-09",
-    "date": "2026-12-10",
-    "days": 24,
-    "EUR": -3.1127577175348753,
+    "date": "2026-12-11",
+    "days": 25,
+    "EUR": -3.446307447784913,
     "JPY": -2.0576131687242816,
-    "AUD": -4.701826956221988,
-    "CAD": -1.4465007445224387
+    "AUD": -5.522233712512925,
+    "CAD": -1.737219031411752
   },
   "events": [
     {
@@ -809,10 +714,10 @@
       "surprise": null
     },
     {
-      "ccy": "CAD",
-      "title": "Canada New Motor Vehicle Sales",
-      "date": "Fri, 11 Dec 2026 13:30 GMT",
-      "impact": "low",
+      "ccy": "EUR",
+      "title": "Spain Consumer Confidence",
+      "date": "Fri, 11 Dec 2026 12:30 GMT",
+      "impact": "medium",
       "prev": "",
       "cons": "",
       "act": "",
@@ -892,34 +797,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 102,
+      "ms": 127,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-11T04:51:33.080Z"
+      "at": "2026-12-11T22:31:22.491Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 291,
-      "at": "2026-12-11T04:51:33.279Z"
+      "ms": 466,
+      "at": "2026-12-11T22:31:22.833Z"
     },
     "recent": {
       "ok": true,
-      "ms": 322,
-      "at": "2026-12-11T04:51:33.311Z"
+      "ms": 668,
+      "at": "2026-12-11T22:31:23.036Z"
     },
     "fx": {
       "ok": true,
-      "ms": 410,
-      "at": "2026-12-11T04:51:33.387Z"
-    },
-    "cot": {
-      "ok": true,
-      "ms": 903,
-      "at": "2026-12-11T04:51:33.879Z"
+      "ms": 715,
+      "at": "2026-12-11T22:31:23.078Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1223,
-      "at": "2026-12-11T04:51:34.053Z"
+      "ms": 1451,
+      "at": "2026-12-11T22:31:23.778Z"
+    },
+    "cot": {
+      "ok": true,
+      "ms": 2041,
+      "at": "2026-12-11T22:31:24.403Z"
     }
   }
 }
