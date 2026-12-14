@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:44:22.653Z",
+  "generatedAt": "2026-12-14T23:39:52.116Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.6074759451123761,
-          "note": "-2,41 % vs USD",
+          "s": -2,
+          "note": "-3,04 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.6963354606991354,
+      "fund": -1.9206349206349205,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": 0.96
       },
       "divergence": null,
-      "total": -1.1862348224893946,
+      "total": -1.3432444444444442,
       "evWarns": [
         {
           "c": "USD",
@@ -50,12 +50,22 @@
           "c": "USD",
           "title": "PPI m/m",
           "date": "2026-12-15T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Core Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
         }
       ],
       "signal": {
-        "key": "weak",
-        "label": "Tendenz Short",
-        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
+        "key": "short",
+        "label": "SHORT",
+        "hint": "Nur Short-Setups: Breakdown-Retest, Value Area High, Absorption am Widerstand."
       }
     },
     {
@@ -68,8 +78,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.6261740763932414,
-          "note": "-0,94 % vs USD",
+          "s": -0.9058651638488957,
+          "note": "-1,36 % vs USD",
           "stale": false
         },
         {
@@ -101,7 +111,7 @@
           "stale": true
         }
       ],
-      "fund": -0.24325172007120685,
+      "fund": -0.37233991428150887,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -110,7 +120,7 @@
         "sSmall": 1.36
       },
       "divergence": null,
-      "total": -0.04547620404984477,
+      "total": -0.13583793999705618,
       "evWarns": [
         {
           "c": "USD",
@@ -121,6 +131,16 @@
           "c": "USD",
           "title": "PPI m/m",
           "date": "2026-12-15T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Core Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
         }
       ],
       "signal": {
@@ -140,7 +160,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-4,40 % vs USD",
+          "note": "-5,18 % vs USD",
           "stale": false
         },
         {
@@ -185,6 +205,16 @@
           "c": "USD",
           "title": "PPI m/m",
           "date": "2026-12-15T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Core Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
         }
       ],
       "signal": {
@@ -203,8 +233,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.46319039932627426,
-          "note": "-0,69 % vs USD",
+          "s": -0.8000561442908172,
+          "note": "-1,20 % vs USD",
           "stale": false
         },
         {
@@ -236,7 +266,7 @@
           "stale": true
         }
       ],
-      "fund": -1.016542966856312,
+      "fund": -1.172019464532255,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -245,7 +275,7 @@
         "sSmall": 0.96
       },
       "divergence": null,
-      "total": -0.6695800767994183,
+      "total": -0.7784136251725784,
       "evWarns": [
         {
           "c": "CAD",
@@ -271,6 +301,16 @@
           "c": "USD",
           "title": "PPI m/m",
           "date": "2026-12-15T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Core Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
+        },
+        {
+          "c": "USD",
+          "title": "Retail Sales m/m",
+          "date": "2026-12-16T08:30:00-05:00"
         }
       ],
       "signal": {
@@ -288,14 +328,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 547.1141510763889,
+      "polAge": 547.9860198611111,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 517.1141510763889,
+      "cpiAge": 517.9860198611111,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 729.1141510763889,
+      "uneAge": 729.9860198611111,
       "px": null
     },
     "EUR": {
@@ -305,8 +345,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 547.1141510763889,
-      "px": -2.4112139176685643
+      "polAge": 547.9860198611111,
+      "px": -3.0406116682364592
     },
     "JPY": {
       "name": "Yen",
@@ -315,15 +355,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 547.1141510763889,
+      "polAge": 547.9860198611111,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 547.1141510763889,
+      "cpiAge": 547.9860198611111,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 608.1141510763889,
-      "px": -0.9392611145898622
+      "uneAge": 608.9860198611111,
+      "px": -1.3587977457733436
     },
     "AUD": {
       "name": "Aussie",
@@ -332,12 +372,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 578.1141510763889,
+      "polAge": 578.9860198611111,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 667.1141510763889,
-      "px": -4.39942705136076
+      "uneAge": 667.9860198611111,
+      "px": -5.177000204624527
     },
     "CAD": {
       "name": "CAD",
@@ -346,15 +386,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 547.1141510763889,
+      "polAge": 547.9860198611111,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 547.1141510763889,
+      "cpiAge": 547.9860198611111,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 639.1141510763889,
-      "px": -0.6947855989894114
+      "uneAge": 639.9860198611111,
+      "px": -1.2000842164362258
     }
   },
   "cot": {
@@ -414,12 +454,12 @@
   "retail": null,
   "fx": {
     "from": "2026-11-12",
-    "date": "2026-12-11",
-    "days": 22,
-    "EUR": -2.4112139176685643,
-    "JPY": -0.9392611145898622,
-    "AUD": -4.39942705136076,
-    "CAD": -0.6947855989894114
+    "date": "2026-12-14",
+    "days": 23,
+    "EUR": -3.0406116682364592,
+    "JPY": -1.3587977457733436,
+    "AUD": -5.177000204624527,
+    "CAD": -1.2000842164362258
   },
   "events": [
     {
@@ -447,14 +487,6 @@
       "prev": "1.8%"
     },
     {
-      "title": "Common CPI y/y",
-      "c": "CAD",
-      "date": "2026-12-14T08:30:00-05:00",
-      "impact": "Medium",
-      "fc": "2.6%",
-      "prev": "2.5%"
-    },
-    {
       "title": "Core PPI m/m",
       "c": "USD",
       "date": "2026-12-15T08:30:00-05:00",
@@ -467,7 +499,7 @@
       "c": "USD",
       "date": "2026-12-15T08:30:00-05:00",
       "impact": "High",
-      "fc": "-0.2%",
+      "fc": "-0.1%",
       "prev": "0.3%"
     },
     {
@@ -483,7 +515,7 @@
       "c": "EUR",
       "date": "2026-12-16T03:15:00-05:00",
       "impact": "Medium",
-      "fc": "48.0",
+      "fc": "47.9",
       "prev": "47.9"
     },
     {
@@ -507,7 +539,7 @@
       "c": "EUR",
       "date": "2026-12-16T03:30:00-05:00",
       "impact": "Medium",
-      "fc": "54.7",
+      "fc": "54.6",
       "prev": "54.0"
     },
     {
@@ -531,7 +563,7 @@
       "c": "AUD",
       "date": "2026-12-16T19:30:00-05:00",
       "impact": "High",
-      "fc": "20.5K",
+      "fc": "23.0K",
       "prev": "-43.5K"
     },
     {
@@ -571,7 +603,7 @@
       "c": "USD",
       "date": "2026-12-17T08:30:00-05:00",
       "impact": "Medium",
-      "fc": "11.8",
+      "fc": "12.3",
       "prev": "6.3"
     },
     {
@@ -906,34 +938,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 126,
+      "ms": 79,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-14T02:44:20.802Z"
+      "at": "2026-12-14T23:39:51.060Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 492,
-      "at": "2026-12-14T02:44:21.173Z"
-    },
-    "fx": {
-      "ok": true,
-      "ms": 615,
-      "at": "2026-12-14T02:44:21.290Z"
+      "ms": 389,
+      "at": "2026-12-14T23:39:51.378Z"
     },
     "recent": {
       "ok": true,
-      "ms": 700,
-      "at": "2026-12-14T02:44:21.382Z"
+      "ms": 415,
+      "at": "2026-12-14T23:39:51.406Z"
     },
-    "macro": {
+    "fx": {
       "ok": true,
-      "ms": 1307,
-      "at": "2026-12-14T02:44:21.924Z"
+      "ms": 452,
+      "at": "2026-12-14T23:39:51.432Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1979,
-      "at": "2026-12-14T02:44:22.653Z"
+      "ms": 946,
+      "at": "2026-12-14T23:39:51.925Z"
+    },
+    "macro": {
+      "ok": true,
+      "ms": 1279,
+      "at": "2026-12-14T23:39:52.116Z"
     }
   }
 }
