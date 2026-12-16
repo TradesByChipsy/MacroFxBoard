@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:11:23.622Z",
+  "generatedAt": "2026-12-16T20:27:56.070Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.9819999042156144,
-          "note": "-2,97 % vs USD",
+          "s": -2,
+          "note": "-3,25 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.9103491516152715,
+      "fund": -1.9206349206349205,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": 0.96
       },
       "divergence": null,
-      "total": -1.33604440613069,
+      "total": -1.3432444444444442,
       "evWarns": [
         {
           "c": "USD",
@@ -93,8 +93,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.8500000000000025,
-          "note": "-1,28 % vs USD",
+          "s": -0.8375000000000021,
+          "note": "-1,26 % vs USD",
           "stale": false
         },
         {
@@ -126,7 +126,7 @@
           "stale": true
         }
       ],
-      "fund": -0.34655599250509656,
+      "fund": -0.3407867617358657,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -135,7 +135,7 @@
         "sSmall": 1.36
       },
       "divergence": null,
-      "total": -0.11778919475356757,
+      "total": -0.11375073321510597,
       "evWarns": [
         {
           "c": "USD",
@@ -190,7 +190,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-5,33 % vs USD",
+          "note": "-6,00 % vs USD",
           "stale": false
         },
         {
@@ -273,8 +273,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.8135783419834564,
-          "note": "-1,22 % vs USD",
+          "s": -0.8696871931547149,
+          "note": "-1,30 % vs USD",
           "stale": false
         },
         {
@@ -306,7 +306,7 @@
           "stale": true
         }
       ],
-      "fund": -1.1782604788519346,
+      "fund": -1.2041568717002078,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -315,23 +315,8 @@
         "sSmall": 0.96
       },
       "divergence": null,
-      "total": -0.7827823351963542,
+      "total": -0.8009098101901454,
       "evWarns": [
-        {
-          "c": "CAD",
-          "title": "CPI m/m",
-          "date": "2026-12-14T08:30:00-05:00"
-        },
-        {
-          "c": "CAD",
-          "title": "Median CPI y/y",
-          "date": "2026-12-14T08:30:00-05:00"
-        },
-        {
-          "c": "CAD",
-          "title": "Trimmed CPI y/y",
-          "date": "2026-12-14T08:30:00-05:00"
-        },
         {
           "c": "USD",
           "title": "Core PPI m/m",
@@ -368,14 +353,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 549.341245625,
+      "polAge": 549.8527322916667,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 519.341245625,
+      "cpiAge": 519.8527322916667,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 731.341245625,
+      "uneAge": 731.8527322916667,
       "px": null
     },
     "EUR": {
@@ -385,8 +370,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 549.341245625,
-      "px": -2.9729998563234217
+      "polAge": 549.8527322916667,
+      "px": -3.2515113670273266
     },
     "JPY": {
       "name": "Yen",
@@ -395,15 +380,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 549.341245625,
+      "polAge": 549.8527322916667,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 549.341245625,
+      "cpiAge": 549.8527322916667,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 610.341245625,
-      "px": -1.275000000000004
+      "uneAge": 610.8527322916667,
+      "px": -1.2562500000000032
     },
     "AUD": {
       "name": "Aussie",
@@ -412,12 +397,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 580.341245625,
+      "polAge": 580.8527322916667,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 669.341245625,
-      "px": -5.3263672140046125
+      "uneAge": 669.8527322916667,
+      "px": -6.004885330438325
     },
     "CAD": {
       "name": "CAD",
@@ -426,15 +411,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 549.341245625,
+      "polAge": 549.8527322916667,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 549.341245625,
+      "cpiAge": 549.8527322916667,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 641.341245625,
-      "px": -1.2203675129751845
+      "uneAge": 641.8527322916667,
+      "px": -1.3045307897320724
     }
   },
   "cot": {
@@ -494,12 +479,12 @@
   "retail": null,
   "fx": {
     "from": "2026-11-13",
-    "date": "2026-12-15",
-    "days": 23,
-    "EUR": -2.9729998563234217,
-    "JPY": -1.275000000000004,
-    "AUD": -5.3263672140046125,
-    "CAD": -1.2203675129751845
+    "date": "2026-12-16",
+    "days": 24,
+    "EUR": -3.2515113670273266,
+    "JPY": -1.2562500000000032,
+    "AUD": -6.004885330438325,
+    "CAD": -1.3045307897320724
   },
   "events": [
     {
@@ -603,7 +588,7 @@
       "c": "AUD",
       "date": "2026-12-16T19:30:00-05:00",
       "impact": "High",
-      "fc": "23.0K",
+      "fc": "21.5K",
       "prev": "-43.5K"
     },
     {
@@ -748,16 +733,6 @@
       "ccy": "JPY",
       "title": "Japan Tertiary Industry Index MoM",
       "date": "Wed, 16 Dec 2026 04:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Germany Ifo Expectations",
-      "date": "Wed, 16 Dec 2026 08:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -1198,34 +1173,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 74,
+      "ms": 66,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-16T08:11:22.530Z"
+      "at": "2026-12-16T20:27:54.781Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 146,
-      "at": "2026-12-16T08:11:22.606Z"
+      "ms": 200,
+      "at": "2026-12-16T20:27:54.919Z"
     },
     "recent": {
       "ok": true,
-      "ms": 324,
-      "at": "2026-12-16T08:11:22.785Z"
+      "ms": 296,
+      "at": "2026-12-16T20:27:55.016Z"
     },
     "fx": {
       "ok": true,
-      "ms": 384,
-      "at": "2026-12-16T08:11:22.839Z"
+      "ms": 426,
+      "at": "2026-12-16T20:27:55.141Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1198,
-      "at": "2026-12-16T08:11:23.606Z"
+      "ms": 1039,
+      "at": "2026-12-16T20:27:55.713Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1167,
-      "at": "2026-12-16T08:11:23.621Z"
+      "ms": 1356,
+      "at": "2026-12-16T20:27:56.070Z"
     }
   }
 }
