@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:53:28.038Z",
+  "generatedAt": "2026-12-18T11:40:39.005Z",
   "futures": [
     {
       "sym": "6E",
@@ -140,12 +140,12 @@
         {
           "c": "JPY",
           "title": "BOJ Policy Rate",
-          "date": "2026-12-17T22:30:00-05:00"
+          "date": "2026-12-17T21:53:00-05:00"
         },
         {
           "c": "JPY",
           "title": "Monetary Policy Statement",
-          "date": "2026-12-17T22:30:00-05:00"
+          "date": "2026-12-17T21:53:00-05:00"
         },
         {
           "c": "JPY",
@@ -313,14 +313,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 551.1204634027778,
+      "polAge": 551.4865625578703,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 521.1204634027778,
+      "cpiAge": 521.4865625578703,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 733.1204634027778,
+      "uneAge": 733.4865625578703,
       "px": null
     },
     "EUR": {
@@ -330,7 +330,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 551.1204634027778,
+      "polAge": 551.4865625578703,
       "px": -2.8283807300041985
     },
     "JPY": {
@@ -340,14 +340,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 551.1204634027778,
+      "polAge": 551.4865625578703,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 551.1204634027778,
+      "cpiAge": 551.4865625578703,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 612.1204634027778,
+      "uneAge": 612.4865625578703,
       "px": -0.9962406015037617
     },
     "AUD": {
@@ -357,11 +357,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 582.1204634027778,
+      "polAge": 582.4865625578703,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 671.1204634027778,
+      "uneAge": 671.4865625578703,
       "px": -4.91216216216217
     },
     "CAD": {
@@ -371,14 +371,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 551.1204634027778,
+      "polAge": 551.4865625578703,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 551.1204634027778,
+      "cpiAge": 551.4865625578703,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 643.1204634027778,
+      "uneAge": 643.4865625578703,
       "px": -1.0710535526776255
     }
   },
@@ -602,7 +602,7 @@
     {
       "title": "BOJ Policy Rate",
       "c": "JPY",
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "impact": "High",
       "fc": "<1.50%",
       "prev": "<1.25%"
@@ -610,7 +610,7 @@
     {
       "title": "Monetary Policy Statement",
       "c": "JPY",
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "impact": "High",
       "fc": "",
       "prev": ""
@@ -751,16 +751,6 @@
     },
     {
       "ccy": "EUR",
-      "title": "Italy Current Account",
-      "date": "Fri, 18 Dec 2026 09:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
       "title": "Italy Industrial Sales MoM",
       "date": "Fri, 18 Dec 2026 09:00 GMT",
       "impact": "low",
@@ -784,6 +774,16 @@
       "title": "Euro Area ECB Survey of Monetary Analysts",
       "date": "Fri, 18 Dec 2026 09:00 GMT",
       "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Current Account",
+      "date": "Fri, 18 Dec 2026 09:15 GMT",
+      "impact": "low",
       "prev": "",
       "cons": "",
       "act": "",
@@ -943,34 +943,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 85,
+      "ms": 264,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-18T02:53:27.098Z"
+      "at": "2026-12-18T11:40:37.911Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 229,
-      "at": "2026-12-18T02:53:27.246Z"
-    },
-    "recent": {
-      "ok": true,
-      "ms": 323,
-      "at": "2026-12-18T02:53:27.342Z"
+      "ms": 401,
+      "at": "2026-12-18T11:40:38.107Z"
     },
     "fx": {
       "ok": true,
-      "ms": 365,
-      "at": "2026-12-18T02:53:27.378Z"
+      "ms": 566,
+      "at": "2026-12-18T11:40:38.213Z"
+    },
+    "recent": {
+      "ok": true,
+      "ms": 538,
+      "at": "2026-12-18T11:40:38.245Z"
     },
     "cot": {
       "ok": true,
-      "ms": 870,
-      "at": "2026-12-18T02:53:27.882Z"
+      "ms": 1257,
+      "at": "2026-12-18T11:40:38.903Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1070,
-      "at": "2026-12-18T02:53:28.038Z"
+      "ms": 1922,
+      "at": "2026-12-18T11:40:39.005Z"
     }
   }
 }
