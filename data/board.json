@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:33:34.616Z",
+  "generatedAt": "2026-12-18T02:53:28.038Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -2,
-          "note": "-3,18 % vs USD",
+          "s": -1.8855871533361324,
+          "note": "-2,83 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.9206349206349205,
+      "fund": -1.8552561511127104,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": 0.2
       },
       "divergence": null,
-      "total": -1.3912444444444443,
+      "total": -1.3454793057788972,
       "evWarns": [
         {
           "c": "USD",
@@ -83,8 +83,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.49583333333333235,
-          "note": "-0,74 % vs USD",
+          "s": -0.6641604010025077,
+          "note": "-1,00 % vs USD",
           "stale": false
         },
         {
@@ -116,7 +116,7 @@
           "stale": true
         }
       ],
-      "fund": -0.1830944540435565,
+      "fund": -0.26078386989086827,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -125,7 +125,7 @@
         "sSmall": 1.68
       },
       "divergence": null,
-      "total": 0.0026338821695104375,
+      "total": -0.05174870892360778,
       "evWarns": [
         {
           "c": "USD",
@@ -170,7 +170,7 @@
           "name": "Preis-Momentum 30T",
           "w": 0.3,
           "s": -2,
-          "note": "-5,35 % vs USD",
+          "note": "-4,91 % vs USD",
           "stale": false
         },
         {
@@ -243,8 +243,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.8416327675690856,
-          "note": "-1,26 % vs USD",
+          "s": -0.7140357017850836,
+          "note": "-1,07 % vs USD",
           "stale": false
         },
         {
@@ -276,7 +276,7 @@
           "stale": true
         }
       ],
-      "fund": -1.1912086752760713,
+      "fund": -1.132317721837301,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -285,7 +285,7 @@
         "sSmall": 0.76
       },
       "divergence": null,
-      "total": -0.8242460726932498,
+      "total": -0.7830224052861107,
       "evWarns": [
         {
           "c": "USD",
@@ -313,14 +313,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 550.8983173148148,
+      "polAge": 551.1204634027778,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 520.8983173148148,
+      "cpiAge": 521.1204634027778,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 732.8983173148148,
+      "uneAge": 733.1204634027778,
       "px": null
     },
     "EUR": {
@@ -330,8 +330,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 550.8983173148148,
-      "px": -3.1840938981664735
+      "polAge": 551.1204634027778,
+      "px": -2.8283807300041985
     },
     "JPY": {
       "name": "Yen",
@@ -340,15 +340,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 550.8983173148148,
+      "polAge": 551.1204634027778,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 550.8983173148148,
+      "cpiAge": 551.1204634027778,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 611.8983173148148,
-      "px": -0.7437499999999986
+      "uneAge": 612.1204634027778,
+      "px": -0.9962406015037617
     },
     "AUD": {
       "name": "Aussie",
@@ -357,12 +357,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 581.8983173148148,
+      "polAge": 582.1204634027778,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 670.8983173148148,
-      "px": -5.353507938661961
+      "uneAge": 671.1204634027778,
+      "px": -4.91216216216217
     },
     "CAD": {
       "name": "CAD",
@@ -371,15 +371,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 550.8983173148148,
+      "polAge": 551.1204634027778,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 550.8983173148148,
+      "cpiAge": 551.1204634027778,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 642.8983173148148,
-      "px": -1.2624491513536285
+      "uneAge": 643.1204634027778,
+      "px": -1.0710535526776255
     }
   },
   "cot": {
@@ -438,13 +438,13 @@
   },
   "retail": null,
   "fx": {
-    "from": "2026-11-13",
+    "from": "2026-11-16",
     "date": "2026-12-17",
-    "days": 25,
-    "EUR": -3.1840938981664735,
-    "JPY": -0.7437499999999986,
-    "AUD": -5.353507938661961,
-    "CAD": -1.2624491513536285
+    "days": 24,
+    "EUR": -2.8283807300041985,
+    "JPY": -0.9962406015037617,
+    "AUD": -4.91216216216217,
+    "CAD": -1.0710535526776255
   },
   "events": [
     {
@@ -650,59 +650,9 @@
   ],
   "recent": [
     {
-      "ccy": "AUD",
-      "title": "Australia Consumer Inflation Expectations",
-      "date": "Thu, 17 Dec 2026 00:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia Part Time Employment Chg",
-      "date": "Thu, 17 Dec 2026 00:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia Participation Rate",
-      "date": "Thu, 17 Dec 2026 00:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia Full Time Employment Chg",
-      "date": "Thu, 17 Dec 2026 00:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia Employment Change",
-      "date": "Thu, 17 Dec 2026 00:30 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia Unemployment Rate",
-      "date": "Thu, 17 Dec 2026 00:30 GMT",
+      "ccy": "JPY",
+      "title": "Japan BoJ Interest Rate Decision",
+      "date": "Fri, 18 Dec 2026 03:00 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -711,9 +661,9 @@
     },
     {
       "ccy": "JPY",
-      "title": "Japan 3-Month Bill Auction",
-      "date": "Thu, 17 Dec 2026 03:35 GMT",
-      "impact": "low",
+      "title": "Japan BoJ Monetary Policy Statement",
+      "date": "Fri, 18 Dec 2026 03:00 GMT",
+      "impact": "medium",
       "prev": "",
       "cons": "",
       "act": "",
@@ -721,18 +671,8 @@
     },
     {
       "ccy": "JPY",
-      "title": "Japan 20-Year JGB Auction",
-      "date": "Thu, 17 Dec 2026 03:35 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France Business Confidence",
-      "date": "Thu, 17 Dec 2026 07:45 GMT",
+      "title": "Japan BoJ Press Conference",
+      "date": "Fri, 18 Dec 2026 06:30 GMT",
       "impact": "medium",
       "prev": "",
       "cons": "",
@@ -741,8 +681,18 @@
     },
     {
       "ccy": "EUR",
-      "title": "France Business Climate Indicator",
-      "date": "Thu, 17 Dec 2026 07:45 GMT",
+      "title": "Germany PPI YoY",
+      "date": "Fri, 18 Dec 2026 07:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Germany PPI MoM",
+      "date": "Fri, 18 Dec 2026 07:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -751,18 +701,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Germany Ifo Current Conditions",
-      "date": "Thu, 17 Dec 2026 09:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Germany Ifo Business Climate",
-      "date": "Thu, 17 Dec 2026 09:00 GMT",
+      "title": "Germany GfK Consumer Confidence",
+      "date": "Fri, 18 Dec 2026 07:00 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -771,8 +711,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Germany Ifo Expectations",
-      "date": "Thu, 17 Dec 2026 09:00 GMT",
+      "title": "France PPI YoY",
+      "date": "Fri, 18 Dec 2026 07:45 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -781,8 +721,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Euro Area Inflation Rate MoM",
-      "date": "Thu, 17 Dec 2026 10:00 GMT",
+      "title": "France PPI MoM",
+      "date": "Fri, 18 Dec 2026 07:45 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -791,18 +731,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Euro Area CPI",
-      "date": "Thu, 17 Dec 2026 10:00 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area Inflation Rate YoY",
-      "date": "Thu, 17 Dec 2026 10:00 GMT",
+      "title": "Euro Area Current Account",
+      "date": "Fri, 18 Dec 2026 09:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -811,8 +741,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Euro Area Labour Cost Index YoY",
-      "date": "Thu, 17 Dec 2026 10:00 GMT",
+      "title": "Euro Area Current Account s.a",
+      "date": "Fri, 18 Dec 2026 09:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -821,8 +751,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Euro Area Wage Growth YoY",
-      "date": "Thu, 17 Dec 2026 10:00 GMT",
+      "title": "Italy Current Account",
+      "date": "Fri, 18 Dec 2026 09:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -831,8 +761,48 @@
     },
     {
       "ccy": "EUR",
-      "title": "Euro Area Core Inflation Rate YoY",
-      "date": "Thu, 17 Dec 2026 10:00 GMT",
+      "title": "Italy Industrial Sales MoM",
+      "date": "Fri, 18 Dec 2026 09:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Industrial Sales YoY",
+      "date": "Fri, 18 Dec 2026 09:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area ECB Survey of Monetary Analysts",
+      "date": "Fri, 18 Dec 2026 09:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Construction Output YoY",
+      "date": "Fri, 18 Dec 2026 10:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area Construction Output YoY",
+      "date": "Fri, 18 Dec 2026 10:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -841,18 +811,8 @@
     },
     {
       "ccy": "CAD",
-      "title": "Canada CFIB Business Barometer",
-      "date": "Thu, 17 Dec 2026 13:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Interest Rate Decision",
-      "date": "Thu, 17 Dec 2026 13:15 GMT",
+      "title": "Canada Retail Sales YoY",
+      "date": "Fri, 18 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -860,9 +820,9 @@
       "surprise": null
     },
     {
-      "ccy": "EUR",
-      "title": "Euro Area Deposit Facility Rate",
-      "date": "Thu, 17 Dec 2026 13:15 GMT",
+      "ccy": "CAD",
+      "title": "Canada Retail Sales MoM",
+      "date": "Fri, 18 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -870,19 +830,19 @@
       "surprise": null
     },
     {
-      "ccy": "EUR",
-      "title": "Euro Area Marginal Lending Rate",
-      "date": "Thu, 17 Dec 2026 13:15 GMT",
-      "impact": "low",
+      "ccy": "CAD",
+      "title": "Canada Retail Sales Ex Autos MoM",
+      "date": "Fri, 18 Dec 2026 13:30 GMT",
+      "impact": "high",
       "prev": "",
       "cons": "",
       "act": "",
       "surprise": null
     },
     {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Monetary Policy Statement",
-      "date": "Thu, 17 Dec 2026 13:15 GMT",
+      "ccy": "USD",
+      "title": "United States Current Account",
+      "date": "Fri, 18 Dec 2026 13:30 GMT",
       "impact": "medium",
       "prev": "",
       "cons": "",
@@ -891,68 +851,8 @@
     },
     {
       "ccy": "CAD",
-      "title": "Canada Foreign Securities Purchases",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada PPI MoM",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada PPI YoY",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada Foreign Securities Purchases by Canadians",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada Raw Materials Prices MoM",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada Raw Materials Prices YoY",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Continuing Jobless Claims",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "Canada Retail Sales MoM",
+      "date": "Fri, 18 Dec 2026 13:30 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -961,8 +861,18 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Initial Jobless Claims",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States Michigan Current Conditions",
+      "date": "Fri, 18 Dec 2026 15:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Michigan Consumer Sentiment",
+      "date": "Fri, 18 Dec 2026 15:00 GMT",
       "impact": "high",
       "prev": "",
       "cons": "",
@@ -971,28 +881,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Jobless Claims 4-week Average",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Building Permits",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Philly Fed CAPEX Index",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States Michigan Inflation Expectations",
+      "date": "Fri, 18 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -1001,28 +891,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Import Prices MoM",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Housing Starts",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Philly Fed Employment",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States Michigan Consumer Expectations",
+      "date": "Fri, 18 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -1031,8 +901,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Export Prices YoY",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States Michigan 5 Year Inflation Expectations",
+      "date": "Fri, 18 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -1041,18 +911,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Export Prices MoM",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Philly Fed New Orders",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States CB Leading Index MoM",
+      "date": "Fri, 18 Dec 2026 15:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -1061,8 +921,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Philly Fed Prices Paid",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States Baker Hughes Oil Rig Count",
+      "date": "Fri, 18 Dec 2026 18:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -1071,239 +931,9 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Housing Starts MoM",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Building Permits MoM",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Philly Fed Business Conditions",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
+      "title": "United States Baker Hughes Total Rigs Count",
+      "date": "Fri, 18 Dec 2026 18:00 GMT",
       "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Philadelphia Fed Manufacturing Index",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Import Prices YoY",
-      "date": "Thu, 17 Dec 2026 13:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Press Conference",
-      "date": "Thu, 17 Dec 2026 13:45 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area ECB Staff Macroeconomic Projections",
-      "date": "Thu, 17 Dec 2026 14:45 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Pending Home Sales YoY",
-      "date": "Thu, 17 Dec 2026 15:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Pending Home Sales MoM",
-      "date": "Thu, 17 Dec 2026 15:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States EIA Natural Gas Stocks Change",
-      "date": "Thu, 17 Dec 2026 15:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Kansas Fed Manufacturing Index",
-      "date": "Thu, 17 Dec 2026 16:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Kansas Fed Composite Index",
-      "date": "Thu, 17 Dec 2026 16:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Atlanta Fed GDPNow",
-      "date": "Thu, 17 Dec 2026 16:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 8-Week Bill Auction",
-      "date": "Thu, 17 Dec 2026 16:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 4-Week Bill Auction",
-      "date": "Thu, 17 Dec 2026 16:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada 30-Year Bond Auction",
-      "date": "Thu, 17 Dec 2026 17:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 30-Year Mortgage Rate",
-      "date": "Thu, 17 Dec 2026 17:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 15-Year Mortgage Rate",
-      "date": "Thu, 17 Dec 2026 17:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Fed Balance Sheet",
-      "date": "Thu, 17 Dec 2026 21:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Reserve Balances with Fed Banks",
-      "date": "Thu, 17 Dec 2026 21:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Inflation Rate Ex-Food and Energy YoY",
-      "date": "Thu, 17 Dec 2026 23:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Inflation Rate YoY",
-      "date": "Thu, 17 Dec 2026 23:30 GMT",
-      "impact": "high",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Inflation Rate MoM",
-      "date": "Thu, 17 Dec 2026 23:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Core Inflation Rate YoY",
-      "date": "Thu, 17 Dec 2026 23:30 GMT",
-      "impact": "medium",
       "prev": "",
       "cons": "",
       "act": "",
@@ -1313,34 +943,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 78,
+      "ms": 85,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-17T21:33:33.590Z"
+      "at": "2026-12-18T02:53:27.098Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 257,
-      "at": "2026-12-17T21:33:33.772Z"
+      "ms": 229,
+      "at": "2026-12-18T02:53:27.246Z"
     },
     "recent": {
       "ok": true,
-      "ms": 331,
-      "at": "2026-12-17T21:33:33.847Z"
+      "ms": 323,
+      "at": "2026-12-18T02:53:27.342Z"
     },
     "fx": {
       "ok": true,
-      "ms": 344,
-      "at": "2026-12-17T21:33:33.856Z"
+      "ms": 365,
+      "at": "2026-12-18T02:53:27.378Z"
     },
     "cot": {
       "ok": true,
-      "ms": 784,
-      "at": "2026-12-17T21:33:34.295Z"
+      "ms": 870,
+      "at": "2026-12-18T02:53:27.882Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1143,
-      "at": "2026-12-17T21:33:34.616Z"
+      "ms": 1070,
+      "at": "2026-12-18T02:53:28.038Z"
     }
   }
 }
