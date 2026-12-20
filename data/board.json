@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:32:18.886Z",
+  "generatedAt": "2026-12-20T11:16:15.186Z",
   "futures": [
     {
       "sym": "6E",
@@ -14,23 +14,9 @@
           "s": -1.644474667485607,
           "note": "-2,47 % vs USD",
           "stale": false
-        },
-        {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": -2,
-          "note": "-2,25 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -1.5833333333333333,
-          "note": "2,0 % vs 4,4 %",
-          "stale": true
         }
       ],
-      "fund": -1.7174775877695532,
+      "fund": -1.644474667485607,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +25,7 @@
         "sSmall": -0.16
       },
       "divergence": null,
-      "total": -1.276634311438687,
+      "total": -1.225532267239925,
       "evWarns": [],
       "signal": {
         "key": "short",
@@ -60,37 +46,9 @@
           "s": -0.8698197633086657,
           "note": "-1,30 % vs USD",
           "stale": false
-        },
-        {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": 2,
-          "note": "0,45 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -2,
-          "note": "0,5 % vs 4,4 %",
-          "stale": true
-        },
-        {
-          "name": "Inflationsdruck",
-          "w": 0.075,
-          "s": 0.5298480649558401,
-          "note": "CPI 3,2 vs 2,7 %",
-          "stale": true
-        },
-        {
-          "name": "Arbeitsmarkt-Trend",
-          "w": 0.05,
-          "s": -1.200000000000001,
-          "note": "Δ6M 0,30 vs 0,00 pp",
-          "stale": true
         }
       ],
-      "fund": -0.3557035755706335,
+      "fund": -0.8698197633086657,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -99,24 +57,8 @@
         "sSmall": 1.68
       },
       "divergence": null,
-      "total": -0.12899250289944342,
-      "evWarns": [
-        {
-          "c": "JPY",
-          "title": "BOJ Policy Rate",
-          "date": "2026-12-17T21:53:00-05:00"
-        },
-        {
-          "c": "JPY",
-          "title": "Monetary Policy Statement",
-          "date": "2026-12-17T21:53:00-05:00"
-        },
-        {
-          "c": "JPY",
-          "title": "BOJ Press Conference",
-          "date": "2026-12-18T01:30:00-05:00"
-        }
-      ],
+      "total": -0.488873834316066,
+      "evWarns": [],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -136,30 +78,9 @@
           "s": -2,
           "note": "-4,07 % vs USD",
           "stale": false
-        },
-        {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": 1.0000000000000009,
-          "note": "-0,50 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -0.3499999999999999,
-          "note": "3,9 % vs 4,4 %",
-          "stale": true
-        },
-        {
-          "name": "Arbeitsmarkt-Trend",
-          "w": 0.05,
-          "s": -1,
-          "note": "Δ6M 0,25 vs 0,00 pp",
-          "stale": true
         }
       ],
-      "fund": -0.9739130434782607,
+      "fund": -2,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -168,12 +89,12 @@
         "sSmall": 0.44
       },
       "divergence": null,
-      "total": -0.6745391304347824,
+      "total": -1.3927999999999998,
       "evWarns": [],
       "signal": {
-        "key": "weak",
-        "label": "Tendenz Short",
-        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
+        "key": "short",
+        "label": "SHORT",
+        "hint": "Nur Short-Setups: Breakdown-Retest, Value Area High, Absorption am Widerstand."
       }
     },
     {
@@ -189,37 +110,9 @@
           "s": -0.6151695211464414,
           "note": "-0,92 % vs USD",
           "stale": false
-        },
-        {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": -2,
-          "note": "-2,00 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -1.0833333333333333,
-          "note": "2,8 % vs 4,4 %",
-          "stale": true
-        },
-        {
-          "name": "Inflationsdruck",
-          "w": 0.075,
-          "s": -0.84616633767183,
-          "note": "CPI 1,9 vs 2,7 %",
-          "stale": true
-        },
-        {
-          "name": "Arbeitsmarkt-Trend",
-          "w": 0.05,
-          "s": -2,
-          "note": "Δ6M 1,08 vs 0,00 pp",
-          "stale": true
         }
       ],
-      "fund": -1.0866871769271587,
+      "fund": -0.6151695211464414,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -228,12 +121,12 @@
         "sSmall": 0.88
       },
       "divergence": null,
-      "total": -0.748681023849011,
+      "total": -0.418618664802509,
       "evWarns": [],
       "signal": {
-        "key": "weak",
-        "label": "Tendenz Short",
-        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
+        "key": "none",
+        "label": "KEIN TRADE",
+        "hint": "Keine ausreichende Divergenz — Future auslassen."
       }
     }
   ],
@@ -242,75 +135,30 @@
       "name": "US-Dollar",
       "bis": "US",
       "imf": "US",
-      "level": 4.375,
-      "mom": -1,
-      "polPeriod": "2025-06",
-      "polAge": 553.1057741435185,
-      "cpi": 2.70490239715136,
-      "cpiPeriod": "2025-07",
-      "cpiAge": 523.1057741435185,
-      "unemp": 4.1,
-      "unempTrend": 0,
-      "unePeriod": "2024-12",
-      "uneAge": 735.1057741435185,
       "px": null
     },
     "EUR": {
       "name": "Euro",
       "bis": "XM",
       "imf": "U2",
-      "level": 2,
-      "mom": -2.25,
-      "polPeriod": "2025-06",
-      "polAge": 553.1057741435185,
       "px": -2.4667120012284105
     },
     "JPY": {
       "name": "Yen",
       "bis": "JP",
       "imf": "JP",
-      "level": 0.5,
-      "mom": 0.45,
-      "polPeriod": "2025-06",
-      "polAge": 553.1057741435185,
-      "cpi": 3.2347504621072,
-      "cpiPeriod": "2025-06",
-      "cpiAge": 553.1057741435185,
-      "unemp": 2.7,
-      "unempTrend": 0.30000000000000027,
-      "unePeriod": "2025-04",
-      "uneAge": 614.1057741435185,
       "px": -1.3047296449629986
     },
     "AUD": {
       "name": "Aussie",
       "bis": "AU",
       "imf": "AU",
-      "level": 3.85,
-      "mom": -0.49999999999999956,
-      "polPeriod": "2025-05",
-      "polAge": 584.1057741435185,
-      "unemp": 4.395,
-      "unempTrend": 0.25,
-      "unePeriod": "2025-02",
-      "uneAge": 673.1057741435185,
       "px": -4.065697361335485
     },
     "CAD": {
       "name": "CAD",
       "bis": "CA",
       "imf": "CA",
-      "level": 2.75,
-      "mom": -2,
-      "polPeriod": "2025-06",
-      "polAge": 553.1057741435185,
-      "cpi": 1.85873605947953,
-      "cpiPeriod": "2025-06",
-      "cpiAge": 553.1057741435185,
-      "unemp": 7.094,
-      "unempTrend": 1.0760000000000005,
-      "unePeriod": "2025-03",
-      "uneAge": 645.1057741435185,
       "px": -0.9227542817196621
     }
   },
@@ -380,238 +228,94 @@
   },
   "events": [
     {
-      "title": "CPI m/m",
-      "c": "CAD",
-      "date": "2026-12-14T08:30:00-05:00",
-      "impact": "High",
-      "fc": "-0.4%",
-      "prev": "0.2%"
-    },
-    {
-      "title": "Median CPI y/y",
-      "c": "CAD",
-      "date": "2026-12-14T08:30:00-05:00",
-      "impact": "High",
-      "fc": "2.1%",
-      "prev": "2.0%"
-    },
-    {
-      "title": "Trimmed CPI y/y",
-      "c": "CAD",
-      "date": "2026-12-14T08:30:00-05:00",
-      "impact": "High",
-      "fc": "1.9%",
-      "prev": "1.8%"
-    },
-    {
-      "title": "Core PPI m/m",
+      "title": "CB Consumer Confidence",
       "c": "USD",
-      "date": "2026-12-15T08:30:00-05:00",
+      "date": "2026-12-22T10:00:00-05:00",
+      "impact": "Medium",
+      "fc": "101.6",
+      "prev": "103.3"
+    },
+    {
+      "title": "GDP m/m",
+      "c": "CAD",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "fc": "0.2%",
+      "prev": "-0.3%"
+    },
+    {
+      "title": "Core PCE Price Index m/m",
+      "c": "USD",
+      "date": "2026-12-23T08:30:00-05:00",
       "impact": "High",
       "fc": "0.2%",
       "prev": "0.3%"
     },
     {
-      "title": "PPI m/m",
+      "title": "Final GDP q/q",
       "c": "USD",
-      "date": "2026-12-15T08:30:00-05:00",
+      "date": "2026-12-23T08:30:00-05:00",
       "impact": "High",
-      "fc": "-0.1%",
-      "prev": "0.3%"
+      "fc": "4.3%",
+      "prev": "4.3%"
     },
     {
-      "title": "BOC Gov Macklem Speaks",
-      "c": "CAD",
-      "date": "2026-12-15T14:20:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "French Flash Manufacturing PMI",
-      "c": "EUR",
-      "date": "2026-12-16T03:15:00-05:00",
-      "impact": "Medium",
-      "fc": "47.9",
-      "prev": "47.9"
-    },
-    {
-      "title": "French Flash Services PMI",
-      "c": "EUR",
-      "date": "2026-12-16T03:15:00-05:00",
-      "impact": "Medium",
-      "fc": "48.1",
-      "prev": "46.6"
-    },
-    {
-      "title": "German Flash Manufacturing PMI",
-      "c": "EUR",
-      "date": "2026-12-16T03:30:00-05:00",
-      "impact": "Medium",
-      "fc": "54.8",
-      "prev": "55.0"
-    },
-    {
-      "title": "German Flash Services PMI",
-      "c": "EUR",
-      "date": "2026-12-16T03:30:00-05:00",
-      "impact": "Medium",
-      "fc": "54.6",
-      "prev": "54.0"
-    },
-    {
-      "title": "Core Retail Sales m/m",
+      "title": "Final GDP Price Index q/q",
       "c": "USD",
-      "date": "2026-12-16T08:30:00-05:00",
-      "impact": "High",
-      "fc": "-0.1%",
-      "prev": "0.6%"
-    },
-    {
-      "title": "Retail Sales m/m",
-      "c": "USD",
-      "date": "2026-12-16T08:30:00-05:00",
-      "impact": "High",
-      "fc": "0.0%",
-      "prev": "0.2%"
-    },
-    {
-      "title": "Employment Change",
-      "c": "AUD",
-      "date": "2026-12-16T19:30:00-05:00",
-      "impact": "High",
-      "fc": "21.5K",
-      "prev": "-43.5K"
-    },
-    {
-      "title": "Unemployment Rate",
-      "c": "AUD",
-      "date": "2026-12-16T19:30:00-05:00",
-      "impact": "High",
-      "fc": "4.9%",
-      "prev": "4.9%"
-    },
-    {
-      "title": "EU Economic Summit",
-      "c": "EUR",
-      "date": "2026-12-17T06:15:00-05:00",
+      "date": "2026-12-23T08:30:00-05:00",
       "impact": "Medium",
-      "fc": "",
-      "prev": ""
+      "fc": "1.9%",
+      "prev": "1.9%"
     },
     {
-      "title": "Main Refinancing Rate",
-      "c": "EUR",
-      "date": "2026-12-17T08:15:00-05:00",
-      "impact": "High",
-      "fc": "2.90%",
-      "prev": "2.65%"
-    },
-    {
-      "title": "Monetary Policy Statement",
-      "c": "EUR",
-      "date": "2026-12-17T08:15:00-05:00",
-      "impact": "High",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "Philly Fed Manufacturing Index",
-      "c": "USD",
-      "date": "2026-12-17T08:30:00-05:00",
-      "impact": "Medium",
-      "fc": "12.3",
-      "prev": "6.3"
-    },
-    {
-      "title": "ECB Press Conference",
-      "c": "EUR",
-      "date": "2026-12-17T08:45:00-05:00",
-      "impact": "High",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "BOJ Policy Rate",
+      "title": "BOJ Gov Ueda Speaks",
       "c": "JPY",
-      "date": "2026-12-17T21:53:00-05:00",
+      "date": "2026-12-23T20:05:00-05:00",
       "impact": "High",
-      "fc": "<1.50%",
-      "prev": "<1.25%"
+      "fc": "",
+      "prev": ""
     },
     {
-      "title": "Monetary Policy Statement",
+      "title": "Tokyo Core CPI y/y",
       "c": "JPY",
-      "date": "2026-12-17T21:53:00-05:00",
-      "impact": "High",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "BOJ Press Conference",
-      "c": "JPY",
-      "date": "2026-12-18T01:30:00-05:00",
-      "impact": "High",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "EU Economic Summit",
-      "c": "EUR",
-      "date": "2026-12-18T06:15:00-05:00",
+      "date": "2026-12-24T18:30:00-05:00",
       "impact": "Medium",
-      "fc": "",
-      "prev": ""
-    },
-    {
-      "title": "Revised UoM Consumer Sentiment",
-      "c": "USD",
-      "date": "2026-12-18T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "55.8",
-      "prev": "55.7"
-    },
-    {
-      "title": "Revised UoM Inflation Expectations",
-      "c": "USD",
-      "date": "2026-12-18T10:00:00-05:00",
-      "impact": "Medium",
-      "fc": "",
-      "prev": "3.5%"
+      "fc": "3.2%",
+      "prev": "2.9%"
     }
   ],
   "recent": [],
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 113,
+      "ms": 112,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-20T02:32:17.782Z"
-    },
-    "calendar": {
-      "ok": true,
-      "ms": 334,
-      "at": "2026-12-20T02:32:18.007Z"
+      "at": "2026-12-20T11:16:13.931Z"
     },
     "fx": {
       "ok": true,
-      "ms": 441,
-      "at": "2026-12-20T02:32:18.109Z"
+      "ms": 195,
+      "at": "2026-12-20T11:16:14.013Z"
+    },
+    "calendar": {
+      "ok": true,
+      "ms": 208,
+      "at": "2026-12-20T11:16:14.043Z"
     },
     "recent": {
       "ok": true,
-      "ms": 441,
-      "at": "2026-12-20T02:32:18.115Z"
-    },
-    "cot": {
-      "ok": true,
-      "ms": 1132,
-      "at": "2026-12-20T02:32:18.799Z"
+      "ms": 337,
+      "at": "2026-12-20T11:16:14.174Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1269,
-      "at": "2026-12-20T02:32:18.886Z"
+      "ms": 920,
+      "at": "2026-12-20T11:16:14.683Z"
+    },
+    "cot": {
+      "ok": true,
+      "ms": 1369,
+      "at": "2026-12-20T11:16:15.186Z"
     }
   }
 }
