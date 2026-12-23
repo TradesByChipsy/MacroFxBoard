@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T12:46:38.509Z",
+  "generatedAt": "2026-12-23T22:20:21.423Z",
   "futures": [
     {
       "sym": "6E",
       "base": "EUR",
       "label": "Euro FX",
-      "cot": -0.24800000000000003,
+      "cot": -0.31600000000000006,
       "cotCode": "099741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.870494109372256,
-          "note": "-2,81 % vs USD",
+          "s": -1.947423949358192,
+          "note": "-2,92 % vs USD",
           "stale": false
         },
         {
@@ -30,16 +30,16 @@
           "stale": true
         }
       ],
-      "fund": -1.846631554561924,
+      "fund": -1.890591463125316,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -1.08,
+        "sSpec": -1.12,
         "sComm": 1.08,
-        "sSmall": -0.16
+        "sSmall": -0.4
       },
       "divergence": null,
-      "total": -1.3670420881933467,
+      "total": -1.418214024187721,
       "evWarns": [
         {
           "c": "USD",
@@ -62,14 +62,14 @@
       "sym": "6J",
       "base": "JPY",
       "label": "Japanese Yen",
-      "cot": 0.4,
+      "cot": 0.436,
       "cotCode": "097741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.2775256345604427,
-          "note": "-1,92 % vs USD",
+          "s": -1.3111447302067554,
+          "note": "-1,97 % vs USD",
           "stale": false
         },
         {
@@ -101,16 +101,16 @@
           "stale": true
         }
       ],
-      "fund": -0.5438755161483767,
+      "fund": -0.5593920218312902,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": 0.08,
-        "sComm": 0.08,
-        "sSmall": 1.68
+        "sSpec": 0.24,
+        "sComm": -0.04,
+        "sSmall": 1.64
       },
       "divergence": null,
-      "total": -0.2607128613038637,
+      "total": -0.26077441528190315,
       "evWarns": [
         {
           "c": "USD",
@@ -138,14 +138,14 @@
       "sym": "6A",
       "base": "AUD",
       "label": "Australian Dollar",
-      "cot": 0.02399999999999998,
+      "cot": 0.14,
       "cotCode": "232741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.7508776607563448,
-          "note": "-2,63 % vs USD",
+          "s": -1.7375461049637793,
+          "note": "-2,61 % vs USD",
           "stale": false
         },
         {
@@ -170,16 +170,16 @@
           "stale": true
         }
       ],
-      "fund": -0.8439361708293969,
+      "fund": -0.8369805765028411,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -0.56,
-        "sComm": 0.72,
-        "sSmall": 0.44
+        "sSpec": -0.72,
+        "sComm": 1,
+        "sSmall": 1
       },
       "divergence": null,
-      "total": -0.5835553195805778,
+      "total": -0.5438864035519887,
       "evWarns": [
         {
           "c": "USD",
@@ -202,14 +202,14 @@
       "sym": "6C",
       "base": "CAD",
       "label": "Canadian Dollar",
-      "cot": 0.04000000000000001,
+      "cot": -0.00799999999999998,
       "cotCode": "090741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.2236667365625185,
-          "note": "-0,34 % vs USD",
+          "s": -0.3448195522005518,
+          "note": "-0,52 % vs USD",
           "stale": false
         },
         {
@@ -241,16 +241,16 @@
           "stale": true
         }
       ],
-      "fund": -0.9059935840422709,
+      "fund": -0.9619102681829017,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -0.8,
-        "sComm": 0.88,
-        "sSmall": 0.88
+        "sSpec": -1,
+        "sComm": 1.08,
+        "sSmall": 0.84
       },
       "divergence": null,
-      "total": -0.6221955088295896,
+      "total": -0.6757371877280312,
       "evWarns": [
         {
           "c": "CAD",
@@ -283,14 +283,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 556.532390150463,
+      "polAge": 556.9308035069445,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 526.532390150463,
+      "cpiAge": 526.9308035069445,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 738.532390150463,
+      "uneAge": 738.9308035069445,
       "px": null
     },
     "EUR": {
@@ -300,8 +300,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 556.532390150463,
-      "px": -2.805741164058384
+      "polAge": 556.9308035069445,
+      "px": -2.921135924037288
     },
     "JPY": {
       "name": "Yen",
@@ -310,15 +310,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 556.532390150463,
+      "polAge": 556.9308035069445,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 556.532390150463,
+      "cpiAge": 556.9308035069445,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 617.532390150463,
-      "px": -1.9162884518406642
+      "uneAge": 617.9308035069445,
+      "px": -1.9667170953101332
     },
     "AUD": {
       "name": "Aussie",
@@ -327,12 +327,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 587.532390150463,
+      "polAge": 587.9308035069445,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 676.532390150463,
-      "px": -2.626316491134517
+      "uneAge": 676.9308035069445,
+      "px": -2.606319157445669
     },
     "CAD": {
       "name": "CAD",
@@ -341,80 +341,80 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 556.532390150463,
+      "polAge": 556.9308035069445,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 556.532390150463,
+      "cpiAge": 556.9308035069445,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 648.532390150463,
-      "px": -0.3355001048437778
+      "uneAge": 648.9308035069445,
+      "px": -0.5172293283008278
     }
   },
   "cot": {
     "232741": {
-      "index": 36,
-      "net": -88451,
-      "netPct": -30.19444387549584,
-      "chg6w": 63302,
-      "commIdx": 68,
-      "commNet": 88921,
-      "smallIdx": 39,
-      "smallNet": -470,
-      "openInterest": 292938,
-      "weeks": 157,
-      "date": "2026-12-16"
+      "index": 32,
+      "net": -99527,
+      "netPct": -33.024195689105966,
+      "chg6w": 82533,
+      "commIdx": 75,
+      "commNet": 106617,
+      "smallIdx": 25,
+      "smallNet": -7090,
+      "openInterest": 301376,
+      "weeks": 158,
+      "date": "2026-12-21"
     },
     "099741": {
-      "index": 23,
-      "net": -80294,
-      "netPct": -9.48324835566138,
-      "chg6w": 56102,
+      "index": 22,
+      "net": -83079,
+      "netPct": -9.775713625094282,
+      "chg6w": 59631,
       "commIdx": 77,
-      "commNet": 42462,
-      "smallIdx": 54,
-      "smallNet": 37832,
-      "openInterest": 846693,
-      "weeks": 157,
-      "date": "2026-12-16"
+      "commNet": 42346,
+      "smallIdx": 60,
+      "smallNet": 40733,
+      "openInterest": 849851,
+      "weeks": 158,
+      "date": "2026-12-21"
     },
     "097741": {
-      "index": 52,
-      "net": 4824,
-      "netPct": 1.2925179181458906,
-      "chg6w": -118289,
-      "commIdx": 52,
-      "commNet": 4367,
-      "smallIdx": 8,
-      "smallNet": -9191,
-      "openInterest": 373225,
-      "weeks": 157,
-      "date": "2026-12-16"
+      "index": 56,
+      "net": 17512,
+      "netPct": 4.712188401429371,
+      "chg6w": -98805,
+      "commIdx": 49,
+      "commNet": -8692,
+      "smallIdx": 9,
+      "smallNet": -8820,
+      "openInterest": 371632,
+      "weeks": 158,
+      "date": "2026-12-21"
     },
     "090741": {
-      "index": 30,
-      "net": -126089,
-      "netPct": -42.04592442411066,
-      "chg6w": -93497,
-      "commIdx": 72,
-      "commNet": 134058,
-      "smallIdx": 28,
-      "smallNet": -7969,
-      "openInterest": 299884,
-      "weeks": 157,
-      "date": "2026-12-16"
+      "index": 25,
+      "net": -138684,
+      "netPct": -43.98589244256118,
+      "chg6w": -93636,
+      "commIdx": 77,
+      "commNet": 146504,
+      "smallIdx": 29,
+      "smallNet": -7820,
+      "openInterest": 315292,
+      "weeks": 158,
+      "date": "2026-12-21"
     }
   },
   "retail": null,
   "fx": {
     "from": "2026-11-20",
-    "date": "2026-12-22",
-    "days": 23,
-    "EUR": -2.805741164058384,
-    "JPY": -1.9162884518406642,
-    "AUD": -2.626316491134517,
-    "CAD": -0.3355001048437778
+    "date": "2026-12-23",
+    "days": 24,
+    "EUR": -2.921135924037288,
+    "JPY": -1.9667170953101332,
+    "AUD": -2.606319157445669,
+    "CAD": -0.5172293283008278
   },
   "events": [
     {
@@ -1069,34 +1069,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 55,
+      "ms": 110,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-23T12:46:36.220Z"
+      "at": "2026-12-23T22:20:19.455Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 329,
-      "at": "2026-12-23T12:46:36.499Z"
+      "ms": 791,
+      "at": "2026-12-23T22:20:20.140Z"
     },
     "fx": {
       "ok": true,
-      "ms": 495,
-      "at": "2026-12-23T12:46:36.659Z"
+      "ms": 950,
+      "at": "2026-12-23T22:20:20.294Z"
     },
     "recent": {
       "ok": true,
-      "ms": 655,
-      "at": "2026-12-23T12:46:36.826Z"
+      "ms": 1009,
+      "at": "2026-12-23T22:20:20.359Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1647,
-      "at": "2026-12-23T12:46:37.745Z"
+      "ms": 1897,
+      "at": "2026-12-23T22:20:21.198Z"
     },
     "cot": {
       "ok": true,
-      "ms": 2345,
-      "at": "2026-12-23T12:46:38.508Z"
+      "ms": 2079,
+      "at": "2026-12-23T22:20:21.423Z"
     }
   }
 }
