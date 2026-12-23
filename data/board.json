@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:46:43.500Z",
+  "generatedAt": "2026-12-23T12:46:38.509Z",
   "futures": [
     {
       "sym": "6E",
@@ -14,9 +14,23 @@
           "s": -1.870494109372256,
           "note": "-2,81 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": -2,
+          "note": "-2,25 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -1.5833333333333333,
+          "note": "2,0 % vs 4,4 %",
+          "stale": true
         }
       ],
-      "fund": -1.870494109372256,
+      "fund": -1.846631554561924,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -25,7 +39,7 @@
         "sSmall": -0.16
       },
       "divergence": null,
-      "total": -1.3837458765605792,
+      "total": -1.3670420881933467,
       "evWarns": [
         {
           "c": "USD",
@@ -57,9 +71,37 @@
           "s": -1.2775256345604427,
           "note": "-1,92 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": 2,
+          "note": "0,45 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -2,
+          "note": "0,5 % vs 4,4 %",
+          "stale": true
+        },
+        {
+          "name": "Inflationsdruck",
+          "w": 0.075,
+          "s": 0.5298480649558401,
+          "note": "CPI 3,2 vs 2,7 %",
+          "stale": true
+        },
+        {
+          "name": "Arbeitsmarkt-Trend",
+          "w": 0.05,
+          "s": -1.200000000000001,
+          "note": "Δ6M 0,30 vs 0,00 pp",
+          "stale": true
         }
       ],
-      "fund": -1.2775256345604427,
+      "fund": -0.5438755161483767,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -68,7 +110,7 @@
         "sSmall": 1.68
       },
       "divergence": null,
-      "total": -0.7742679441923098,
+      "total": -0.2607128613038637,
       "evWarns": [
         {
           "c": "USD",
@@ -87,9 +129,9 @@
         }
       ],
       "signal": {
-        "key": "weak",
-        "label": "Tendenz Short",
-        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
+        "key": "none",
+        "label": "KEIN TRADE",
+        "hint": "Keine ausreichende Divergenz — Future auslassen."
       }
     },
     {
@@ -105,9 +147,30 @@
           "s": -1.7508776607563448,
           "note": "-2,63 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": 1.0000000000000009,
+          "note": "-0,50 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -0.3499999999999999,
+          "note": "3,9 % vs 4,4 %",
+          "stale": true
+        },
+        {
+          "name": "Arbeitsmarkt-Trend",
+          "w": 0.05,
+          "s": -1,
+          "note": "Δ6M 0,25 vs 0,00 pp",
+          "stale": true
         }
       ],
-      "fund": -1.7508776607563448,
+      "fund": -0.8439361708293969,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -116,7 +179,7 @@
         "sSmall": 0.44
       },
       "divergence": null,
-      "total": -1.2184143625294412,
+      "total": -0.5835553195805778,
       "evWarns": [
         {
           "c": "USD",
@@ -130,9 +193,9 @@
         }
       ],
       "signal": {
-        "key": "short",
-        "label": "SHORT",
-        "hint": "Nur Short-Setups: Breakdown-Retest, Value Area High, Absorption am Widerstand."
+        "key": "none",
+        "label": "KEIN TRADE",
+        "hint": "Keine ausreichende Divergenz — Future auslassen."
       }
     },
     {
@@ -148,9 +211,37 @@
           "s": -0.2236667365625185,
           "note": "-0,34 % vs USD",
           "stale": false
+        },
+        {
+          "name": "Zins-Momentum Δ12M",
+          "w": 0.125,
+          "s": -2,
+          "note": "-2,00 vs -1,00 pp",
+          "stale": true
+        },
+        {
+          "name": "Zinsniveau / Carry",
+          "w": 0.1,
+          "s": -1.0833333333333333,
+          "note": "2,8 % vs 4,4 %",
+          "stale": true
+        },
+        {
+          "name": "Inflationsdruck",
+          "w": 0.075,
+          "s": -0.84616633767183,
+          "note": "CPI 1,9 vs 2,7 %",
+          "stale": true
+        },
+        {
+          "name": "Arbeitsmarkt-Trend",
+          "w": 0.05,
+          "s": -2,
+          "note": "Δ6M 1,08 vs 0,00 pp",
+          "stale": true
         }
       ],
-      "fund": -0.22366673656251848,
+      "fund": -0.9059935840422709,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -159,7 +250,7 @@
         "sSmall": 0.88
       },
       "divergence": null,
-      "total": -0.1445667155937629,
+      "total": -0.6221955088295896,
       "evWarns": [
         {
           "c": "CAD",
@@ -178,9 +269,9 @@
         }
       ],
       "signal": {
-        "key": "none",
-        "label": "KEIN TRADE",
-        "hint": "Keine ausreichende Divergenz — Future auslassen."
+        "key": "weak",
+        "label": "Tendenz Short",
+        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
       }
     }
   ],
@@ -189,30 +280,75 @@
       "name": "US-Dollar",
       "bis": "US",
       "imf": "US",
+      "level": 4.375,
+      "mom": -1,
+      "polPeriod": "2025-06",
+      "polAge": 556.532390150463,
+      "cpi": 2.70490239715136,
+      "cpiPeriod": "2025-07",
+      "cpiAge": 526.532390150463,
+      "unemp": 4.1,
+      "unempTrend": 0,
+      "unePeriod": "2024-12",
+      "uneAge": 738.532390150463,
       "px": null
     },
     "EUR": {
       "name": "Euro",
       "bis": "XM",
       "imf": "U2",
+      "level": 2,
+      "mom": -2.25,
+      "polPeriod": "2025-06",
+      "polAge": 556.532390150463,
       "px": -2.805741164058384
     },
     "JPY": {
       "name": "Yen",
       "bis": "JP",
       "imf": "JP",
+      "level": 0.5,
+      "mom": 0.45,
+      "polPeriod": "2025-06",
+      "polAge": 556.532390150463,
+      "cpi": 3.2347504621072,
+      "cpiPeriod": "2025-06",
+      "cpiAge": 556.532390150463,
+      "unemp": 2.7,
+      "unempTrend": 0.30000000000000027,
+      "unePeriod": "2025-04",
+      "uneAge": 617.532390150463,
       "px": -1.9162884518406642
     },
     "AUD": {
       "name": "Aussie",
       "bis": "AU",
       "imf": "AU",
+      "level": 3.85,
+      "mom": -0.49999999999999956,
+      "polPeriod": "2025-05",
+      "polAge": 587.532390150463,
+      "unemp": 4.395,
+      "unempTrend": 0.25,
+      "unePeriod": "2025-02",
+      "uneAge": 676.532390150463,
       "px": -2.626316491134517
     },
     "CAD": {
       "name": "CAD",
       "bis": "CA",
       "imf": "CA",
+      "level": 2.75,
+      "mom": -2,
+      "polPeriod": "2025-06",
+      "polAge": 556.532390150463,
+      "cpi": 1.85873605947953,
+      "cpiPeriod": "2025-06",
+      "cpiAge": 556.532390150463,
+      "unemp": 7.094,
+      "unempTrend": 1.0760000000000005,
+      "unePeriod": "2025-03",
+      "uneAge": 648.532390150463,
       "px": -0.3355001048437778
     }
   },
@@ -681,6 +817,36 @@
     },
     {
       "ccy": "USD",
+      "title": "United States Continuing Jobless Claims",
+      "date": "Wed, 23 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Initial Jobless Claims",
+      "date": "Wed, 23 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Jobless Claims 4-week Average",
+      "date": "Wed, 23 Dec 2026 13:30 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
       "title": "United States New Home Sales",
       "date": "Wed, 23 Dec 2026 15:00 GMT",
       "impact": "high",
@@ -821,6 +987,16 @@
     },
     {
       "ccy": "USD",
+      "title": "United States EIA Natural Gas Stocks Change",
+      "date": "Wed, 23 Dec 2026 17:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
       "title": "United States 5-Year TIPS Auction",
       "date": "Wed, 23 Dec 2026 18:00 GMT",
       "impact": "low",
@@ -893,34 +1069,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 92,
+      "ms": 55,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-23T03:46:41.139Z"
+      "at": "2026-12-23T12:46:36.220Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 287,
-      "at": "2026-12-23T03:46:41.343Z"
+      "ms": 329,
+      "at": "2026-12-23T12:46:36.499Z"
     },
     "fx": {
       "ok": true,
-      "ms": 488,
-      "at": "2026-12-23T03:46:41.535Z"
+      "ms": 495,
+      "at": "2026-12-23T12:46:36.659Z"
     },
     "recent": {
       "ok": true,
-      "ms": 611,
-      "at": "2026-12-23T03:46:41.668Z"
+      "ms": 655,
+      "at": "2026-12-23T12:46:36.826Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1174,
-      "at": "2026-12-23T03:46:42.072Z"
+      "ms": 1647,
+      "at": "2026-12-23T12:46:37.745Z"
     },
     "cot": {
       "ok": true,
-      "ms": 2454,
-      "at": "2026-12-23T03:46:43.500Z"
+      "ms": 2345,
+      "at": "2026-12-23T12:46:38.508Z"
     }
   }
 }
