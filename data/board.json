@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:52:19.610Z",
+  "generatedAt": "2026-12-24T22:15:39.616Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.947423949358192,
-          "note": "-2,92 % vs USD",
+          "s": -1.8389895082351633,
+          "note": "-2,76 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.890591463125316,
+      "fund": -1.8286289253407282,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": -0.4
       },
       "divergence": null,
-      "total": -1.418214024187721,
+      "total": -1.3748402477385095,
       "evWarns": [
         {
           "c": "USD",
@@ -68,8 +68,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.3111447302067554,
-          "note": "-1,97 % vs USD",
+          "s": -1.3909900823667904,
+          "note": "-2,09 % vs USD",
           "stale": false
         },
         {
@@ -101,7 +101,7 @@
           "stale": true
         }
       ],
-      "fund": -0.5593920218312902,
+      "fund": -0.5962437228282295,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -110,7 +110,7 @@
         "sSmall": 1.64
       },
       "divergence": null,
-      "total": -0.26077441528190315,
+      "total": -0.2865706059797606,
       "evWarns": [
         {
           "c": "USD",
@@ -144,8 +144,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.7375461049637793,
-          "note": "-2,61 % vs USD",
+          "s": -1.5242412122828064,
+          "note": "-2,29 % vs USD",
           "stale": false
         },
         {
@@ -170,7 +170,7 @@
           "stale": true
         }
       ],
-      "fund": -0.8369805765028411,
+      "fund": -0.7256910672779856,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -179,7 +179,7 @@
         "sSmall": 1
       },
       "divergence": null,
-      "total": -0.5438864035519887,
+      "total": -0.46598374709458995,
       "evWarns": [
         {
           "c": "USD",
@@ -208,8 +208,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.3448195522005518,
-          "note": "-0,52 % vs USD",
+          "s": -0.26560424966797963,
+          "note": "-0,40 % vs USD",
           "stale": false
         },
         {
@@ -241,7 +241,7 @@
           "stale": true
         }
       ],
-      "fund": -0.9619102681829017,
+      "fund": -0.9253493593217145,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -250,7 +250,7 @@
         "sSmall": 0.84
       },
       "divergence": null,
-      "total": -0.6757371877280312,
+      "total": -0.6501445515252,
       "evWarns": [
         {
           "c": "CAD",
@@ -283,14 +283,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 557.5363380787037,
+      "polAge": 557.9275418518519,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 527.5363380787037,
+      "cpiAge": 527.9275418518519,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 739.5363380787037,
+      "uneAge": 739.9275418518519,
       "px": null
     },
     "EUR": {
@@ -300,8 +300,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 557.5363380787037,
-      "px": -2.921135924037288
+      "polAge": 557.9275418518519,
+      "px": -2.758484262352745
     },
     "JPY": {
       "name": "Yen",
@@ -310,15 +310,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 557.5363380787037,
+      "polAge": 557.9275418518519,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 557.5363380787037,
+      "cpiAge": 557.9275418518519,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 618.5363380787037,
-      "px": -1.9667170953101332
+      "uneAge": 618.9275418518519,
+      "px": -2.086485123550186
     },
     "AUD": {
       "name": "Aussie",
@@ -327,12 +327,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 588.5363380787037,
+      "polAge": 588.9275418518519,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 677.5363380787037,
-      "px": -2.606319157445669
+      "uneAge": 677.9275418518519,
+      "px": -2.2863618184242096
     },
     "CAD": {
       "name": "CAD",
@@ -341,15 +341,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 557.5363380787037,
+      "polAge": 557.9275418518519,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 557.5363380787037,
+      "cpiAge": 557.9275418518519,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 649.5363380787037,
-      "px": -0.5172293283008278
+      "uneAge": 649.9275418518519,
+      "px": -0.3984063745019695
     }
   },
   "cot": {
@@ -409,12 +409,12 @@
   "retail": null,
   "fx": {
     "from": "2026-11-20",
-    "date": "2026-12-23",
-    "days": 24,
-    "EUR": -2.921135924037288,
-    "JPY": -1.9667170953101332,
-    "AUD": -2.606319157445669,
-    "CAD": -0.5172293283008278
+    "date": "2026-12-24",
+    "days": 25,
+    "EUR": -2.758484262352745,
+    "JPY": -2.086485123550186,
+    "AUD": -2.2863618184242096,
+    "CAD": -0.3984063745019695
   },
   "events": [
     {
@@ -577,16 +577,6 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Fed Cook Speech",
-      "date": "Thu, 24 Dec 2026 14:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
       "title": "United States 8-Week Bill Auction",
       "date": "Thu, 24 Dec 2026 15:00 GMT",
       "impact": "low",
@@ -689,34 +679,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 92,
+      "ms": 120,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-24T12:52:18.042Z"
+      "at": "2026-12-24T22:15:37.191Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 301,
-      "at": "2026-12-24T12:52:18.255Z"
+      "ms": 430,
+      "at": "2026-12-24T22:15:37.505Z"
     },
     "fx": {
       "ok": true,
-      "ms": 501,
-      "at": "2026-12-24T12:52:18.451Z"
+      "ms": 558,
+      "at": "2026-12-24T22:15:37.628Z"
     },
     "recent": {
       "ok": true,
-      "ms": 546,
-      "at": "2026-12-24T12:52:18.501Z"
+      "ms": 641,
+      "at": "2026-12-24T22:15:37.717Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1550,
-      "at": "2026-12-24T12:52:19.434Z"
+      "ms": 1556,
+      "at": "2026-12-24T22:15:38.579Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1661,
-      "at": "2026-12-24T12:52:19.610Z"
+      "ms": 2547,
+      "at": "2026-12-24T22:15:39.616Z"
     }
   }
 }
