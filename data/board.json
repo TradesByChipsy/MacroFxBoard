@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:50:49.341Z",
+  "generatedAt": "2026-12-24T12:52:19.610Z",
   "futures": [
     {
       "sym": "6E",
@@ -125,7 +125,7 @@
         {
           "c": "JPY",
           "title": "BOJ Gov Ueda Speaks",
-          "date": "2026-12-23T23:35:00-05:00"
+          "date": "2026-12-23T22:44:00-05:00"
         }
       ],
       "signal": {
@@ -283,14 +283,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 557.1602932986111,
+      "polAge": 557.5363380787037,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 527.1602932986111,
+      "cpiAge": 527.5363380787037,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 739.1602932986111,
+      "uneAge": 739.5363380787037,
       "px": null
     },
     "EUR": {
@@ -300,7 +300,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 557.1602932986111,
+      "polAge": 557.5363380787037,
       "px": -2.921135924037288
     },
     "JPY": {
@@ -310,14 +310,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 557.1602932986111,
+      "polAge": 557.5363380787037,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 557.1602932986111,
+      "cpiAge": 557.5363380787037,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 618.1602932986111,
+      "uneAge": 618.5363380787037,
       "px": -1.9667170953101332
     },
     "AUD": {
@@ -327,11 +327,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 588.1602932986111,
+      "polAge": 588.5363380787037,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 677.1602932986111,
+      "uneAge": 677.5363380787037,
       "px": -2.606319157445669
     },
     "CAD": {
@@ -341,14 +341,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 557.1602932986111,
+      "polAge": 557.5363380787037,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 557.1602932986111,
+      "cpiAge": 557.5363380787037,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 649.1602932986111,
+      "uneAge": 649.5363380787037,
       "px": -0.5172293283008278
     }
   },
@@ -460,7 +460,7 @@
     {
       "title": "BOJ Gov Ueda Speaks",
       "c": "JPY",
-      "date": "2026-12-23T23:35:00-05:00",
+      "date": "2026-12-23T22:44:00-05:00",
       "impact": "High",
       "fc": "",
       "prev": ""
@@ -526,6 +526,16 @@
       "surprise": null
     },
     {
+      "ccy": "AUD",
+      "title": "Australia Commodity Prices YoY",
+      "date": "Thu, 24 Dec 2026 05:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
       "ccy": "JPY",
       "title": "Japan BoJ Gov Ueda Speech",
       "date": "Thu, 24 Dec 2026 06:00 GMT",
@@ -540,6 +550,16 @@
       "title": "Canada Early Close Bond Market",
       "date": "Thu, 24 Dec 2026 08:30 GMT",
       "impact": "no",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Consumer Confidence",
+      "date": "Thu, 24 Dec 2026 10:15 GMT",
+      "impact": "medium",
       "prev": "",
       "cons": "",
       "act": "",
@@ -669,34 +689,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 56,
+      "ms": 92,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-24T03:50:45.801Z"
+      "at": "2026-12-24T12:52:18.042Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 185,
-      "at": "2026-12-24T03:50:45.934Z"
+      "ms": 301,
+      "at": "2026-12-24T12:52:18.255Z"
     },
     "fx": {
       "ok": true,
-      "ms": 391,
-      "at": "2026-12-24T03:50:46.136Z"
+      "ms": 501,
+      "at": "2026-12-24T12:52:18.451Z"
     },
     "recent": {
       "ok": true,
-      "ms": 407,
-      "at": "2026-12-24T03:50:46.157Z"
-    },
-    "cot": {
-      "ok": true,
-      "ms": 1765,
-      "at": "2026-12-24T03:50:47.509Z"
+      "ms": 546,
+      "at": "2026-12-24T12:52:18.501Z"
     },
     "macro": {
       "ok": true,
-      "ms": 3684,
-      "at": "2026-12-24T03:50:49.341Z"
+      "ms": 1550,
+      "at": "2026-12-24T12:52:19.434Z"
+    },
+    "cot": {
+      "ok": true,
+      "ms": 1661,
+      "at": "2026-12-24T12:52:19.610Z"
     }
   }
 }
