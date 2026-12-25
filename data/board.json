@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:35:14.662Z",
+  "generatedAt": "2026-12-25T12:43:19.531Z",
   "futures": [
     {
       "sym": "6E",
@@ -283,14 +283,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 558.1494752546296,
+      "polAge": 558.5300871643518,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 528.1494752546296,
+      "cpiAge": 528.5300871643518,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 740.1494752546296,
+      "uneAge": 740.5300871643518,
       "px": null
     },
     "EUR": {
@@ -300,7 +300,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 558.1494752546296,
+      "polAge": 558.5300871643518,
       "px": -2.2818762579854823
     },
     "JPY": {
@@ -310,14 +310,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 558.1494752546296,
+      "polAge": 558.5300871643518,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 558.1494752546296,
+      "cpiAge": 558.5300871643518,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 619.1494752546296,
+      "uneAge": 619.5300871643518,
       "px": -1.810523668825037
     },
     "AUD": {
@@ -327,11 +327,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 589.1494752546296,
+      "polAge": 589.5300871643518,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 678.1494752546296,
+      "uneAge": 678.5300871643518,
       "px": -1.5351022298683237
     },
     "CAD": {
@@ -341,14 +341,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 558.1494752546296,
+      "polAge": 558.5300871643518,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 558.1494752546296,
+      "cpiAge": 558.5300871643518,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 650.1494752546296,
+      "uneAge": 650.5300871643518,
       "px": -0.013925637097900179
     }
   },
@@ -554,39 +554,59 @@
       "cons": "",
       "act": "",
       "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan Construction Orders YoY",
+      "date": "Fri, 25 Dec 2026 06:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "JPY",
+      "title": "Japan Housing Starts YoY",
+      "date": "Fri, 25 Dec 2026 06:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
     }
   ],
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 44,
+      "ms": 48,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-25T03:35:12.863Z"
+      "at": "2026-12-25T12:43:18.037Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 105,
-      "at": "2026-12-25T03:35:12.927Z"
-    },
-    "recent": {
-      "ok": true,
-      "ms": 376,
-      "at": "2026-12-25T03:35:13.199Z"
+      "ms": 230,
+      "at": "2026-12-25T12:43:18.224Z"
     },
     "fx": {
       "ok": true,
-      "ms": 418,
-      "at": "2026-12-25T03:35:13.236Z"
+      "ms": 271,
+      "at": "2026-12-25T12:43:18.259Z"
+    },
+    "recent": {
+      "ok": true,
+      "ms": 305,
+      "at": "2026-12-25T12:43:18.300Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1476,
-      "at": "2026-12-25T03:35:14.205Z"
+      "ms": 1091,
+      "at": "2026-12-25T12:43:19.022Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1843,
-      "at": "2026-12-25T03:35:14.661Z"
+      "ms": 1544,
+      "at": "2026-12-25T12:43:19.531Z"
     }
   }
 }
