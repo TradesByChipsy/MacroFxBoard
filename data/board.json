@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:43:19.531Z",
+  "generatedAt": "2026-12-25T22:14:28.573Z",
   "futures": [
     {
       "sym": "6E",
@@ -40,18 +40,7 @@
       },
       "divergence": null,
       "total": -1.2477447799072396,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "Core PCE Price Index m/m",
-          "date": "2026-12-23T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Final GDP q/q",
-          "date": "2026-12-23T08:30:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "short",
         "label": "SHORT",
@@ -113,16 +102,6 @@
       "total": -0.22713275419280557,
       "evWarns": [
         {
-          "c": "USD",
-          "title": "Core PCE Price Index m/m",
-          "date": "2026-12-23T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Final GDP q/q",
-          "date": "2026-12-23T08:30:00-05:00"
-        },
-        {
           "c": "JPY",
           "title": "BOJ Gov Ueda Speaks",
           "date": "2026-12-23T22:44:00-05:00"
@@ -180,18 +159,7 @@
       },
       "divergence": null,
       "total": -0.2830683690114177,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "Core PCE Price Index m/m",
-          "date": "2026-12-23T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Final GDP q/q",
-          "date": "2026-12-23T08:30:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -251,23 +219,7 @@
       },
       "divergence": null,
       "total": -0.5673333157766314,
-      "evWarns": [
-        {
-          "c": "CAD",
-          "title": "GDP m/m",
-          "date": "2026-12-23T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Core PCE Price Index m/m",
-          "date": "2026-12-23T08:30:00-05:00"
-        },
-        {
-          "c": "USD",
-          "title": "Final GDP q/q",
-          "date": "2026-12-23T08:30:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -283,14 +235,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 558.5300871643518,
+      "polAge": 558.9267195949074,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 528.5300871643518,
+      "cpiAge": 528.9267195949074,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 740.5300871643518,
+      "uneAge": 740.9267195949074,
       "px": null
     },
     "EUR": {
@@ -300,7 +252,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 558.5300871643518,
+      "polAge": 558.9267195949074,
       "px": -2.2818762579854823
     },
     "JPY": {
@@ -310,14 +262,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 558.5300871643518,
+      "polAge": 558.9267195949074,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 558.5300871643518,
+      "cpiAge": 558.9267195949074,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 619.5300871643518,
+      "uneAge": 619.9267195949074,
       "px": -1.810523668825037
     },
     "AUD": {
@@ -327,11 +279,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 589.5300871643518,
+      "polAge": 589.9267195949074,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 678.5300871643518,
+      "uneAge": 678.9267195949074,
       "px": -1.5351022298683237
     },
     "CAD": {
@@ -341,14 +293,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 558.5300871643518,
+      "polAge": 558.9267195949074,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 558.5300871643518,
+      "cpiAge": 558.9267195949074,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 650.5300871643518,
+      "uneAge": 650.9267195949074,
       "px": -0.013925637097900179
     }
   },
@@ -579,34 +531,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 48,
+      "ms": 81,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-25T12:43:18.037Z"
+      "at": "2026-12-25T22:14:26.652Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 230,
-      "at": "2026-12-25T12:43:18.224Z"
+      "ms": 316,
+      "at": "2026-12-25T22:14:26.892Z"
     },
     "fx": {
       "ok": true,
-      "ms": 271,
-      "at": "2026-12-25T12:43:18.259Z"
+      "ms": 368,
+      "at": "2026-12-25T22:14:26.938Z"
     },
     "recent": {
       "ok": true,
-      "ms": 305,
-      "at": "2026-12-25T12:43:18.300Z"
-    },
-    "macro": {
-      "ok": true,
-      "ms": 1091,
-      "at": "2026-12-25T12:43:19.022Z"
+      "ms": 556,
+      "at": "2026-12-25T22:14:27.133Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1544,
-      "at": "2026-12-25T12:43:19.531Z"
+      "ms": 1464,
+      "at": "2026-12-25T22:14:28.033Z"
+    },
+    "macro": {
+      "ok": true,
+      "ms": 2059,
+      "at": "2026-12-25T22:14:28.573Z"
     }
   }
 }
