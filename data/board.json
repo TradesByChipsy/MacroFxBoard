@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:14:28.573Z",
+  "generatedAt": "2026-12-26T00:59:24.863Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.521250838656988,
-          "note": "-2,28 % vs USD",
+          "s": -1.6707595158744017,
+          "note": "-2,51 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.6470639712960566,
+      "fund": -1.7324975011345785,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": -0.4
       },
       "divergence": null,
-      "total": -1.2477447799072396,
+      "total": -1.307548250794205,
       "evWarns": [],
       "signal": {
         "key": "short",
@@ -123,8 +123,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.0234014865788823,
-          "note": "-1,54 % vs USD",
+          "s": -1.2751544132297177,
+          "note": "-1,91 % vs USD",
           "stale": false
         },
         {
@@ -149,7 +149,7 @@
           "stale": true
         }
       ],
-      "fund": -0.4643833843020253,
+      "fund": -0.5957327373372436,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -158,7 +158,7 @@
         "sSmall": 1
       },
       "divergence": null,
-      "total": -0.2830683690114177,
+      "total": -0.3750129161360705,
       "evWarns": [],
       "signal": {
         "key": "none",
@@ -176,8 +176,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.009283758065266785,
-          "note": "-0,01 % vs USD",
+          "s": -0.17216909797352167,
+          "note": "-0,26 % vs USD",
           "stale": false
         },
         {
@@ -209,7 +209,7 @@
           "stale": true
         }
       ],
-      "fund": -0.8070475939666163,
+      "fund": -0.8822254431550416,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -218,12 +218,12 @@
         "sSmall": 0.84
       },
       "divergence": null,
-      "total": -0.5673333157766314,
+      "total": -0.619957810208529,
       "evWarns": [],
       "signal": {
-        "key": "none",
-        "label": "KEIN TRADE",
-        "hint": "Keine ausreichende Divergenz — Future auslassen."
+        "key": "weak",
+        "label": "Tendenz Short",
+        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
       }
     }
   ],
@@ -235,14 +235,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 558.9267195949074,
+      "polAge": 559.041259988426,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 528.9267195949074,
+      "cpiAge": 529.041259988426,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 740.9267195949074,
+      "uneAge": 741.041259988426,
       "px": null
     },
     "EUR": {
@@ -252,8 +252,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 558.9267195949074,
-      "px": -2.2818762579854823
+      "polAge": 559.041259988426,
+      "px": -2.506139273811603
     },
     "JPY": {
       "name": "Yen",
@@ -262,14 +262,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 558.9267195949074,
+      "polAge": 559.041259988426,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 558.9267195949074,
+      "cpiAge": 559.041259988426,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 619.9267195949074,
+      "uneAge": 620.041259988426,
       "px": -1.810523668825037
     },
     "AUD": {
@@ -279,12 +279,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 589.9267195949074,
+      "polAge": 590.041259988426,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 678.9267195949074,
-      "px": -1.5351022298683237
+      "uneAge": 679.041259988426,
+      "px": -1.9127316198445765
     },
     "CAD": {
       "name": "CAD",
@@ -293,15 +293,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 558.9267195949074,
+      "polAge": 559.041259988426,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 558.9267195949074,
+      "cpiAge": 559.041259988426,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 650.9267195949074,
-      "px": -0.013925637097900179
+      "uneAge": 651.041259988426,
+      "px": -0.2582536469602825
     }
   },
   "cot": {
@@ -315,7 +315,7 @@
       "smallIdx": 25,
       "smallNet": -7090,
       "openInterest": 301376,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-21"
     },
     "099741": {
@@ -328,7 +328,7 @@
       "smallIdx": 60,
       "smallNet": 40733,
       "openInterest": 849851,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-21"
     },
     "097741": {
@@ -341,7 +341,7 @@
       "smallIdx": 9,
       "smallNet": -8820,
       "openInterest": 371632,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-21"
     },
     "090741": {
@@ -354,19 +354,19 @@
       "smallIdx": 29,
       "smallNet": -7820,
       "openInterest": 315292,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-21"
     }
   },
   "retail": null,
   "fx": {
-    "from": "2026-11-23",
+    "from": "2026-11-24",
     "date": "2026-12-24",
-    "days": 24,
-    "EUR": -2.2818762579854823,
+    "days": 23,
+    "EUR": -2.506139273811603,
     "JPY": -1.810523668825037,
-    "AUD": -1.5351022298683237,
-    "CAD": -0.013925637097900179
+    "AUD": -1.9127316198445765,
+    "CAD": -0.2582536469602825
   },
   "events": [
     {
@@ -428,19 +428,9 @@
   ],
   "recent": [
     {
-      "ccy": "AUD",
-      "title": "Australia Christmas",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
       "ccy": "CAD",
-      "title": "Canada Christmas",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
+      "title": "Canada Boxing Day",
+      "date": "Sat, 26 Dec 2026 00:00 GMT",
       "impact": "no",
       "prev": "",
       "cons": "",
@@ -449,8 +439,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "France Christmas",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
+      "title": "Germany Boxing Day",
+      "date": "Sat, 26 Dec 2026 00:00 GMT",
       "impact": "no",
       "prev": "",
       "cons": "",
@@ -459,8 +449,8 @@
     },
     {
       "ccy": "EUR",
-      "title": "Germany Christmas Day",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
+      "title": "Italy Boxing Day",
+      "date": "Sat, 26 Dec 2026 00:00 GMT",
       "impact": "no",
       "prev": "",
       "cons": "",
@@ -469,59 +459,9 @@
     },
     {
       "ccy": "EUR",
-      "title": "Italy Christmas Day",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
+      "title": "Euro Area Boxing Day",
+      "date": "Sat, 26 Dec 2026 00:00 GMT",
       "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Spain Christmas",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Christmas",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area Christmas",
-      "date": "Fri, 25 Dec 2026 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Construction Orders YoY",
-      "date": "Fri, 25 Dec 2026 06:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Housing Starts YoY",
-      "date": "Fri, 25 Dec 2026 06:00 GMT",
-      "impact": "medium",
       "prev": "",
       "cons": "",
       "act": "",
@@ -531,34 +471,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 81,
+      "ms": 47,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-25T22:14:26.652Z"
+      "at": "2026-12-26T00:59:23.419Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 316,
-      "at": "2026-12-25T22:14:26.892Z"
+      "ms": 133,
+      "at": "2026-12-26T00:59:23.509Z"
     },
     "fx": {
       "ok": true,
-      "ms": 368,
-      "at": "2026-12-25T22:14:26.938Z"
+      "ms": 320,
+      "at": "2026-12-26T00:59:23.691Z"
     },
     "recent": {
       "ok": true,
-      "ms": 556,
-      "at": "2026-12-25T22:14:27.133Z"
+      "ms": 322,
+      "at": "2026-12-26T00:59:23.698Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1464,
-      "at": "2026-12-25T22:14:28.033Z"
+      "ms": 1144,
+      "at": "2026-12-26T00:59:24.514Z"
     },
     "macro": {
       "ok": true,
-      "ms": 2059,
-      "at": "2026-12-25T22:14:28.573Z"
+      "ms": 1613,
+      "at": "2026-12-26T00:59:24.863Z"
     }
   }
 }
