@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:13:04.932Z",
+  "generatedAt": "2026-12-27T21:37:34.354Z",
   "futures": [
     {
       "sym": "6E",
@@ -14,23 +14,9 @@
           "s": -1.496644760103072,
           "note": "-2,24 % vs USD",
           "stale": false
-        },
-        {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": -2,
-          "note": "-2,25 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -1.5833333333333333,
-          "note": "2,0 % vs 4,4 %",
-          "stale": true
         }
       ],
-      "fund": -1.633003354979533,
+      "fund": -1.496644760103072,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,12 +25,12 @@
         "sSmall": -0.4
       },
       "divergence": null,
-      "total": -1.237902348485673,
+      "total": -1.1424513320721503,
       "evWarns": [],
       "signal": {
-        "key": "short",
-        "label": "SHORT",
-        "hint": "Nur Short-Setups: Breakdown-Retest, Value Area High, Absorption am Widerstand."
+        "key": "weak",
+        "label": "Tendenz Short",
+        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
       }
     },
     {
@@ -62,35 +48,14 @@
           "stale": false
         },
         {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": 2,
-          "note": "0,45 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -2,
-          "note": "0,5 % vs 4,4 %",
-          "stale": true
-        },
-        {
-          "name": "Inflationsdruck",
-          "w": 0.075,
-          "s": 0.5298480649558401,
-          "note": "CPI 3,2 vs 2,7 %",
-          "stale": true
-        },
-        {
           "name": "Arbeitsmarkt-Trend",
           "w": 0.05,
-          "s": -1.200000000000001,
-          "note": "Δ6M 0,30 vs 0,00 pp",
+          "s": 0.5333333333333599,
+          "note": "Δ6M -0,13 vs 0,00 pp",
           "stale": true
         }
       ],
-      "fund": -0.46217622464553854,
+      "fund": -0.8671042406417715,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -99,7 +64,7 @@
         "sSmall": 1.64
       },
       "divergence": null,
-      "total": -0.19272335725187698,
+      "total": -0.47617296844923995,
       "evWarns": [],
       "signal": {
         "key": "none",
@@ -173,37 +138,9 @@
           "s": -0.49562818534623077,
           "note": "-0,74 % vs USD",
           "stale": false
-        },
-        {
-          "name": "Zins-Momentum Δ12M",
-          "w": 0.125,
-          "s": -2,
-          "note": "-2,00 vs -1,00 pp",
-          "stale": true
-        },
-        {
-          "name": "Zinsniveau / Carry",
-          "w": 0.1,
-          "s": -1.0833333333333333,
-          "note": "2,8 % vs 4,4 %",
-          "stale": true
-        },
-        {
-          "name": "Inflationsdruck",
-          "w": 0.075,
-          "s": -0.84616633767183,
-          "note": "CPI 1,9 vs 2,7 %",
-          "stale": true
-        },
-        {
-          "name": "Arbeitsmarkt-Trend",
-          "w": 0.05,
-          "s": -2,
-          "note": "Δ6M 1,08 vs 0,00 pp",
-          "stale": true
         }
       ],
-      "fund": -1.0315142527116767,
+      "fund": -0.49562818534623077,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -212,12 +149,12 @@
         "sSmall": 0.84
       },
       "divergence": null,
-      "total": -0.7244599768981737,
+      "total": -0.34933972974236155,
       "evWarns": [],
       "signal": {
-        "key": "weak",
-        "label": "Tendenz Short",
-        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
+        "key": "none",
+        "label": "KEIN TRADE",
+        "hint": "Keine ausreichende Divergenz — Future auslassen."
       }
     }
   ],
@@ -229,41 +166,30 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 560.5090848611111,
+      "polAge": 560.9010920601852,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 530.5090848611111,
+      "cpiAge": 530.9010920601852,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 742.5090848611111,
+      "uneAge": 742.9010920601852,
       "px": null
     },
     "EUR": {
       "name": "Euro",
       "bis": "XM",
       "imf": "U2",
-      "level": 2,
-      "mom": -2.25,
-      "polPeriod": "2025-06",
-      "polAge": 560.5090848611111,
       "px": -2.244967140154608
     },
     "JPY": {
       "name": "Yen",
       "bis": "JP",
       "imf": "JP",
-      "level": 0.5,
-      "mom": 0.45,
-      "polPeriod": "2025-06",
-      "polAge": 560.5090848611111,
-      "cpi": 3.2347504621072,
-      "cpiPeriod": "2025-06",
-      "cpiAge": 560.5090848611111,
-      "unemp": 2.7,
-      "unempTrend": 0.30000000000000027,
-      "unePeriod": "2025-04",
-      "uneAge": 621.5090848611111,
+      "unemp": 2.43333333333333,
+      "unempTrend": -0.13333333333333997,
+      "unePeriod": "2025-Q1",
+      "uneAge": 680.9010920601852,
       "px": -1.6507657544564402
     },
     "AUD": {
@@ -273,28 +199,17 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 591.5090848611111,
+      "polAge": 591.9010920601852,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 680.5090848611111,
+      "uneAge": 680.9010920601852,
       "px": -0.8146639511201537
     },
     "CAD": {
       "name": "CAD",
       "bis": "CA",
       "imf": "CA",
-      "level": 2.75,
-      "mom": -2,
-      "polPeriod": "2025-06",
-      "polAge": 560.5090848611111,
-      "cpi": 1.85873605947953,
-      "cpiPeriod": "2025-06",
-      "cpiAge": 560.5090848611111,
-      "unemp": 7.094,
-      "unempTrend": 1.0760000000000005,
-      "unePeriod": "2025-03",
-      "uneAge": 652.5090848611111,
       "px": -0.7434422780193461
     }
   },
@@ -427,34 +342,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 122,
+      "ms": 64,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-27T12:13:03.135Z"
-    },
-    "fx": {
-      "ok": true,
-      "ms": 308,
-      "at": "2026-12-27T12:13:03.320Z"
-    },
-    "recent": {
-      "ok": true,
-      "ms": 435,
-      "at": "2026-12-27T12:13:03.453Z"
+      "at": "2026-12-27T21:37:32.810Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 439,
-      "at": "2026-12-27T12:13:03.456Z"
+      "ms": 143,
+      "at": "2026-12-27T21:37:32.893Z"
     },
-    "cot": {
+    "fx": {
       "ok": true,
-      "ms": 1787,
-      "at": "2026-12-27T12:13:04.798Z"
+      "ms": 147,
+      "at": "2026-12-27T21:37:32.893Z"
+    },
+    "recent": {
+      "ok": true,
+      "ms": 422,
+      "at": "2026-12-27T21:37:33.173Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1977,
-      "at": "2026-12-27T12:13:04.932Z"
+      "ms": 1625,
+      "at": "2026-12-27T21:37:34.283Z"
+    },
+    "cot": {
+      "ok": true,
+      "ms": 1609,
+      "at": "2026-12-27T21:37:34.354Z"
     }
   }
 }
