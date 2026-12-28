@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-28T14:56:14.238Z",
+  "futures": [
+    {
+      "sym": "6E",
+      "total": -1.3375,
+      "fund": -1.7754,
+      "cot": -0.316,
+      "signal": "short",
+      "px30": -2.619,
+      "specIdx": 22,
+      "cotDate": "2026-12-21",
+      "divScore": null,
+      "divFires": null,
+      "retailLongPct": null
+    },
+    {
+      "sym": "6J",
+      "total": -0.201,
+      "fund": -0.474,
+      "cot": 0.436,
+      "signal": "none",
+      "px30": -1.689,
+      "specIdx": 56,
+      "cotDate": "2026-12-21",
+      "divScore": null,
+      "divFires": null,
+      "retailLongPct": null
+    },
+    {
+      "sym": "6A",
+      "total": -0.352,
+      "fund": -0.5628,
+      "cot": 0.14,
+      "signal": "none",
+      "px30": -1.818,
+      "specIdx": 32,
+      "cotDate": "2026-12-21",
+      "divScore": null,
+      "divFires": null,
+      "retailLongPct": null
+    },
+    {
+      "sym": "6C",
+      "total": -0.7672,
+      "fund": -1.0925,
+      "cot": -0.008,
+      "signal": "weak",
+      "px30": -0.942,
+      "specIdx": 25,
+      "cotDate": "2026-12-21",
+      "divScore": null,
+      "divFires": null,
+      "retailLongPct": null
+    }
+  ]
+}
