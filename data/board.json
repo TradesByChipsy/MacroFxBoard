@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:56:14.238Z",
+  "generatedAt": "2026-12-29T01:18:55.759Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,7 +11,7 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.7457599836106397,
+          "s": -1.7480040029510757,
           "note": "-2,62 % vs USD",
           "stale": false
         },
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.7753549112695717,
+      "fund": -1.7766372080355353,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,8 +39,14 @@
         "sSmall": -0.4
       },
       "divergence": null,
-      "total": -1.3375484378887001,
-      "evWarns": [],
+      "total": -1.3384460456248746,
+      "evWarns": [
+        {
+          "c": "USD",
+          "title": "FOMC Meeting Minutes",
+          "date": "2026-12-30T14:00:00-05:00"
+        }
+      ],
       "signal": {
         "key": "short",
         "label": "SHORT",
@@ -57,8 +63,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.1260412742266337,
-          "note": "-1,69 % vs USD",
+          "s": -1.2661401529397023,
+          "note": "-1,90 % vs USD",
           "stale": false
         },
         {
@@ -90,7 +96,7 @@
           "stale": true
         }
       ],
-      "fund": -0.4739596575327725,
+      "fund": -0.5386206784772657,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -99,8 +105,14 @@
         "sSmall": 1.64
       },
       "divergence": null,
-      "total": -0.20097176027294075,
-      "evWarns": [],
+      "total": -0.24623447493408598,
+      "evWarns": [
+        {
+          "c": "USD",
+          "title": "FOMC Meeting Minutes",
+          "date": "2026-12-30T14:00:00-05:00"
+        }
+      ],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -117,8 +129,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.2120407847300432,
-          "note": "-1,82 % vs USD",
+          "s": -1.7204587890104002,
+          "note": "-2,58 % vs USD",
           "stale": false
         },
         {
@@ -143,7 +155,7 @@
           "stale": true
         }
       ],
-      "fund": -0.5628038876852396,
+      "fund": -0.8280654551358606,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -152,8 +164,14 @@
         "sSmall": 1
       },
       "divergence": null,
-      "total": -0.3519627213796677,
-      "evWarns": [],
+      "total": -0.5376458185951023,
+      "evWarns": [
+        {
+          "c": "USD",
+          "title": "FOMC Meeting Minutes",
+          "date": "2026-12-30T14:00:00-05:00"
+        }
+      ],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -170,8 +188,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.6277816818927029,
-          "note": "-0,94 % vs USD",
+          "s": -0.49140049140049175,
+          "note": "-0,74 % vs USD",
           "stale": false
         },
         {
@@ -203,7 +221,7 @@
           "stale": true
         }
       ],
-      "fund": -1.0925081741946638,
+      "fund": -1.0295630093521049,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -212,8 +230,14 @@
         "sSmall": 0.84
       },
       "divergence": null,
-      "total": -0.7671557219362646,
-      "evWarns": [],
+      "total": -0.7230941065464733,
+      "evWarns": [
+        {
+          "c": "USD",
+          "title": "FOMC Meeting Minutes",
+          "date": "2026-12-30T14:00:00-05:00"
+        }
+      ],
       "signal": {
         "key": "weak",
         "label": "Tendenz Short",
@@ -229,14 +253,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 561.6223870138889,
+      "polAge": 562.054812025463,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 531.6223870138889,
+      "cpiAge": 532.054812025463,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 743.6223870138889,
+      "uneAge": 744.054812025463,
       "px": null
     },
     "EUR": {
@@ -246,8 +270,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 561.6223870138889,
-      "px": -2.6186399754159595
+      "polAge": 562.054812025463,
+      "px": -2.6220060044266136
     },
     "JPY": {
       "name": "Yen",
@@ -256,15 +280,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 561.6223870138889,
+      "polAge": 562.054812025463,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 561.6223870138889,
+      "cpiAge": 562.054812025463,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 622.6223870138889,
-      "px": -1.6890619113399508
+      "uneAge": 623.054812025463,
+      "px": -1.8992102294095536
     },
     "AUD": {
       "name": "Aussie",
@@ -273,12 +297,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 592.6223870138889,
+      "polAge": 593.054812025463,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 681.6223870138889,
-      "px": -1.818061177095065
+      "uneAge": 682.054812025463,
+      "px": -2.5806881835156004
     },
     "CAD": {
       "name": "CAD",
@@ -287,15 +311,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 561.6223870138889,
+      "polAge": 562.054812025463,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 561.6223870138889,
+      "cpiAge": 562.054812025463,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 653.6223870138889,
-      "px": -0.9416725228390543
+      "uneAge": 654.054812025463,
+      "px": -0.7371007371007376
     }
   },
   "cot": {
@@ -354,13 +378,13 @@
   },
   "retail": null,
   "fx": {
-    "from": "2026-11-26",
-    "date": "2026-12-24",
+    "from": "2026-11-27",
+    "date": "2026-12-28",
     "days": 21,
-    "EUR": -2.6186399754159595,
-    "JPY": -1.6890619113399508,
-    "AUD": -1.818061177095065,
-    "CAD": -0.9416725228390543
+    "EUR": -2.6220060044266136,
+    "JPY": -1.8992102294095536,
+    "AUD": -2.5806881835156004,
+    "CAD": -0.7371007371007376
   },
   "events": [
     {
@@ -382,50 +406,10 @@
   ],
   "recent": [
     {
-      "ccy": "AUD",
-      "title": "Australia Boxing Day",
-      "date": "Mon, 28 Dec 2026 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "AUD",
-      "title": "Australia Myfxbook AUDUSD Sentiment",
-      "date": "Mon, 28 Dec 2026 08:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "JPY",
-      "title": "Japan Myfxbook USDJPY Sentiment",
-      "date": "Mon, 28 Dec 2026 08:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "European Union Myfxbook EURUSD Sentiment",
-      "date": "Mon, 28 Dec 2026 08:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada Myfxbook USDCAD Sentiment",
-      "date": "Mon, 28 Dec 2026 08:00 GMT",
-      "impact": "medium",
+      "ccy": "USD",
+      "title": "United States Redbook YoY",
+      "date": "Tue, 29 Dec 2026 13:55 GMT",
+      "impact": "low",
       "prev": "",
       "cons": "",
       "act": "",
@@ -433,8 +417,38 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Retail Inventories Ex Autos MoM",
-      "date": "Mon, 28 Dec 2026 13:30 GMT",
+      "title": "United States House Price Index MoM",
+      "date": "Tue, 29 Dec 2026 14:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States House Price Index",
+      "date": "Tue, 29 Dec 2026 14:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States House Price Index YoY",
+      "date": "Tue, 29 Dec 2026 14:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States S&#38;P/Case-Shiller Home Price YoY",
+      "date": "Tue, 29 Dec 2026 14:00 GMT",
       "impact": "medium",
       "prev": "",
       "cons": "",
@@ -443,9 +457,9 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Goods Trade Balance",
-      "date": "Mon, 28 Dec 2026 13:30 GMT",
-      "impact": "high",
+      "title": "United States S&#38;P/Case-Shiller Home Price MoM",
+      "date": "Tue, 29 Dec 2026 14:00 GMT",
+      "impact": "low",
       "prev": "",
       "cons": "",
       "act": "",
@@ -453,109 +467,49 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Wholesale Inventories MoM",
-      "date": "Mon, 28 Dec 2026 13:30 GMT",
+      "title": "United States Dallas Fed Services Index",
+      "date": "Tue, 29 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Dallas Fed Services Revenues Index",
+      "date": "Tue, 29 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 6-Week Bill Auction",
+      "date": "Tue, 29 Dec 2026 16:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 7-Year Note Auction",
+      "date": "Tue, 29 Dec 2026 18:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States API Crude Oil Stock Change",
+      "date": "Tue, 29 Dec 2026 21:30 GMT",
       "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France 3-Month BTF Auction",
-      "date": "Mon, 28 Dec 2026 14:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France 12-Month BTF Auction",
-      "date": "Mon, 28 Dec 2026 14:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France 6-Month BTF Auction",
-      "date": "Mon, 28 Dec 2026 14:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Dallas Fed Manufacturing Index",
-      "date": "Mon, 28 Dec 2026 15:30 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 6-Month Bill Auction",
-      "date": "Mon, 28 Dec 2026 16:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 2-Year Note Auction",
-      "date": "Mon, 28 Dec 2026 16:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 3-Month Bill Auction",
-      "date": "Mon, 28 Dec 2026 18:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States 5-Year Note Auction",
-      "date": "Mon, 28 Dec 2026 18:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Fed Balance Sheet",
-      "date": "Mon, 28 Dec 2026 21:30 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States Reserve Balances with Fed Banks",
-      "date": "Mon, 28 Dec 2026 21:30 GMT",
-      "impact": "low",
       "prev": "",
       "cons": "",
       "act": "",
@@ -565,34 +519,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 49,
+      "ms": 110,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-28T14:56:12.044Z"
+      "at": "2026-12-29T01:18:53.684Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 562,
-      "at": "2026-12-28T14:56:12.560Z"
+      "ms": 440,
+      "at": "2026-12-29T01:18:54.019Z"
     },
     "fx": {
       "ok": true,
-      "ms": 638,
-      "at": "2026-12-28T14:56:12.632Z"
+      "ms": 502,
+      "at": "2026-12-29T01:18:54.075Z"
     },
     "recent": {
       "ok": true,
-      "ms": 682,
-      "at": "2026-12-28T14:56:12.681Z"
+      "ms": 555,
+      "at": "2026-12-29T01:18:54.136Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1762,
-      "at": "2026-12-28T14:56:13.714Z"
+      "ms": 1545,
+      "at": "2026-12-29T01:18:55.059Z"
     },
     "cot": {
       "ok": true,
-      "ms": 2245,
-      "at": "2026-12-28T14:56:14.238Z"
+      "ms": 2187,
+      "at": "2026-12-29T01:18:55.759Z"
     }
   }
 }
