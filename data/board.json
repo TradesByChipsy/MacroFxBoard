@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T13:15:48.246Z",
+  "generatedAt": "2026-12-30T23:00:41.421Z",
   "futures": [
     {
       "sym": "6E",
       "base": "EUR",
       "label": "Euro FX",
-      "cot": -0.31600000000000006,
+      "cot": -0.37599999999999995,
       "cotCode": "099741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.844425452340781,
-          "note": "-2,77 % vs USD",
+          "s": -2,
+          "note": "-3,40 % vs USD",
           "stale": false
         },
         {
@@ -30,16 +30,16 @@
           "stale": true
         }
       ],
-      "fund": -1.8317351791153669,
+      "fund": -1.9206349206349205,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -1.12,
+        "sSpec": -1.16,
         "sComm": 1.08,
-        "sSmall": -0.4
+        "sSmall": -0.6
       },
       "divergence": null,
-      "total": -1.3770146253807567,
+      "total": -1.4572444444444443,
       "evWarns": [
         {
           "c": "USD",
@@ -57,14 +57,14 @@
       "sym": "6J",
       "base": "JPY",
       "label": "Japanese Yen",
-      "cot": 0.436,
+      "cot": 0.32399999999999995,
       "cotCode": "097741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.35807112113994,
-          "note": "-2,04 % vs USD",
+          "s": -1.2494254314487474,
+          "note": "-1,87 % vs USD",
           "stale": false
         },
         {
@@ -96,16 +96,16 @@
           "stale": true
         }
       ],
-      "fund": -0.5810503561081447,
+      "fund": -0.5309061916352865,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": 0.24,
-        "sComm": -0.04,
-        "sSmall": 1.64
+        "sSpec": 0.04,
+        "sComm": 0.08,
+        "sSmall": 1.4
       },
       "divergence": null,
-      "total": -0.27593524927570123,
+      "total": -0.27443433414470053,
       "evWarns": [
         {
           "c": "USD",
@@ -123,14 +123,14 @@
       "sym": "6A",
       "base": "AUD",
       "label": "Australian Dollar",
-      "cot": 0.14,
+      "cot": 0.188,
       "cotCode": "232741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.6537743398239435,
-          "note": "-2,48 % vs USD",
+          "s": -2,
+          "note": "-3,01 % vs USD",
           "stale": false
         },
         {
@@ -155,16 +155,16 @@
           "stale": true
         }
       ],
-      "fund": -0.7932735686037963,
+      "fund": -0.9739130434782607,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -0.72,
-        "sComm": 1,
-        "sSmall": 1
+        "sSpec": -0.76,
+        "sComm": 1.04,
+        "sSmall": 1.28
       },
       "divergence": null,
-      "total": -0.5132914980226573,
+      "total": -0.6253391304347824,
       "evWarns": [
         {
           "c": "USD",
@@ -173,23 +173,23 @@
         }
       ],
       "signal": {
-        "key": "none",
-        "label": "KEIN TRADE",
-        "hint": "Keine ausreichende Divergenz — Future auslassen."
+        "key": "weak",
+        "label": "Tendenz Short",
+        "hint": "Schwaches Signal — nur A+-Setups, reduzierte Größe."
       }
     },
     {
       "sym": "6C",
       "base": "CAD",
       "label": "Canadian Dollar",
-      "cot": -0.00799999999999998,
+      "cot": 0.008000000000000007,
       "cotCode": "090741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.6505206505206473,
-          "note": "-0,98 % vs USD",
+          "s": -0.917280917280916,
+          "note": "-1,38 % vs USD",
           "stale": false
         },
         {
@@ -221,16 +221,16 @@
           "stale": true
         }
       ],
-      "fund": -1.1030030827921766,
+      "fund": -1.2261232059123006,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
-        "sSpec": -1,
-        "sComm": 1.08,
-        "sSmall": 0.84
+        "sSpec": -1.04,
+        "sComm": 1.12,
+        "sSmall": 0.96
       },
       "divergence": null,
-      "total": -0.7745021579545236,
+      "total": -0.8558862441386105,
       "evWarns": [
         {
           "c": "USD",
@@ -253,14 +253,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 563.5526417361111,
+      "polAge": 563.9588127430555,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 533.5526417361111,
+      "cpiAge": 533.9588127430555,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 745.5526417361111,
+      "uneAge": 745.9588127430555,
       "px": null
     },
     "EUR": {
@@ -270,8 +270,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 563.5526417361111,
-      "px": -2.7666381785111716
+      "polAge": 563.9588127430555,
+      "px": -3.3966646944097567
     },
     "JPY": {
       "name": "Yen",
@@ -280,15 +280,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 563.5526417361111,
+      "polAge": 563.9588127430555,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 563.5526417361111,
+      "cpiAge": 563.9588127430555,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 624.5526417361111,
-      "px": -2.0371066817099104
+      "uneAge": 624.9588127430555,
+      "px": -1.874138147173121
     },
     "AUD": {
       "name": "Aussie",
@@ -297,12 +297,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 594.5526417361111,
+      "polAge": 594.9588127430555,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 683.5526417361111,
-      "px": -2.4806615097359153
+      "uneAge": 683.9588127430555,
+      "px": -3.014137103227532
     },
     "CAD": {
       "name": "CAD",
@@ -311,80 +311,80 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 563.5526417361111,
+      "polAge": 563.9588127430555,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 563.5526417361111,
+      "cpiAge": 563.9588127430555,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 655.5526417361111,
-      "px": -0.975780975780971
+      "uneAge": 655.9588127430555,
+      "px": -1.375921375921374
     }
   },
   "cot": {
     "232741": {
-      "index": 32,
-      "net": -99527,
-      "netPct": -33.024195689105966,
-      "chg6w": 82533,
-      "commIdx": 75,
-      "commNet": 106617,
-      "smallIdx": 25,
-      "smallNet": -7090,
-      "openInterest": 301376,
-      "weeks": 157,
-      "date": "2026-12-21"
+      "index": 31,
+      "net": -99802,
+      "netPct": -33.71655017009963,
+      "chg6w": 85026,
+      "commIdx": 76,
+      "commNet": 109832,
+      "smallIdx": 18,
+      "smallNet": -10030,
+      "openInterest": 296003,
+      "weeks": 158,
+      "date": "2026-12-28"
     },
     "099741": {
-      "index": 22,
-      "net": -83079,
-      "netPct": -9.775713625094282,
-      "chg6w": 59631,
+      "index": 21,
+      "net": -85679,
+      "netPct": -9.985303903847207,
+      "chg6w": 37225,
       "commIdx": 77,
-      "commNet": 42346,
-      "smallIdx": 60,
-      "smallNet": 40733,
-      "openInterest": 849851,
-      "weeks": 157,
-      "date": "2026-12-21"
+      "commNet": 42786,
+      "smallIdx": 65,
+      "smallNet": 42893,
+      "openInterest": 858051,
+      "weeks": 158,
+      "date": "2026-12-28"
     },
     "097741": {
-      "index": 56,
-      "net": 17512,
-      "netPct": 4.712188401429371,
-      "chg6w": -98805,
-      "commIdx": 49,
-      "commNet": -8692,
-      "smallIdx": 9,
-      "smallNet": -8820,
-      "openInterest": 371632,
-      "weeks": 157,
-      "date": "2026-12-21"
+      "index": 51,
+      "net": 466,
+      "netPct": 0.12517459976361878,
+      "chg6w": -139252,
+      "commIdx": 52,
+      "commNet": 6116,
+      "smallIdx": 15,
+      "smallNet": -6582,
+      "openInterest": 372280,
+      "weeks": 158,
+      "date": "2026-12-28"
     },
     "090741": {
-      "index": 25,
-      "net": -138684,
-      "netPct": -43.98589244256118,
-      "chg6w": -93636,
-      "commIdx": 77,
-      "commNet": 146504,
-      "smallIdx": 29,
-      "smallNet": -7820,
-      "openInterest": 315292,
-      "weeks": 157,
-      "date": "2026-12-21"
+      "index": 24,
+      "net": -141473,
+      "netPct": -43.985983981693366,
+      "chg6w": -106502,
+      "commIdx": 78,
+      "commNet": 150089,
+      "smallIdx": 26,
+      "smallNet": -8616,
+      "openInterest": 321632,
+      "weeks": 158,
+      "date": "2026-12-28"
     }
   },
   "retail": null,
   "fx": {
     "from": "2026-11-27",
-    "date": "2026-12-29",
-    "days": 22,
-    "EUR": -2.7666381785111716,
-    "JPY": -2.0371066817099104,
-    "AUD": -2.4806615097359153,
-    "CAD": -0.975780975780971
+    "date": "2026-12-30",
+    "days": 23,
+    "EUR": -3.3966646944097567,
+    "JPY": -1.874138147173121,
+    "AUD": -3.014137103227532,
+    "CAD": -1.375921375921374
   },
   "events": [
     {
@@ -694,89 +694,39 @@
       "cons": "",
       "act": "",
       "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA 30-Year Mortgage Rate",
-      "date": "Wed, 6 Jan 2027 12:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Market Index",
-      "date": "Wed, 6 Jan 2027 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Purchase Index",
-      "date": "Wed, 6 Jan 2027 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Refinance Index",
-      "date": "Wed, 6 Jan 2027 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Applications",
-      "date": "Wed, 6 Jan 2027 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
     }
   ],
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 97,
+      "ms": 98,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-30T13:15:46.030Z"
+      "at": "2026-12-30T23:00:39.555Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 369,
-      "at": "2026-12-30T13:15:46.307Z"
+      "ms": 439,
+      "at": "2026-12-30T23:00:39.900Z"
     },
     "fx": {
       "ok": true,
-      "ms": 403,
-      "at": "2026-12-30T13:15:46.335Z"
+      "ms": 479,
+      "at": "2026-12-30T23:00:39.935Z"
     },
     "recent": {
       "ok": true,
-      "ms": 694,
-      "at": "2026-12-30T13:15:46.634Z"
+      "ms": 815,
+      "at": "2026-12-30T23:00:40.277Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1386,
-      "at": "2026-12-30T13:15:47.257Z"
+      "ms": 1329,
+      "at": "2026-12-30T23:00:40.723Z"
     },
     "cot": {
       "ok": true,
-      "ms": 2314,
-      "at": "2026-12-30T13:15:48.245Z"
+      "ms": 1965,
+      "at": "2026-12-30T23:00:41.421Z"
     }
   }
 }
