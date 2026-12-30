@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:52:57.219Z",
+  "generatedAt": "2026-12-30T13:15:48.246Z",
   "futures": [
     {
       "sym": "6E",
@@ -253,14 +253,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 563.1617733680556,
+      "polAge": 563.5526417361111,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 533.1617733680556,
+      "cpiAge": 533.5526417361111,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 745.1617733680556,
+      "uneAge": 745.5526417361111,
       "px": null
     },
     "EUR": {
@@ -270,7 +270,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 563.1617733680556,
+      "polAge": 563.5526417361111,
       "px": -2.7666381785111716
     },
     "JPY": {
@@ -280,14 +280,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 563.1617733680556,
+      "polAge": 563.5526417361111,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 563.1617733680556,
+      "cpiAge": 563.5526417361111,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 624.1617733680556,
+      "uneAge": 624.5526417361111,
       "px": -2.0371066817099104
     },
     "AUD": {
@@ -297,11 +297,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 594.1617733680556,
+      "polAge": 594.5526417361111,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 683.1617733680556,
+      "uneAge": 683.5526417361111,
       "px": -2.4806615097359153
     },
     "CAD": {
@@ -311,14 +311,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 563.1617733680556,
+      "polAge": 563.5526417361111,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 563.1617733680556,
+      "cpiAge": 563.5526417361111,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 655.1617733680556,
+      "uneAge": 655.5526417361111,
       "px": -0.975780975780971
     }
   },
@@ -557,56 +557,6 @@
     },
     {
       "ccy": "USD",
-      "title": "United States MBA 30-Year Mortgage Rate",
-      "date": "Wed, 30 Dec 2026 12:00 GMT",
-      "impact": "medium",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Market Index",
-      "date": "Wed, 30 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Purchase Index",
-      "date": "Wed, 30 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Refinance Index",
-      "date": "Wed, 30 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States MBA Mortgage Applications",
-      "date": "Wed, 30 Dec 2026 12:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
       "title": "United States Chicago PMI",
       "date": "Wed, 30 Dec 2026 14:45 GMT",
       "impact": "medium",
@@ -744,39 +694,89 @@
       "cons": "",
       "act": "",
       "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States MBA 30-Year Mortgage Rate",
+      "date": "Wed, 6 Jan 2027 12:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States MBA Mortgage Market Index",
+      "date": "Wed, 6 Jan 2027 12:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States MBA Purchase Index",
+      "date": "Wed, 6 Jan 2027 12:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States MBA Mortgage Refinance Index",
+      "date": "Wed, 6 Jan 2027 12:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States MBA Mortgage Applications",
+      "date": "Wed, 6 Jan 2027 12:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
     }
   ],
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 143,
+      "ms": 97,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-30T03:52:55.500Z"
+      "at": "2026-12-30T13:15:46.030Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 304,
-      "at": "2026-12-30T03:52:55.664Z"
+      "ms": 369,
+      "at": "2026-12-30T13:15:46.307Z"
     },
     "fx": {
       "ok": true,
-      "ms": 411,
-      "at": "2026-12-30T03:52:55.767Z"
+      "ms": 403,
+      "at": "2026-12-30T13:15:46.335Z"
     },
     "recent": {
       "ok": true,
-      "ms": 605,
-      "at": "2026-12-30T03:52:55.966Z"
+      "ms": 694,
+      "at": "2026-12-30T13:15:46.634Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1366,
-      "at": "2026-12-30T03:52:56.598Z"
+      "ms": 1386,
+      "at": "2026-12-30T13:15:47.257Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1864,
-      "at": "2026-12-30T03:52:57.219Z"
+      "ms": 2314,
+      "at": "2026-12-30T13:15:48.245Z"
     }
   }
 }
