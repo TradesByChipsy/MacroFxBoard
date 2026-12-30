@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:53:58.194Z",
+  "generatedAt": "2026-12-30T03:52:57.219Z",
   "futures": [
     {
       "sym": "6E",
@@ -253,14 +253,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 562.9541457638888,
+      "polAge": 563.1617733680556,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 532.9541457638888,
+      "cpiAge": 533.1617733680556,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 744.9541457638888,
+      "uneAge": 745.1617733680556,
       "px": null
     },
     "EUR": {
@@ -270,7 +270,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 562.9541457638888,
+      "polAge": 563.1617733680556,
       "px": -2.7666381785111716
     },
     "JPY": {
@@ -280,14 +280,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 562.9541457638888,
+      "polAge": 563.1617733680556,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 562.9541457638888,
+      "cpiAge": 563.1617733680556,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 623.9541457638888,
+      "uneAge": 624.1617733680556,
       "px": -2.0371066817099104
     },
     "AUD": {
@@ -297,11 +297,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 593.9541457638888,
+      "polAge": 594.1617733680556,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 682.9541457638888,
+      "uneAge": 683.1617733680556,
       "px": -2.4806615097359153
     },
     "CAD": {
@@ -311,14 +311,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 562.9541457638888,
+      "polAge": 563.1617733680556,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 562.9541457638888,
+      "cpiAge": 563.1617733680556,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 654.9541457638888,
+      "uneAge": 655.1617733680556,
       "px": -0.975780975780971
     }
   },
@@ -406,9 +406,149 @@
   ],
   "recent": [
     {
-      "ccy": "USD",
-      "title": "United States Redbook YoY",
-      "date": "Tue, 29 Dec 2026 13:55 GMT",
+      "ccy": "EUR",
+      "title": "Spain Harmonised Inflation Rate YoY",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Retail Sales MoM",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Inflation Rate YoY",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Retail Sales YoY",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "high",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Inflation Rate MoM",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Harmonised Inflation Rate MoM",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Core Inflation Rate YoY",
+      "date": "Wed, 30 Dec 2026 08:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area Loans to Companies YoY",
+      "date": "Wed, 30 Dec 2026 09:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area Loans to Households YoY",
+      "date": "Wed, 30 Dec 2026 09:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Euro Area M3 Money Supply YoY",
+      "date": "Wed, 30 Dec 2026 09:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Business Confidence",
+      "date": "Wed, 30 Dec 2026 09:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Italy Consumer Confidence",
+      "date": "Wed, 30 Dec 2026 09:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "Spain Current Account",
+      "date": "Wed, 30 Dec 2026 09:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "France Unemployment Benefit Claims",
+      "date": "Wed, 30 Dec 2026 11:00 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "EUR",
+      "title": "France Jobseekers Total",
+      "date": "Wed, 30 Dec 2026 11:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -417,38 +557,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States House Price Index MoM",
-      "date": "Tue, 29 Dec 2026 14:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States House Price Index",
-      "date": "Tue, 29 Dec 2026 14:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States House Price Index YoY",
-      "date": "Tue, 29 Dec 2026 14:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States S&#38;P/Case-Shiller Home Price YoY",
-      "date": "Tue, 29 Dec 2026 14:00 GMT",
+      "title": "United States MBA 30-Year Mortgage Rate",
+      "date": "Wed, 30 Dec 2026 12:00 GMT",
       "impact": "medium",
       "prev": "",
       "cons": "",
@@ -457,8 +567,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States S&#38;P/Case-Shiller Home Price MoM",
-      "date": "Tue, 29 Dec 2026 14:00 GMT",
+      "title": "United States MBA Mortgage Market Index",
+      "date": "Wed, 30 Dec 2026 12:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -467,8 +577,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Dallas Fed Services Index",
-      "date": "Tue, 29 Dec 2026 15:30 GMT",
+      "title": "United States MBA Purchase Index",
+      "date": "Wed, 30 Dec 2026 12:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -477,8 +587,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States Dallas Fed Services Revenues Index",
-      "date": "Tue, 29 Dec 2026 15:30 GMT",
+      "title": "United States MBA Mortgage Refinance Index",
+      "date": "Wed, 30 Dec 2026 12:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -487,8 +597,8 @@
     },
     {
       "ccy": "USD",
-      "title": "United States 6-Week Bill Auction",
-      "date": "Tue, 29 Dec 2026 16:30 GMT",
+      "title": "United States MBA Mortgage Applications",
+      "date": "Wed, 30 Dec 2026 12:00 GMT",
       "impact": "low",
       "prev": "",
       "cons": "",
@@ -497,19 +607,139 @@
     },
     {
       "ccy": "USD",
-      "title": "United States 7-Year Note Auction",
-      "date": "Tue, 29 Dec 2026 18:00 GMT",
-      "impact": "low",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States API Crude Oil Stock Change",
-      "date": "Tue, 29 Dec 2026 21:30 GMT",
+      "title": "United States Chicago PMI",
+      "date": "Wed, 30 Dec 2026 14:45 GMT",
       "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Distillate Stocks Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Gasoline Production Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Distillate Fuel Production Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Crude Oil Stocks Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Gasoline Stocks Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "medium",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Heating Oil Stocks Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Crude Oil Imports Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Refinery Crude Runs Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States EIA Cushing Crude Oil Stocks Change",
+      "date": "Wed, 30 Dec 2026 15:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States 17-Week Bill Auction",
+      "date": "Wed, 30 Dec 2026 16:30 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Baker Hughes Total Rigs Count",
+      "date": "Wed, 30 Dec 2026 18:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States Baker Hughes Oil Rig Count",
+      "date": "Wed, 30 Dec 2026 18:00 GMT",
+      "impact": "low",
+      "prev": "",
+      "cons": "",
+      "act": "",
+      "surprise": null
+    },
+    {
+      "ccy": "USD",
+      "title": "United States FOMC Minutes",
+      "date": "Wed, 30 Dec 2026 19:00 GMT",
+      "impact": "high",
       "prev": "",
       "cons": "",
       "act": "",
@@ -519,34 +749,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 65,
+      "ms": 143,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2026-12-29T22:53:56.369Z"
+      "at": "2026-12-30T03:52:55.500Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 324,
-      "at": "2026-12-29T22:53:56.632Z"
-    },
-    "recent": {
-      "ok": true,
-      "ms": 376,
-      "at": "2026-12-29T22:53:56.685Z"
+      "ms": 304,
+      "at": "2026-12-30T03:52:55.664Z"
     },
     "fx": {
       "ok": true,
-      "ms": 444,
-      "at": "2026-12-29T22:53:56.747Z"
+      "ms": 411,
+      "at": "2026-12-30T03:52:55.767Z"
     },
-    "cot": {
+    "recent": {
       "ok": true,
-      "ms": 1759,
-      "at": "2026-12-29T22:53:58.060Z"
+      "ms": 605,
+      "at": "2026-12-30T03:52:55.966Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1957,
-      "at": "2026-12-29T22:53:58.193Z"
+      "ms": 1366,
+      "at": "2026-12-30T03:52:56.598Z"
+    },
+    "cot": {
+      "ok": true,
+      "ms": 1864,
+      "at": "2026-12-30T03:52:57.219Z"
     }
   }
 }
