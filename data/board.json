@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:01:30.135Z",
+  "generatedAt": "2027-01-01T22:57:38.159Z",
   "futures": [
     {
       "sym": "6E",
@@ -40,13 +40,7 @@
       },
       "divergence": null,
       "total": -1.435508819022305,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "FOMC Meeting Minutes",
-          "date": "2026-12-30T14:00:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "short",
         "label": "SHORT",
@@ -106,13 +100,7 @@
       },
       "divergence": null,
       "total": -0.27013390882176214,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "FOMC Meeting Minutes",
-          "date": "2026-12-30T14:00:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -165,13 +153,7 @@
       },
       "divergence": null,
       "total": -0.3777725851558268,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "FOMC Meeting Minutes",
-          "date": "2026-12-30T14:00:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "none",
         "label": "KEIN TRADE",
@@ -231,13 +213,7 @@
       },
       "divergence": null,
       "total": -0.7948610244076908,
-      "evWarns": [
-        {
-          "c": "USD",
-          "title": "FOMC Meeting Minutes",
-          "date": "2026-12-30T14:00:00-05:00"
-        }
-      ],
+      "evWarns": [],
       "signal": {
         "key": "weak",
         "label": "Tendenz Short",
@@ -253,14 +229,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 565.5843765625,
+      "polAge": 565.9566916550926,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 535.5843765625,
+      "cpiAge": 535.9566916550926,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 747.5843765625,
+      "uneAge": 747.9566916550926,
       "px": null
     },
     "EUR": {
@@ -270,7 +246,7 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 565.5843765625,
+      "polAge": 565.9566916550926,
       "px": -2.9184914046669785
     },
     "JPY": {
@@ -280,14 +256,14 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 565.5843765625,
+      "polAge": 565.9566916550926,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 565.5843765625,
+      "cpiAge": 565.9566916550926,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 626.5843765625,
+      "uneAge": 626.9566916550926,
       "px": -1.8541718867451928
     },
     "AUD": {
@@ -297,11 +273,11 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 596.5843765625,
+      "polAge": 596.9566916550926,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 685.5843765625,
+      "uneAge": 685.9566916550926,
       "px": -1.9832088318900043
     },
     "CAD": {
@@ -311,14 +287,14 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 565.5843765625,
+      "polAge": 565.9566916550926,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 565.5843765625,
+      "cpiAge": 565.9566916550926,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 657.5843765625,
+      "uneAge": 657.9566916550926,
       "px": -1.092589998599247
     }
   },
@@ -499,34 +475,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 43,
+      "ms": 47,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2027-01-01T14:01:28.747Z"
+      "at": "2027-01-01T22:57:36.517Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 139,
-      "at": "2027-01-01T14:01:28.846Z"
+      "ms": 153,
+      "at": "2027-01-01T22:57:36.626Z"
     },
     "fx": {
       "ok": true,
-      "ms": 317,
-      "at": "2027-01-01T14:01:29.020Z"
+      "ms": 158,
+      "at": "2027-01-01T22:57:36.627Z"
     },
     "recent": {
       "ok": true,
-      "ms": 420,
-      "at": "2027-01-01T14:01:29.128Z"
-    },
-    "cot": {
-      "ok": true,
-      "ms": 1397,
-      "at": "2027-01-01T14:01:30.100Z"
+      "ms": 423,
+      "at": "2027-01-01T22:57:36.897Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1549,
-      "at": "2027-01-01T14:01:30.135Z"
+      "ms": 1462,
+      "at": "2027-01-01T22:57:37.819Z"
+    },
+    "cot": {
+      "ok": true,
+      "ms": 1691,
+      "at": "2027-01-01T22:57:38.159Z"
     }
   }
 }
