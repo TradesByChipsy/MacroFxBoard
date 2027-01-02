@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:57:38.159Z",
+  "generatedAt": "2027-01-02T01:51:34.505Z",
   "futures": [
     {
       "sym": "6E",
@@ -11,8 +11,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.9456609364446522,
-          "note": "-2,92 % vs USD",
+          "s": -2,
+          "note": "-3,04 % vs USD",
           "stale": false
         },
         {
@@ -30,7 +30,7 @@
           "stale": true
         }
       ],
-      "fund": -1.8895840271747217,
+      "fund": -1.9206349206349205,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -39,7 +39,7 @@
         "sSmall": -0.6
       },
       "divergence": null,
-      "total": -1.435508819022305,
+      "total": -1.4572444444444443,
       "evWarns": [],
       "signal": {
         "key": "short",
@@ -57,8 +57,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.236114591163462,
-          "note": "-1,85 % vs USD",
+          "s": -1.1384249702883615,
+          "note": "-1,71 % vs USD",
           "stale": false
         },
         {
@@ -90,7 +90,7 @@
           "stale": true
         }
       ],
-      "fund": -0.5247627268882317,
+      "fund": -0.47967520956126225,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -99,7 +99,7 @@
         "sSmall": 1.4
       },
       "divergence": null,
-      "total": -0.27013390882176214,
+      "total": -0.23857264669288356,
       "evWarns": [],
       "signal": {
         "key": "none",
@@ -117,8 +117,8 @@
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -1.3221392212600027,
-          "note": "-1,98 % vs USD",
+          "s": -1.7199725159030934,
+          "note": "-2,58 % vs USD",
           "stale": false
         },
         {
@@ -143,7 +143,7 @@
           "stale": true
         }
       ],
-      "fund": -0.6202465502226098,
+      "fund": -0.8278117474277005,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
@@ -152,7 +152,7 @@
         "sSmall": 1.28
       },
       "divergence": null,
-      "total": -0.3777725851558268,
+      "total": -0.5230682231993903,
       "evWarns": [],
       "signal": {
         "key": "none",
@@ -164,14 +164,14 @@
       "sym": "6C",
       "base": "CAD",
       "label": "Canadian Dollar",
-      "cot": 0.008000000000000007,
+      "cot": -0.015999999999999986,
       "cotCode": "090741",
       "parts": [
         {
           "name": "Preis-Momentum 30T",
           "w": 0.3,
-          "s": -0.728393332399498,
-          "note": "-1,09 % vs USD",
+          "s": -0.8276636038437275,
+          "note": "-1,24 % vs USD",
           "stale": false
         },
         {
@@ -203,16 +203,16 @@
           "stale": true
         }
       ],
-      "fund": -1.1389443205824155,
+      "fund": -1.1847613689412906,
       "cotExtreme": false,
       "cotSqueeze": false,
       "cotParts": {
         "sSpec": -1.04,
         "sComm": 1.12,
-        "sSmall": 0.96
+        "sSmall": 0.84
       },
       "divergence": null,
-      "total": -0.7948610244076908,
+      "total": -0.8341329582589034,
       "evWarns": [],
       "signal": {
         "key": "weak",
@@ -229,14 +229,14 @@
       "level": 4.375,
       "mom": -1,
       "polPeriod": "2025-06",
-      "polAge": 565.9566916550926,
+      "polAge": 566.0774826967593,
       "cpi": 2.70490239715136,
       "cpiPeriod": "2025-07",
-      "cpiAge": 535.9566916550926,
+      "cpiAge": 536.0774826967593,
       "unemp": 4.1,
       "unempTrend": 0,
       "unePeriod": "2024-12",
-      "uneAge": 747.9566916550926,
+      "uneAge": 748.0774826967593,
       "px": null
     },
     "EUR": {
@@ -246,8 +246,8 @@
       "level": 2,
       "mom": -2.25,
       "polPeriod": "2025-06",
-      "polAge": 565.9566916550926,
-      "px": -2.9184914046669785
+      "polAge": 566.0774826967593,
+      "px": -3.0419702456262687
     },
     "JPY": {
       "name": "Yen",
@@ -256,15 +256,15 @@
       "level": 0.5,
       "mom": 0.45,
       "polPeriod": "2025-06",
-      "polAge": 565.9566916550926,
+      "polAge": 566.0774826967593,
       "cpi": 3.2347504621072,
       "cpiPeriod": "2025-06",
-      "cpiAge": 565.9566916550926,
+      "cpiAge": 566.0774826967593,
       "unemp": 2.7,
       "unempTrend": 0.30000000000000027,
       "unePeriod": "2025-04",
-      "uneAge": 626.9566916550926,
-      "px": -1.8541718867451928
+      "uneAge": 627.0774826967593,
+      "px": -1.7076374554325424
     },
     "AUD": {
       "name": "Aussie",
@@ -273,12 +273,12 @@
       "level": 3.85,
       "mom": -0.49999999999999956,
       "polPeriod": "2025-05",
-      "polAge": 596.9566916550926,
+      "polAge": 597.0774826967593,
       "unemp": 4.395,
       "unempTrend": 0.25,
       "unePeriod": "2025-02",
-      "uneAge": 685.9566916550926,
-      "px": -1.9832088318900043
+      "uneAge": 686.0774826967593,
+      "px": -2.5799587738546403
     },
     "CAD": {
       "name": "CAD",
@@ -287,15 +287,15 @@
       "level": 2.75,
       "mom": -2,
       "polPeriod": "2025-06",
-      "polAge": 565.9566916550926,
+      "polAge": 566.0774826967593,
       "cpi": 1.85873605947953,
       "cpiPeriod": "2025-06",
-      "cpiAge": 565.9566916550926,
+      "cpiAge": 566.0774826967593,
       "unemp": 7.094,
       "unempTrend": 1.0760000000000005,
       "unePeriod": "2025-03",
-      "uneAge": 657.9566916550926,
-      "px": -1.092589998599247
+      "uneAge": 658.0774826967593,
+      "px": -1.2414954057655914
     }
   },
   "cot": {
@@ -309,7 +309,7 @@
       "smallIdx": 18,
       "smallNet": -10030,
       "openInterest": 296003,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-28"
     },
     "099741": {
@@ -322,7 +322,7 @@
       "smallIdx": 65,
       "smallNet": 42893,
       "openInterest": 858051,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-28"
     },
     "097741": {
@@ -335,7 +335,7 @@
       "smallIdx": 15,
       "smallNet": -6582,
       "openInterest": 372280,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-28"
     },
     "090741": {
@@ -345,22 +345,22 @@
       "chg6w": -106502,
       "commIdx": 78,
       "commNet": 150089,
-      "smallIdx": 26,
+      "smallIdx": 29,
       "smallNet": -8616,
       "openInterest": 321632,
-      "weeks": 158,
+      "weeks": 157,
       "date": "2026-12-28"
     }
   },
   "retail": null,
   "fx": {
-    "from": "2026-11-30",
+    "from": "2026-12-01",
     "date": "2026-12-31",
-    "days": 23,
-    "EUR": -2.9184914046669785,
-    "JPY": -1.8541718867451928,
-    "AUD": -1.9832088318900043,
-    "CAD": -1.092589998599247
+    "days": 22,
+    "EUR": -3.0419702456262687,
+    "JPY": -1.7076374554325424,
+    "AUD": -2.5799587738546403,
+    "CAD": -1.2414954057655914
   },
   "events": [
     {
@@ -382,89 +382,9 @@
   ],
   "recent": [
     {
-      "ccy": "AUD",
-      "title": "Australia New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "CAD",
-      "title": "Canada New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Euro Area New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "France New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Germany New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Italy New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
       "ccy": "JPY",
       "title": "Japan New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "EUR",
-      "title": "Spain New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
-      "impact": "no",
-      "prev": "",
-      "cons": "",
-      "act": "",
-      "surprise": null
-    },
-    {
-      "ccy": "USD",
-      "title": "United States New Year's Day",
-      "date": "Fri, 1 Jan 2027 00:00 GMT",
+      "date": "Sat, 2 Jan 2027 00:00 GMT",
       "impact": "no",
       "prev": "",
       "cons": "",
@@ -475,34 +395,34 @@
   "sources": {
     "retail": {
       "ok": false,
-      "ms": 47,
+      "ms": 117,
       "error": "Myfxbook-Abruf fehlgeschlagen: curl: (22) The requested URL returned error: 403",
-      "at": "2027-01-01T22:57:36.517Z"
+      "at": "2027-01-02T01:51:33.060Z"
     },
     "calendar": {
       "ok": true,
-      "ms": 153,
-      "at": "2027-01-01T22:57:36.626Z"
+      "ms": 494,
+      "at": "2027-01-02T01:51:33.442Z"
     },
     "fx": {
       "ok": true,
-      "ms": 158,
-      "at": "2027-01-01T22:57:36.627Z"
+      "ms": 574,
+      "at": "2027-01-02T01:51:33.516Z"
     },
     "recent": {
       "ok": true,
-      "ms": 423,
-      "at": "2027-01-01T22:57:36.897Z"
+      "ms": 598,
+      "at": "2027-01-02T01:51:33.547Z"
     },
     "macro": {
       "ok": true,
-      "ms": 1462,
-      "at": "2027-01-01T22:57:37.819Z"
+      "ms": 1441,
+      "at": "2027-01-02T01:51:34.320Z"
     },
     "cot": {
       "ok": true,
-      "ms": 1691,
-      "at": "2027-01-01T22:57:38.159Z"
+      "ms": 1564,
+      "at": "2027-01-02T01:51:34.505Z"
     }
   }
 }
